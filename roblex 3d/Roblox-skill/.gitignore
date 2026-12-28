@@ -1,0 +1,47 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Environment & credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Raw copyrighted media, 3D assets, & large binaries (NEVER commit)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.blend
+*.blend1
+*.glb
+*.gltf
+*.fbx
+*.obj
+*.hdr
+*.exr
+*.fig
+*.drb
+*.drfx
+*.cube
+
+# Local tool caches & dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+out/
+tmp/
+scratch/

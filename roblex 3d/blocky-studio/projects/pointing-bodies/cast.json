@@ -1,0 +1,59 @@
+{
+  "narrator": {
+    "skin": "#f6c724",
+    "faceStyle": "lego",
+    "hair": { "style": "handsomeFlow", "color": "#1c1e26" },
+    "outfit": {
+      "torso": { "kind": "stripes", "color": "#1f2b3d", "color2": "#ebe7dc", "bands": 6 },
+      "sleeves": { "color": "#1f2b3d", "cuff": "#ebe7dc" },
+      "legs": { "color": "#1c222b", "shoes": "#f2efe8" }
+    }
+  },
+  "silasBarefoot": {
+    "skin": "#f6c724",
+    "faceStyle": "lego",
+    "hair": { "style": "handsomeFlow", "color": "#1c1e26" },
+    "outfit": {
+      "torso": { "kind": "stripes", "color": "#1f2b3d", "color2": "#ebe7dc", "bands": 6 },
+      "sleeves": { "color": "#1f2b3d", "cuff": "#ebe7dc" },
+      "legs": { "color": "#1c222b", "shoes": "#f6c724" }
+    }
+  },
+  "silasScar": {
+    "skin": "#f6c724",
+    "faceStyle": "lego",
+    "hair": { "style": "handsomeFlow", "color": "#1c1e26" },
+    "outfit": {
+      "torso": { "kind": "coat", "color": "#181a20", "trim": "#a61c24" },
+      "sleeves": { "color": "#181a20", "cuff": "#111318" },
+      "legs": { "color": "#1c222b", "shoes": "#f2efe8" }
+    }
+  },
+  "mom": {
+    "skin": "#ecd1b8",
+    "hair": { "style": "long", "color": "#17191f" },
+    "outfit": {
+      "torso": { "kind": "coat", "color": "#8c7a5b", "trim": "#f3efe6" },
+      "sleeves": { "color": "#8c7a5b", "cuff": "#6e5e44" },
+      "legs": { "color": "#2b2926", "shoes": "#3a2e25" }
+    }
+  },
+  "doctor": {
+    "skin": "#e8c09c",
+    "hair": { "style": "sidePart", "color": "#24262e" },
+    "outfit": {
+      "torso": { "kind": "coat", "color": "#1f2228", "trim": "#f5f2ea" },
+      "sleeves": { "color": "#1f2228", "cuff": "#15171c" },
+      "legs": { "color": "#1a1c21", "shoes": "#111317" }
+    }
+  },
+  "cop": {
+    "skin": "#f1c4a0",
+    "hair": { "style": "beanie", "color": "#1a2947" },
+    "outfit": {
+      "torso": { "kind": "coat", "color": "#22365c", "trim": "#d6b85a" },
+      "sleeves": { "color": "#22365c", "cuff": "#182745" },
+      "legs": { "color": "#1a2438", "shoes": "#111317" }
+    }
+  }
+}

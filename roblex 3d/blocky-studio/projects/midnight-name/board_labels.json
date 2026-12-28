@@ -1,0 +1,642 @@
+[
+ {
+  "n": 1,
+  "id": "01_never_say",
+  "t": 0,
+  "dur": 1.23,
+  "line": "Never say your own name",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 36 %"
+ },
+ {
+  "n": 2,
+  "id": "02_midnight",
+  "t": 1.23,
+  "dur": 1,
+  "line": "after midnight.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 3,
+  "id": "03_my_town",
+  "t": 2.23,
+  "dur": 1.03,
+  "line": "In my town, that's the",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "wide, whip-in, push-in 41 %"
+ },
+ {
+  "n": 4,
+  "id": "04_one_rule",
+  "t": 3.27,
+  "dur": 1.73,
+  "line": "one rule nobody breaks.",
+  "look": "NIGHT_EMBER",
+  "set": "tabletPlaza",
+  "camera": "close-up, push-in 35 %"
+ },
+ {
+  "n": 5,
+  "id": "05_if_you_do",
+  "t": 5,
+  "dur": 1.03,
+  "line": "Because if you do,",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 3 %"
+ },
+ {
+  "n": 6,
+  "id": "06_forget",
+  "t": 6.03,
+  "dur": 0.7,
+  "line": "everyone will forget",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 37 %"
+ },
+ {
+  "n": 7,
+  "id": "07_existed",
+  "t": 6.73,
+  "dur": 1.33,
+  "line": "you ever existed.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 3 %"
+ },
+ {
+  "n": 8,
+  "id": "08_never_believed",
+  "t": 8.07,
+  "dur": 0.93,
+  "line": "I never believed it until",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "medium, push-in 41 %"
+ },
+ {
+  "n": 9,
+  "id": "09_brother_broke",
+  "t": 9,
+  "dur": 1.8,
+  "line": "my little brother broke that rule.",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "close-up"
+ },
+ {
+  "n": 10,
+  "id": "10_1201",
+  "t": 10.8,
+  "dur": 1.6,
+  "line": "At exactly 12:01",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "close-up, push-in 12 %"
+ },
+ {
+  "n": 11,
+  "id": "11_he_heard",
+  "t": 12.4,
+  "dur": 1.93,
+  "line": "AM, he heard someone outside",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "close-up"
+ },
+ {
+  "n": 12,
+  "id": "12_outside_window",
+  "t": 14.33,
+  "dur": 1.6,
+  "line": "his window calling his name.",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "close-up, push-in 38 %"
+ },
+ {
+  "n": 13,
+  "id": "13_shouted_back",
+  "t": 15.93,
+  "dur": 1.7,
+  "line": "He shouted his own name back.",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "close-up, push-in 3 %"
+ },
+ {
+  "n": 14,
+  "id": "14_lights_out",
+  "t": 17.63,
+  "dur": 1.33,
+  "line": "Every light went out.",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "medium, push-in 37 %, shake"
+ },
+ {
+  "n": 15,
+  "id": "15_came_back_on",
+  "t": 18.97,
+  "dur": 1.17,
+  "line": "When they came back on,",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "medium, push-in 33 %"
+ },
+ {
+  "n": 16,
+  "id": "16_he_was_gone",
+  "t": 20.13,
+  "dur": 1.07,
+  "line": "he was gone.",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "close-up, push-in 37 %"
+ },
+ {
+  "n": 17,
+  "id": "17_next_morning",
+  "t": 21.2,
+  "dur": 1.27,
+  "line": "The next morning, my parents",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 36 %"
+ },
+ {
+  "n": 18,
+  "id": "18_remember",
+  "t": 22.47,
+  "dur": 0.83,
+  "line": "couldn't even remember",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 31 %"
+ },
+ {
+  "n": 19,
+  "id": "19_another_child",
+  "t": 23.3,
+  "dur": 1.17,
+  "line": "having another child.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 30 %"
+ },
+ {
+  "n": 20,
+  "id": "20_knew_existed",
+  "t": 24.47,
+  "dur": 1.67,
+  "line": "But I knew he existed.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 21,
+  "id": "21_searching_proof",
+  "t": 26.13,
+  "dur": 1.53,
+  "line": "While searching for proof, I found an",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "medium, push-in 6 %, pan/whip"
+ },
+ {
+  "n": 22,
+  "id": "22_birthday_video",
+  "t": 27.67,
+  "dur": 1.87,
+  "line": "old birthday video on my phone.",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 23,
+  "id": "23_hit_play",
+  "t": 29.53,
+  "dur": 1.2,
+  "line": "I hit play, and it showed",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "close-up, push-in 3 %"
+ },
+ {
+  "n": 24,
+  "id": "24_celebrating_alone",
+  "t": 30.73,
+  "dur": 1.53,
+  "line": "me celebrating alone.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 38 %"
+ },
+ {
+  "n": 25,
+  "id": "25_little_boy",
+  "t": 32.27,
+  "dur": 1.43,
+  "line": "Then I noticed a little boy standing",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, whip-in, push-in 47 %"
+ },
+ {
+  "n": 26,
+  "id": "26_staring_straight",
+  "t": 33.7,
+  "dur": 1.5,
+  "line": "in the background, staring straight",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 27,
+  "id": "27_at_camera",
+  "t": 35.2,
+  "dur": 0.97,
+  "line": "at the camera.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 4 %"
+ },
+ {
+  "n": 28,
+  "id": "28_was_brother",
+  "t": 36.17,
+  "dur": 1.27,
+  "line": "It was my brother.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 29,
+  "id": "29_message_popped",
+  "t": 37.43,
+  "dur": 1.2,
+  "line": "Suddenly, a message popped",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "close-up, push-in 3 %, shake"
+ },
+ {
+  "n": 30,
+  "id": "30_on_screen",
+  "t": 38.63,
+  "dur": 1.03,
+  "line": "up on the screen:",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "close-up, push-in 34 %"
+ },
+ {
+  "n": 31,
+  "id": "31_stop_looking",
+  "t": 39.67,
+  "dur": 1.37,
+  "line": "\"STOP LOOKING FOR HIM.",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "medium, push-in 4 %"
+ },
+ {
+  "n": 32,
+  "id": "32_youre_next",
+  "t": 41.03,
+  "dur": 1.2,
+  "line": "YOU'RE NEXT.\"",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "close-up, push-in 6 %, shake"
+ },
+ {
+  "n": 33,
+  "id": "33_grabbed_photo",
+  "t": 42.23,
+  "dur": 1.6,
+  "line": "I grabbed our family photo.",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "medium, push-in 35 %"
+ },
+ {
+  "n": 34,
+  "id": "34_blood_cold",
+  "t": 43.83,
+  "dur": 1.77,
+  "line": "My blood ran cold.",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 35,
+  "id": "35_strange_man",
+  "t": 45.6,
+  "dur": 1.27,
+  "line": "A strange man was standing",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "medium, whip-in, push-in 38 %"
+ },
+ {
+  "n": 36,
+  "id": "36_between_parents",
+  "t": 46.87,
+  "dur": 1.4,
+  "line": "between my parents, and they were",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "close-up, push-in 32 %"
+ },
+ {
+  "n": 37,
+  "id": "37_smiling_at_him",
+  "t": 48.27,
+  "dur": 1.3,
+  "line": "smiling at him like he had always",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "close-up, push-in 27 %"
+ },
+ {
+  "n": 38,
+  "id": "38_part_of_family",
+  "t": 49.57,
+  "dur": 1.43,
+  "line": "been part of our family.",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "close-up, push-in 7 %, shake"
+ },
+ {
+  "n": 39,
+  "id": "39_laughing_upstairs",
+  "t": 51,
+  "dur": 1.9,
+  "line": "Then I heard someone laughing upstairs.",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "medium, push-in 32 %"
+ },
+ {
+  "n": 40,
+  "id": "40_rushed_room",
+  "t": 52.9,
+  "dur": 1.4,
+  "line": "I rushed into my brother's room,",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "medium, push-in 10 %, pan/whip"
+ },
+ {
+  "n": 41,
+  "id": "41_sitting_on_bed",
+  "t": 54.3,
+  "dur": 1.67,
+  "line": "and there he was, sitting on his bed.",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "medium, push-in 33 %"
+ },
+ {
+  "n": 42,
+  "id": "42_tried_hug",
+  "t": 55.97,
+  "dur": 1.4,
+  "line": "When I tried to hug him,",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "medium, push-in 34 %"
+ },
+ {
+  "n": 43,
+  "id": "43_backed_away",
+  "t": 57.37,
+  "dur": 1.37,
+  "line": "he backed away and whispered,",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "close-up"
+ },
+ {
+  "n": 44,
+  "id": "44_shouldnt_come",
+  "t": 58.73,
+  "dur": 0.9,
+  "line": "\"You shouldn't have come",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 45,
+  "id": "45_looking_for_me",
+  "t": 59.63,
+  "dur": 1.1,
+  "line": "looking for me.",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "close-up, push-in 3 %"
+ },
+ {
+  "n": 46,
+  "id": "46_if_you_stay",
+  "t": 60.73,
+  "dur": 1.17,
+  "line": "If you stay,",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 47,
+  "id": "47_take_you_too",
+  "t": 61.9,
+  "dur": 1.53,
+  "line": "they'll take you too.\"",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "close-up, push-in 24 %"
+ },
+ {
+  "n": 48,
+  "id": "48_hit_me",
+  "t": 63.43,
+  "dur": 0.97,
+  "line": "Then it hit me.",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "close-up, push-in 7 %, shake"
+ },
+ {
+  "n": 49,
+  "id": "49_didnt_kill",
+  "t": 64.4,
+  "dur": 1.37,
+  "line": "The rule didn't kill people.",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "medium, push-in 32 %"
+ },
+ {
+  "n": 50,
+  "id": "50_swapped_them",
+  "t": 65.77,
+  "dur": 1.77,
+  "line": "It swapped them out of everyone's memory.",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "medium, whip-in, push-in 39 %"
+ },
+ {
+  "n": 51,
+  "id": "51_only_way_back",
+  "t": 67.53,
+  "dur": 1.73,
+  "line": "And the only way back was if someone else",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "close-up, push-in 3 %"
+ },
+ {
+  "n": 52,
+  "id": "52_took_place",
+  "t": 69.27,
+  "dur": 1.07,
+  "line": "took their place.",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 53,
+  "id": "53_wasnt_hiding",
+  "t": 70.33,
+  "dur": 1.23,
+  "line": "My brother wasn't hiding.",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "close-up"
+ },
+ {
+  "n": 54,
+  "id": "54_waiting_for_me",
+  "t": 71.57,
+  "dur": 1.1,
+  "line": "He was waiting for me.",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 55,
+  "id": "55_held_hand",
+  "t": 72.67,
+  "dur": 1.07,
+  "line": "I held his hand and told",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "medium, push-in 32 %"
+ },
+ {
+  "n": 56,
+  "id": "56_wasnt_leaving",
+  "t": 73.73,
+  "dur": 1.4,
+  "line": "him I wasn't leaving.",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 57,
+  "id": "57_morning_parents",
+  "t": 75.13,
+  "dur": 1.5,
+  "line": "The next morning, my parents woke up",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 36 %"
+ },
+ {
+  "n": 58,
+  "id": "58_find_brother",
+  "t": 76.63,
+  "dur": 0.67,
+  "line": "to find my brother",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 34 %"
+ },
+ {
+  "n": 59,
+  "id": "59_breakfast_table",
+  "t": 77.3,
+  "dur": 1.73,
+  "line": "sitting alone at the breakfast table.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 35 %"
+ },
+ {
+  "n": 60,
+  "id": "60_crying",
+  "t": 79.03,
+  "dur": 0.9,
+  "line": "He was crying,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 61,
+  "id": "61_holding_photo",
+  "t": 79.93,
+  "dur": 1.83,
+  "line": "holding a photograph of two children.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 28 %"
+ },
+ {
+  "n": 62,
+  "id": "62_pointed_boy",
+  "t": 81.77,
+  "dur": 1.77,
+  "line": "He pointed at the other boy and asked,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 63,
+  "id": "63_mom",
+  "t": 83.53,
+  "dur": 0.57,
+  "line": "\"Mom,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 3 %"
+ },
+ {
+  "n": 64,
+  "id": "64_who_is_he",
+  "t": 84.1,
+  "dur": 1.53,
+  "line": "who is he?\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 7 %, shake"
+ }
+]

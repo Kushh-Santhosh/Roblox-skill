@@ -1,0 +1,692 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook_world_stops",
+  "t": 0,
+  "dur": 4.67,
+  "line": "In this town, when your soulmate looks at your face, the whole world stops.",
+  "look": "DAY_COOL",
+  "set": "rainyTownStreet",
+  "camera": "close-up, pull-back x4.8"
+ },
+ {
+  "n": 2,
+  "id": "02_only_two_move",
+  "t": 4.67,
+  "dur": 2.03,
+  "line": "Only you two can move.",
+  "look": "DAY_COOL",
+  "set": "rainyTownStreet",
+  "camera": "close-up, push-in 14 %"
+ },
+ {
+  "n": 3,
+  "id": "03_mine_every_day",
+  "t": 6.7,
+  "dur": 1.73,
+  "line": "Mine looks at me every day.",
+  "look": "DAY_COOL",
+  "set": "rainyTownStreet",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 4,
+  "id": "04_never_seen_her",
+  "t": 8.43,
+  "dur": 2.8,
+  "line": "I've never seen her.",
+  "look": "DAY_COOL",
+  "set": "rainyTownStreet",
+  "camera": "close-up, push-in 19 %"
+ },
+ {
+  "n": 5,
+  "id": "05_teacher_yells",
+  "t": 11.23,
+  "dur": 0.37,
+  "line": "Ben and",
+  "look": "DAY_COOL",
+  "set": "mathClassroom",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 6,
+  "id": "06_classroom_rear",
+  "t": 11.6,
+  "dur": 0.63,
+  "line": "Amy found",
+  "look": "DAY_COOL",
+  "set": "mathClassroom",
+  "camera": "close-up, push-in 19 %"
+ },
+ {
+  "n": 7,
+  "id": "07_ben_blushes",
+  "t": 12.23,
+  "dur": 0.6,
+  "line": "each other in",
+  "look": "DAY_COOL",
+  "set": "mathClassroom",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 8,
+  "id": "08_amy_smiles",
+  "t": 12.83,
+  "dur": 0.83,
+  "line": "maths.",
+  "look": "DAY_COOL",
+  "set": "mathClassroom",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 9,
+  "id": "09_teacher_chalk_drops",
+  "t": 13.67,
+  "dur": 0.77,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "mathClassroom",
+  "camera": "close-up, push-in 37 %"
+ },
+ {
+  "n": 10,
+  "id": "10_fry_on_sand",
+  "t": 14.43,
+  "dur": 0.3,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "oceanBeach",
+  "camera": "close-up, push-in 19 %"
+ },
+ {
+  "n": 11,
+  "id": "11_grandparents_bee",
+  "t": 14.73,
+  "dur": 1.27,
+  "line": "My grandparents have been married",
+  "look": "DAY_COOL",
+  "set": "oceanBeach",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 12,
+  "id": "12_grandma_heart_wink",
+  "t": 16,
+  "dur": 1.3,
+  "line": "50 years. They mostly",
+  "look": "DAY_COOL",
+  "set": "oceanBeach",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 13,
+  "id": "13_gull_swoops_behind",
+  "t": 17.3,
+  "dur": 0.53,
+  "line": "use it to",
+  "look": "DAY_COOL",
+  "set": "oceanBeach",
+  "camera": "close-up, push-in 19 %"
+ },
+ {
+  "n": 14,
+  "id": "14_grandpa_wrestles_gull",
+  "t": 17.83,
+  "dur": 1.27,
+  "line": "steal chips.",
+  "look": "DAY_COOL",
+  "set": "oceanBeach",
+  "camera": "close-up, push-in 19 %"
+ },
+ {
+  "n": 15,
+  "id": "15_go_go_go_sprint",
+  "t": 19.1,
+  "dur": 3.03,
+  "line": "Go, go, go!",
+  "look": "DAY_COOL",
+  "set": "oceanBeach",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 16,
+  "id": "16_last_winter_bench_pan",
+  "t": 22.13,
+  "dur": 4.83,
+  "line": "Last winter, grandma died.",
+  "look": "DAY_COOL",
+  "set": "oceanBeach",
+  "camera": "close-up, push-in 48 %"
+ },
+ {
+  "n": 17,
+  "id": "17_grandpa_warm_cu",
+  "t": 26.97,
+  "dur": 1.7,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "oceanBeach",
+  "camera": "close-up, push-in 19 %"
+ },
+ {
+  "n": 18,
+  "id": "18_gull_hops_bench",
+  "t": 28.67,
+  "dur": 3,
+  "line": "The world never stopped for him again.",
+  "look": "DAY_COOL",
+  "set": "oceanBeach",
+  "camera": "close-up, push-in 19 %"
+ },
+ {
+  "n": 19,
+  "id": "19_you_win_tears",
+  "t": 31.67,
+  "dur": 2.23,
+  "line": "Go on, then. You win.",
+  "look": "DAY_COOL",
+  "set": "oceanBeach",
+  "camera": "close-up, push-in 19 %"
+ },
+ {
+  "n": 20,
+  "id": "20_gull_flies_up",
+  "t": 33.9,
+  "dur": 1.1,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "oceanBeach",
+  "camera": "close-up, pan/whip"
+ },
+ {
+  "n": 21,
+  "id": "21_sunny_bunting_sky",
+  "t": 35,
+  "dur": 0.17,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "festiveBuntingTown",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 22,
+  "id": "22_milo_sprints_street",
+  "t": 35.17,
+  "dur": 3.7,
+  "line": "But mine still stops. Every single day.",
+  "look": "DAY_COOL",
+  "set": "festiveBuntingTown",
+  "camera": "close-up, push-in 28 %"
+ },
+ {
+  "n": 23,
+  "id": "23_hello_im_milo",
+  "t": 38.87,
+  "dur": 1.5,
+  "line": "Hello, I'm Milo.",
+  "look": "DAY_COOL",
+  "set": "festiveBuntingTown",
+  "camera": "close-up, push-in 19 %"
+ },
+ {
+  "n": 24,
+  "id": "24_i_like_soup",
+  "t": 40.37,
+  "dur": 2.37,
+  "line": "I like soup. Do you like soup?",
+  "look": "DAY_COOL",
+  "set": "festiveBuntingTown",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 25,
+  "id": "25_candy_shop_press",
+  "t": 42.73,
+  "dur": 1.43,
+  "line": "I checked every shop,",
+  "look": "DAY_COOL",
+  "set": "festiveBuntingTown",
+  "camera": "close-up, push-in 19 %"
+ },
+ {
+  "n": 26,
+  "id": "26_bus_inside_look",
+  "t": 44.17,
+  "dur": 0.9,
+  "line": "every bus,",
+  "look": "DAY_COOL",
+  "set": "festiveBuntingTown",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 27,
+  "id": "27_every_face_run",
+  "t": 45.07,
+  "dur": 1.07,
+  "line": "every face.",
+  "look": "DAY_COOL",
+  "set": "festiveBuntingTown",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 28,
+  "id": "28_street_walk_away",
+  "t": 46.13,
+  "dur": 0.2,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "festiveBuntingTown",
+  "camera": "close-up, push-in 19 %"
+ },
+ {
+  "n": 29,
+  "id": "29_milo_yells_by_house",
+  "t": 46.33,
+  "dur": 0.83,
+  "line": "I didn't know",
+  "look": "DAY_COOL",
+  "set": "festiveBuntingTown",
+  "camera": "close-up, pull-back x1.6"
+ },
+ {
+  "n": 30,
+  "id": "30_tilt_up_window",
+  "t": 47.17,
+  "dur": 0.4,
+  "line": "it yet,",
+  "look": "DAY_COOL",
+  "set": "festiveBuntingTown",
+  "camera": "medium, push-in 25 %, rising"
+ },
+ {
+  "n": 31,
+  "id": "31_zoom_into_window",
+  "t": 47.57,
+  "dur": 0.43,
+  "line": "but",
+  "look": "DAY_COOL",
+  "set": "festiveBuntingTown",
+  "camera": "close-up, push-in 34 %"
+ },
+ {
+  "n": 32,
+  "id": "32_her_name_lucy",
+  "t": 48,
+  "dur": 1.07,
+  "line": "her name was Lucy.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "lucyBedroom",
+  "camera": "close-up, push-in 19 %"
+ },
+ {
+  "n": 33,
+  "id": "33_too_sick_writing",
+  "t": 49.07,
+  "dur": 1.53,
+  "line": "She was too sick to come downstairs.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "lucyBedroom",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 34,
+  "id": "34_lucy_smiling_front",
+  "t": 50.6,
+  "dur": 0.57,
+  "line": "",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "lucyBedroom",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 35,
+  "id": "35_holds_up_here",
+  "t": 51.17,
+  "dur": 1.83,
+  "line": "",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "lucyBedroom",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 36,
+  "id": "36_street_milo_oblivious",
+  "t": 53,
+  "dur": 1.37,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "festiveBuntingTown",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 37,
+  "id": "37_pov_looking_down",
+  "t": 54.37,
+  "dur": 1.3,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "lucyBedroom",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 38,
+  "id": "38_lucy_draws_lookup",
+  "t": 55.67,
+  "dur": 1.03,
+  "line": "",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "lucyBedroom",
+  "camera": "close-up, push-in 19 %"
+ },
+ {
+  "n": 39,
+  "id": "39_look_up_window",
+  "t": 56.7,
+  "dur": 2.13,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "festiveBuntingTown",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 40,
+  "id": "40_mom_enters_bedroom",
+  "t": 58.83,
+  "dur": 5.17,
+  "line": "Leave him alone, Lucy. You'll",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "lucyBedroom",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 41,
+  "id": "41_soup_to_curtain_wipe",
+  "t": 64,
+  "dur": 7.3,
+  "line": "only break his heart.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "lucyBedroom",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 42,
+  "id": "42_purple_milo_wide",
+  "t": 71.3,
+  "dur": 1.43,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "festiveBuntingTown",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 43,
+  "id": "43_whats_wrong_cu",
+  "t": 72.73,
+  "dur": 1.4,
+  "line": "What's wrong with me?",
+  "look": "DAY_COOL",
+  "set": "festiveBuntingTown",
+  "camera": "close-up, push-in 19 %"
+ },
+ {
+  "n": 44,
+  "id": "44_lucy_holding_right_here",
+  "t": 74.13,
+  "dur": 1.2,
+  "line": "",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "lucyBedroom",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 45,
+  "id": "45_stop_looking_street",
+  "t": 75.33,
+  "dur": 1.57,
+  "line": "If you don't want me, then",
+  "look": "DAY_COOL",
+  "set": "festiveBuntingTown",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 46,
+  "id": "46_lucy_lowers_okay",
+  "t": 76.9,
+  "dur": 4.7,
+  "line": "stop looking at me. Okay.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "lucyBedroom",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 47,
+  "id": "47_curtains_snap_shut",
+  "t": 81.6,
+  "dur": 1.03,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "festiveBuntingTown",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 48,
+  "id": "48_world_never_stopped",
+  "t": 82.63,
+  "dur": 1.87,
+  "line": "The world never stopped",
+  "look": "DAY_COOL",
+  "set": "festiveBuntingTown",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 49,
+  "id": "49_bench_transition",
+  "t": 84.5,
+  "dur": 2.03,
+  "line": "again.",
+  "look": "DAY_COOL",
+  "set": "oceanBeach",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 50,
+  "id": "50_fist_clench_cu",
+  "t": 86.53,
+  "dur": 2.9,
+  "line": "I told her to stop looking at me.",
+  "look": "DAY_COOL",
+  "set": "oceanBeach",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 51,
+  "id": "51_grandpa_fries_bench",
+  "t": 89.43,
+  "dur": 0.9,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "oceanBeach",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 52,
+  "id": "52_grandpa_one_more_look",
+  "t": 90.33,
+  "dur": 5.63,
+  "line": "Milo, I'd give anything for one more look.",
+  "look": "DAY_COOL",
+  "set": "oceanBeach",
+  "camera": "close-up, push-in 22 %"
+ },
+ {
+  "n": 53,
+  "id": "53_hand_on_red_scarf",
+  "t": 95.97,
+  "dur": 0.8,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "oceanBeach",
+  "camera": "close-up, push-in 19 %"
+ },
+ {
+  "n": 54,
+  "id": "54_milo_realization",
+  "t": 96.77,
+  "dur": 0.53,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "oceanBeach",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 55,
+  "id": "55_milo_bolts_off_bench",
+  "t": 97.3,
+  "dur": 0.97,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "oceanBeach",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 56,
+  "id": "56_side_sprint_street",
+  "t": 98.27,
+  "dur": 0.77,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "rainyTownStreet",
+  "camera": "close-up, push-in 19 %"
+ },
+ {
+  "n": 57,
+  "id": "57_house_skid_sorry",
+  "t": 99.03,
+  "dur": 1.27,
+  "line": "I'm sorry. I",
+  "look": "DAY_COOL",
+  "set": "rainyTownStreet",
+  "camera": "close-up, push-in 19 %"
+ },
+ {
+  "n": 58,
+  "id": "58_screaming_cu",
+  "t": 100.3,
+  "dur": 2.3,
+  "line": "didn't mean it. Please, look at me.",
+  "look": "DAY_COOL",
+  "set": "rainyTownStreet",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 59,
+  "id": "59_paper_flutters_down",
+  "t": 102.6,
+  "dur": 0.93,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "rainyTownStreet",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 60,
+  "id": "60_lands_by_shoes",
+  "t": 103.53,
+  "dur": 2,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "rainyTownStreet",
+  "camera": "close-up, push-in 19 %"
+ },
+ {
+  "n": 61,
+  "id": "61_milo_shock_down",
+  "t": 105.53,
+  "dur": 0.9,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "rainyTownStreet",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 62,
+  "id": "62_window_paper_explosion",
+  "t": 106.43,
+  "dur": 1.27,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "rainyTownStreet",
+  "camera": "close-up, push-in 19 %"
+ },
+ {
+  "n": 63,
+  "id": "63_aerial_paper_carpet",
+  "t": 107.7,
+  "dur": 1.03,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "rainyTownStreet",
+  "camera": "medium, push-in 16 %"
+ },
+ {
+  "n": 64,
+  "id": "64_kneel_snatch_note",
+  "t": 108.73,
+  "dur": 0.8,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "rainyTownStreet",
+  "camera": "close-up, push-in 19 %"
+ },
+ {
+  "n": 65,
+  "id": "65_pov_sorry_note",
+  "t": 109.53,
+  "dur": 1.97,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "rainyTownStreet",
+  "camera": "close-up, push-in 19 %"
+ },
+ {
+  "n": 66,
+  "id": "66_milo_sobbing_close",
+  "t": 111.5,
+  "dur": 1.73,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "rainyTownStreet",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 67,
+  "id": "67_curtains_billowing",
+  "t": 113.23,
+  "dur": 1.47,
+  "line": "",
+  "look": "DAY_COOL",
+  "set": "festiveBuntingTown",
+  "camera": "close-up, push-in 19 %"
+ },
+ {
+  "n": 68,
+  "id": "68_empty_chair_interior",
+  "t": 114.7,
+  "dur": 1.87,
+  "line": "",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "lucyBedroom",
+  "camera": "close-up, push-in 22 %"
+ },
+ {
+  "n": 69,
+  "id": "69_except_up_eye",
+  "t": 116.57,
+  "dur": 4.23,
+  "line": "I looked everywhere, except up.",
+  "look": "DAY_COOL",
+  "set": "rainyTownStreet",
+  "camera": "close-up, push-in 22 %"
+ }
+]

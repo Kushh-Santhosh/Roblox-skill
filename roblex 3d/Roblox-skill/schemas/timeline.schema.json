@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Kushh-Santhosh/Roblox-skill/schemas/timeline.schema.json",
+  "title": "EditingTimelinePlan",
+  "description": "Complete multi-track editing timeline plan referencing shots, animations, and editorial decisions.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "projectId",
+    "title",
+    "styleProfile",
+    "aspectRatio",
+    "resolution",
+    "fps",
+    "durationSeconds",
+    "audioPolicy",
+    "subtitlePreset",
+    "shots",
+    "animations",
+    "decisions"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "1.0.0" },
+    "projectId": { "type": "string", "minLength": 1 },
+    "title": { "type": "string", "minLength": 1 },
+    "styleProfile": { "type": "string", "enum": ["PROFILE_A_FAST_CUT", "PROFILE_B_CINEMATIC", "PROFILE_C_KINETIC_HYBRID"] },
+    "aspectRatio": { "type": "string", "enum": ["9:16", "3:4", "1:1", "16:9"] },
+    "resolution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["width", "height"],
+      "properties": {
+        "width": { "type": "integer", "minimum": 360 },
+        "height": { "type": "integer", "minimum": 360 }
+      }
+    },
+    "fps": { "type": "integer", "enum": [24, 30, 60] },
+    "durationSeconds": { "type": "number", "exclusiveMinimum": 0 },
+    "audioPolicy": {
+      "type": "string",
+      "enum": ["music_and_sfx", "sfx_only", "untouched_reference", "vo_only"]
+    },
+    "masterLoudnessLufs": { "type": "number", "minimum": -24, "maximum": -8 },
+    "subtitlePreset": {
+      "type": "string",
+      "enum": ["studio_bold_center", "natural_lowercase_low", "top_anchor_emphasis", "prestige_color_shift", "editorial_mixed_serif", "none"]
+    },
+    "colorArc": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["act", "start", "end", "mood", "targetLuma", "targetWarmth"],
+        "properties": {
+          "act": { "type": "string" },
+          "start": { "type": "number", "minimum": 0 },
+          "end": { "type": "number", "exclusiveMinimum": 0 },
+          "mood": { "type": "string" },
+          "targetLuma": { "type": "number", "minimum": 0, "maximum": 255 },
+          "targetWarmth": { "type": "number", "minimum": -80, "maximum": 80 }
+        }
+      }
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "./shot.schema.json" }
+    },
+    "animations": {
+      "type": "array",
+      "items": { "$ref": "./animation.schema.json" }
+    },
+    "decisions": {
+      "type": "array",
+      "items": { "$ref": "./edit_decision.schema.json" }
+    },
+    "notes": { "type": "string" }
+  }
+}

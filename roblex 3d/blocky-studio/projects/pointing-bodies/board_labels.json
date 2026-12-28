@@ -1,0 +1,772 @@
+[
+ {
+  "n": 1,
+  "id": "01_in_this_town",
+  "t": 0,
+  "dur": 0.77,
+  "line": "In this town,",
+  "look": "DAY_COOL",
+  "set": "townStreetPointing",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 2,
+  "id": "02_gets_murdered",
+  "t": 0.77,
+  "dur": 1.37,
+  "line": "whenever someone gets murdered,",
+  "look": "DAY_COOL",
+  "set": "townStreetPointing",
+  "camera": "close-up, push-in 9 %"
+ },
+ {
+  "n": 3,
+  "id": "03_points_directly",
+  "t": 2.13,
+  "dur": 1.2,
+  "line": "their body points directly",
+  "look": "DAY_COOL",
+  "set": "townStreetPointing",
+  "camera": "close-up, push-in 9 %"
+ },
+ {
+  "n": 4,
+  "id": "04_at_their_killer",
+  "t": 3.33,
+  "dur": 1.37,
+  "line": "at their killer.",
+  "look": "DAY_COOL",
+  "set": "townStreetPointing",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 5,
+  "id": "05a_and_yesterday",
+  "t": 4.7,
+  "dur": 0.97,
+  "line": "And yesterday, at",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "funeralChapel",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 6,
+  "id": "05b_grandfathers_funeral",
+  "t": 5.67,
+  "dur": 1.37,
+  "line": "my grandfather's funeral,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "funeralChapel",
+  "camera": "close-up, push-in 9 %"
+ },
+ {
+  "n": 7,
+  "id": "06_finger_pointed",
+  "t": 7.03,
+  "dur": 0.9,
+  "line": "his finger pointed",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "funeralChapel",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 8,
+  "id": "07_straight_at_me",
+  "t": 7.93,
+  "dur": 1.63,
+  "line": "straight at me.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "funeralChapel",
+  "camera": "close-up, push-in 7 %, shake"
+ },
+ {
+  "n": 9,
+  "id": "08_im_silas",
+  "t": 9.57,
+  "dur": 1.5,
+  "line": "I'm Silas, I'm 13,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "funeralChapel",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 10,
+  "id": "09_hadnt_seen",
+  "t": 11.07,
+  "dur": 1,
+  "line": "and I hadn't seen my grandfather",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "funeralChapel",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 11,
+  "id": "10_six_months",
+  "t": 12.07,
+  "dur": 1.17,
+  "line": "in six months.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "funeralChapel",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 12,
+  "id": "11_peacefully_sleep",
+  "t": 13.23,
+  "dur": 1.97,
+  "line": "Everyone thought he died peacefully in his sleep,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "funeralChapel",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 13,
+  "id": "12_pointed_at_me",
+  "t": 15.2,
+  "dur": 1.63,
+  "line": "but when his body pointed at me,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "funeralChapel",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 14,
+  "id": "13_police_questioning",
+  "t": 16.83,
+  "dur": 1.67,
+  "line": "the police took me in for questioning.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "policePrecinct",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 15,
+  "id": "14_walk_across_room",
+  "t": 18.5,
+  "dur": 1.27,
+  "line": "They asked me to walk across the room,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "funeralChapel",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 16,
+  "id": "15_finger_followed",
+  "t": 19.77,
+  "dur": 1.6,
+  "line": "and his finger followed me.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "funeralChapel",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 17,
+  "id": "16_asked_to_leave",
+  "t": 21.37,
+  "dur": 1.2,
+  "line": "They even asked me to leave,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "funeralChapel",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 18,
+  "id": "17a_entire_body",
+  "t": 22.57,
+  "dur": 1.03,
+  "line": "but his entire body",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "funeralChapel",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 19,
+  "id": "17b_twisted_coffin",
+  "t": 23.6,
+  "dur": 1.73,
+  "line": "twisted inside the coffin",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "funeralChapel",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 20,
+  "id": "18_keep_pointing",
+  "t": 25.33,
+  "dur": 1.2,
+  "line": "to keep pointing at me.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "funeralChapel",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 21,
+  "id": "19_another_died",
+  "t": 26.53,
+  "dur": 1.73,
+  "line": "The next morning, another person died,",
+  "look": "DAY_COOL",
+  "set": "townStreetPointing",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 22,
+  "id": "20_woman_never_met",
+  "t": 28.27,
+  "dur": 0.93,
+  "line": "a woman I'd never met,",
+  "look": "DAY_COOL",
+  "set": "townStreetPointing",
+  "camera": "close-up, push-in 9 %"
+ },
+ {
+  "n": 23,
+  "id": "21_pointed_me_too",
+  "t": 29.2,
+  "dur": 1.57,
+  "line": "and she pointed at me too.",
+  "look": "DAY_COOL",
+  "set": "townStreetPointing",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 24,
+  "id": "22_math_teacher",
+  "t": 30.77,
+  "dur": 1.03,
+  "line": "Then my math teacher,",
+  "look": "DAY_COOL",
+  "set": "townStreetPointing",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 25,
+  "id": "23_construction_worker",
+  "t": 31.8,
+  "dur": 1.33,
+  "line": "then a construction worker.",
+  "look": "DAY_COOL",
+  "set": "townStreetPointing",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 26,
+  "id": "24a_by_friday",
+  "t": 33.13,
+  "dur": 0.9,
+  "line": "By Friday,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "policePrecinct",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 27,
+  "id": "24b_17_dead_people",
+  "t": 34.03,
+  "dur": 1.23,
+  "line": "17 dead people",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "policePrecinct",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 28,
+  "id": "25_pointing_at_me_17",
+  "t": 35.27,
+  "dur": 1.07,
+  "line": "were pointing at me.",
+  "look": "DAY_COOL",
+  "set": "townStreetPointing",
+  "camera": "close-up, push-in 8 %, shake"
+ },
+ {
+  "n": 29,
+  "id": "26_called_murderer",
+  "t": 36.33,
+  "dur": 1.4,
+  "line": "The whole town called me a murderer,",
+  "look": "DAY_COOL",
+  "set": "townStreetPointing",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 30,
+  "id": "27_painted_killer",
+  "t": 37.73,
+  "dur": 1.4,
+  "line": "and someone even painted the word \"KILLER\"",
+  "look": "DAY_COOL",
+  "set": "townStreetPointing",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 31,
+  "id": "28_across_garage",
+  "t": 39.13,
+  "dur": 1.47,
+  "line": "across our garage.",
+  "look": "DAY_COOL",
+  "set": "townStreetPointing",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 32,
+  "id": "29_doctor_arrived",
+  "t": 40.6,
+  "dur": 1.13,
+  "line": "Then our family doctor arrived",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "homeInteriors",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 33,
+  "id": "30_scar_on_chest",
+  "t": 41.73,
+  "dur": 1.77,
+  "line": "and asked to see the scar on my chest.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "homeInteriors",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 34,
+  "id": "31a_heart_transplant",
+  "t": 43.5,
+  "dur": 1.03,
+  "line": "I'd received a heart transplant",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "homeInteriors",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 35,
+  "id": "31b_when_six",
+  "t": 44.53,
+  "dur": 1.2,
+  "line": "when I was six.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "homeInteriors",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 36,
+  "id": "32_mom_confessed",
+  "t": 45.73,
+  "dur": 1.1,
+  "line": "My mom finally confessed",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "homeInteriors",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 37,
+  "id": "33a_heart_belonged",
+  "t": 46.83,
+  "dur": 1,
+  "line": "that the heart had belonged to",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "evidenceMacro",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 38,
+  "id": "33b_serial_killer",
+  "t": 47.83,
+  "dur": 1.33,
+  "line": "a serial killer",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "evidenceMacro",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 39,
+  "id": "34_dozens_murdered",
+  "t": 49.17,
+  "dur": 1.73,
+  "line": "who murdered dozens of people.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "evidenceMacro",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 40,
+  "id": "35_explained_everything",
+  "t": 50.9,
+  "dur": 1.13,
+  "line": "I thought that explained everything,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "homeInteriors",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 41,
+  "id": "36a_doctor_showed",
+  "t": 52.03,
+  "dur": 1.23,
+  "line": "until the doctor showed me",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "homeInteriors",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 42,
+  "id": "36b_security_footage",
+  "t": 53.27,
+  "dur": 1.53,
+  "line": "our neighbor's security footage.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "homeInteriors",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 43,
+  "id": "37_at_213_cctv",
+  "t": 54.8,
+  "dur": 1.67,
+  "line": "At exactly 2:13 a.m.,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "evidenceMacro",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 44,
+  "id": "38_walking_barefoot",
+  "t": 56.47,
+  "dur": 1.3,
+  "line": "I was walking outside barefoot",
+  "look": "NIGHT_HOUSE",
+  "set": "townStreetPointing",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 45,
+  "id": "39a_with_my_eyes",
+  "t": 57.77,
+  "dur": 0.57,
+  "line": "with my eyes",
+  "look": "NIGHT_HOUSE",
+  "set": "townStreetPointing",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 46,
+  "id": "39b_completely_closed",
+  "t": 58.33,
+  "dur": 1.63,
+  "line": "completely closed.",
+  "look": "NIGHT_HOUSE",
+  "set": "townStreetPointing",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 47,
+  "id": "40_locked_bedroom",
+  "t": 59.97,
+  "dur": 1.77,
+  "line": "That night, Mom locked my bedroom door,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "homeInteriors",
+  "camera": "close-up, push-in 10 %"
+ },
+ {
+  "n": 48,
+  "id": "41_doctor_stayed",
+  "t": 61.73,
+  "dur": 1.73,
+  "line": "and the doctor stayed to watch me.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "homeInteriors",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 49,
+  "id": "42_next_morning",
+  "t": 63.47,
+  "dur": 0.97,
+  "line": "But the next morning,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "homeInteriors",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 50,
+  "id": "43_find_doctor",
+  "t": 64.43,
+  "dur": 0.7,
+  "line": "I woke up to find",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "homeInteriors",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 51,
+  "id": "44a_doctor_motionless",
+  "t": 65.13,
+  "dur": 1.23,
+  "line": "the doctor sitting motionless",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "homeInteriors",
+  "camera": "close-up, push-in 9 %"
+ },
+ {
+  "n": 52,
+  "id": "44b_at_dining_table",
+  "t": 66.37,
+  "dur": 1.17,
+  "line": "at our dining table.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "homeInteriors",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 53,
+  "id": "45_arm_slowly_rose",
+  "t": 67.53,
+  "dur": 1.1,
+  "line": "His arm slowly rose,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "homeInteriors",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 54,
+  "id": "46a_finger_pointed",
+  "t": 68.63,
+  "dur": 1.03,
+  "line": "and his finger pointed",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "homeInteriors",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 55,
+  "id": "46b_at_mother",
+  "t": 69.67,
+  "dur": 1.37,
+  "line": "directly at my mother.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "homeInteriors",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 56,
+  "id": "47a_simply_sighed",
+  "t": 71.03,
+  "dur": 0.8,
+  "line": "She simply sighed",
+  "look": "NIGHT_HOUSE",
+  "set": "homeInteriors",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 57,
+  "id": "47b_and_said",
+  "t": 71.83,
+  "dur": 1.43,
+  "line": "and said,",
+  "look": "NIGHT_HOUSE",
+  "set": "homeInteriors",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 58,
+  "id": "48_liked_that_doctor",
+  "t": 73.27,
+  "dur": 1.87,
+  "line": "\"I really liked that doctor.\"",
+  "look": "NIGHT_HOUSE",
+  "set": "homeInteriors",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 59,
+  "id": "49_opened_basement",
+  "t": 75.13,
+  "dur": 1.87,
+  "line": "Then she opened the basement door.",
+  "look": "NIGHT_HOUSE",
+  "set": "homeInteriors",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 60,
+  "id": "50a_17_bodies",
+  "t": 77,
+  "dur": 1.4,
+  "line": "Seventeen bodies were sitting neatly",
+  "look": "NIGHT_HOUSE",
+  "set": "horrorBasement",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 61,
+  "id": "50b_against_wall",
+  "t": 78.4,
+  "dur": 1.03,
+  "line": "against the wall,",
+  "look": "NIGHT_HOUSE",
+  "set": "horrorBasement",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 62,
+  "id": "51_all_pointing_me",
+  "t": 79.43,
+  "dur": 1.33,
+  "line": "all pointing at me.",
+  "look": "NIGHT_HOUSE",
+  "set": "horrorBasement",
+  "camera": "medium, push-in 7 %, shake"
+ },
+ {
+  "n": 63,
+  "id": "52_turned_mom",
+  "t": 80.77,
+  "dur": 1.9,
+  "line": "I turned toward Mom, terrified,",
+  "look": "NIGHT_HOUSE",
+  "set": "horrorBasement",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 64,
+  "id": "53_handed_wedding_photo",
+  "t": 82.67,
+  "dur": 2,
+  "line": "and she handed me an old wedding photograph.",
+  "look": "NIGHT_HOUSE",
+  "set": "horrorBasement",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 65,
+  "id": "54_standing_beside_her",
+  "t": 84.67,
+  "dur": 1.67,
+  "line": "Standing beside her was the serial killer",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "evidenceMacro",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 66,
+  "id": "55_from_newspaper",
+  "t": 86.33,
+  "dur": 0.53,
+  "line": "from the newspaper.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "evidenceMacro",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 67,
+  "id": "56a_touched_chest",
+  "t": 86.87,
+  "dur": 1.7,
+  "line": "She gently touched my",
+  "look": "NIGHT_HOUSE",
+  "set": "horrorBasement",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 68,
+  "id": "56b_and_whispered",
+  "t": 88.57,
+  "dur": 1.47,
+  "line": "chest and whispered,",
+  "look": "NIGHT_HOUSE",
+  "set": "horrorBasement",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 69,
+  "id": "57a_never_needed",
+  "t": 90.03,
+  "dur": 0.9,
+  "line": "\"You never needed a",
+  "look": "NIGHT_HOUSE",
+  "set": "horrorBasement",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 70,
+  "id": "57b_transplant_sweetheart",
+  "t": 90.93,
+  "dur": 1.7,
+  "line": "heart transplant, sweetheart.",
+  "look": "NIGHT_HOUSE",
+  "set": "horrorBasement",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 71,
+  "id": "58_wanted_father_back",
+  "t": 92.63,
+  "dur": 1.9,
+  "line": "I just wanted your father back.\"",
+  "look": "NIGHT_HOUSE",
+  "set": "horrorBasement",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 72,
+  "id": "59a_then_clock",
+  "t": 94.53,
+  "dur": 0.57,
+  "line": "Then the clock",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "evidenceMacro",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 73,
+  "id": "59b_struck_213",
+  "t": 95.1,
+  "dur": 1.97,
+  "line": "struck 2:13 a.m.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "evidenceMacro",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 74,
+  "id": "60_my_eyes_closed",
+  "t": 97.07,
+  "dur": 1.4,
+  "line": "My eyes slowly closed,",
+  "look": "NIGHT_HOUSE",
+  "set": "horrorBasement",
+  "camera": "close-up, push-in 9 %"
+ },
+ {
+  "n": 75,
+  "id": "61a_and_a_voice",
+  "t": 98.47,
+  "dur": 0.8,
+  "line": "and a voice",
+  "look": "NIGHT_HOUSE",
+  "set": "horrorBasement",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 76,
+  "id": "61b_out_of_mouth",
+  "t": 99.27,
+  "dur": 1.3,
+  "line": "came out of my mouth.",
+  "look": "NIGHT_HOUSE",
+  "set": "horrorBasement",
+  "camera": "close-up, push-in 9 %"
+ },
+ {
+  "n": 77,
+  "id": "62_morning_honey_next",
+  "t": 100.57,
+  "dur": 2.37,
+  "line": "\"Morning, honey. Who's next?\"",
+  "look": "NIGHT_HOUSE",
+  "set": "horrorBasement",
+  "camera": "close-up, push-in 10 %"
+ }
+]

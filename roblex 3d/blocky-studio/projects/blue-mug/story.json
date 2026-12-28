@@ -1,0 +1,7719 @@
+{
+ "audio": "audio/blue-mug.wav",
+ "width": 720,
+ "height": 1280,
+ "names": [
+  "Emma",
+  "Paris",
+  "Asch"
+ ],
+ "sfx": [],
+ "endHoldFrames": 30,
+ "shots": [
+  {
+   "id": "01_hook_thought",
+   "cue": 0,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "mugGlow": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      0.0,
+      -0.35
+     ],
+     "y": 1.15,
+     "yaw": 172,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "f": 16,
+       "v": "worried"
+      }
+     ],
+     "look": [
+      0.04,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 49,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -1.4,
+       4.18,
+       -4.8
+      ],
+      "target": [
+       0.0,
+       3.92,
+       -0.35
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       -1.302,
+       4.162,
+       -4.489
+      ],
+      "target": [
+       0.0,
+       3.92,
+       -0.35
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "pop_soft_in",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "id": "02a_hook_dad",
+   "cue": 4,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "mugGlow": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      -2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 14,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "f": 14,
+       "v": "deadpan"
+      }
+     ]
+    },
+    {
+     "character": "mom",
+     "pos": [
+      0.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 10,
+       "v": "blank"
+      }
+     ]
+    },
+    {
+     "character": "emma",
+     "pos": [
+      2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": -6,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "f": 10,
+       "v": "blank"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 53,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.4,
+       4.4,
+       7.2
+      ],
+      "target": [
+       -0.2,
+       3.55,
+       -2.8
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       0.37,
+       4.357,
+       6.7
+      ],
+      "target": [
+       -0.2,
+       3.55,
+       -2.8
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "hit",
+     "at": 6
+    }
+   ]
+  },
+  {
+   "id": "02b_at_dinner",
+   "cue": 9,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "mugGlow": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      -2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 6,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "f": 10,
+       "v": "blank"
+      }
+     ]
+    },
+    {
+     "character": "mom",
+     "pos": [
+      0.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "f": 10,
+       "v": "bigHappy"
+      }
+     ]
+    },
+    {
+     "character": "emma",
+     "pos": [
+      2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": -6,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 10,
+       "v": "bigHappy"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 53,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.0,
+       4.45,
+       7.4
+      ],
+      "target": [
+       0.0,
+       3.45,
+       -2.8
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       0.0,
+       4.39,
+       6.788
+      ],
+      "target": [
+       0.0,
+       3.45,
+       -2.8
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "whoosh_quick",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "03_bright_blue_mug",
+   "cue": 13,
+   "set": "blueMugMacro",
+   "setParams": {
+    "item": "cobaltMugCU"
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [],
+   "camera": {
+    "fov": 46,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.0,
+       2.35,
+       3.85
+      ],
+      "target": [
+       0.0,
+       0.95,
+       -0.15
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       0.0,
+       2.182,
+       3.37
+      ],
+      "target": [
+       0.0,
+       0.95,
+       -0.15
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff7eb",
+      "ground": "#ab8e72",
+      "intensity": 1.9
+     },
+     "key": {
+      "color": "#fff5e2",
+      "intensity": 2.25,
+      "from": [
+       0.3,
+       0.88,
+       0.6
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#ece4d8",
+     "density": 0.0004
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.02,
+     "bloom": {
+      "strength": 0.12,
+      "radius": 0.5,
+      "threshold": 0.96
+     },
+     "ao": {
+      "radius": 1.0,
+      "intensity": 0.88
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.02,
+       1.0,
+       0.98
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "bell_pop",
+     "at": 12
+    }
+   ]
+  },
+  {
+   "id": "04_swore_red",
+   "cue": 21,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "mugGlow": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      -2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 8,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "f": 18,
+       "v": "blank"
+      }
+     ],
+     "blink": false
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -1.3,
+       4.15,
+       0.9
+      ],
+      "target": [
+       -2.0,
+       3.9,
+       -3.7
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       -1.349,
+       4.133,
+       0.578
+      ],
+      "target": [
+       -2.0,
+       3.9,
+       -3.7
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "extra_hit",
+     "at": 6
+    }
+   ]
+  },
+  {
+   "id": "05a_first_time",
+   "cue": 26,
+   "set": "familyDiningDinner",
+   "setParams": {},
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      0.0,
+      -0.35
+     ],
+     "y": 1.15,
+     "yaw": 180,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "f": 14,
+       "v": "bigHappy"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 48,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       1.4,
+       4.15,
+       -4.5
+      ],
+      "target": [
+       0.0,
+       3.8,
+       -0.35
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       1.288,
+       4.122,
+       -4.168
+      ],
+      "target": [
+       0.0,
+       3.8,
+       -0.35
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   }
+  },
+  {
+   "id": "05b_meeting_parents",
+   "cue": 31,
+   "set": "familyDiningDinner",
+   "setParams": {},
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      -2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 6,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "f": 10,
+       "v": "bigHappy"
+      }
+     ]
+    },
+    {
+     "character": "mom",
+     "pos": [
+      0.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "f": 10,
+       "v": "happyArcs"
+      }
+     ]
+    },
+    {
+     "character": "emma",
+     "pos": [
+      2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": -6,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 10,
+       "v": "bigHappy"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 53,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -0.2,
+       4.4,
+       6.8
+      ],
+      "target": [
+       0.0,
+       3.55,
+       -3.2
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       -0.184,
+       4.332,
+       6.0
+      ],
+      "target": [
+       0.0,
+       3.55,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "pop_soft_in",
+     "at": 4
+    }
+   ]
+  },
+  {
+   "id": "06a_dead_center",
+   "cue": 34,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "mugGlow": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [],
+   "camera": {
+    "fov": 49,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.9,
+       3.05,
+       0.3
+      ],
+      "target": [
+       0.0,
+       2.05,
+       -2.2
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       0.828,
+       2.97,
+       0.1
+      ],
+      "target": [
+       0.0,
+       2.05,
+       -2.2
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   }
+  },
+  {
+   "id": "06b_cobalt_mug",
+   "cue": 40,
+   "set": "blueMugMacro",
+   "setParams": {
+    "item": "cobaltMugCU"
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -1.3,
+       2.25,
+       3.25
+      ],
+      "target": [
+       0.0,
+       0.9,
+       -0.1
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       -1.144,
+       2.088,
+       2.848
+      ],
+      "target": [
+       0.0,
+       0.9,
+       -0.1
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff7eb",
+      "ground": "#ab8e72",
+      "intensity": 1.9
+     },
+     "key": {
+      "color": "#fff5e2",
+      "intensity": 2.25,
+      "from": [
+       0.3,
+       0.88,
+       0.6
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#ece4d8",
+     "density": 0.0004
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.02,
+     "bloom": {
+      "strength": 0.12,
+      "radius": 0.5,
+      "threshold": 0.96
+     },
+     "ao": {
+      "radius": 1.0,
+      "intensity": 0.88
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.02,
+       1.0,
+       0.98
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "ting",
+     "at": 6
+    }
+   ]
+  },
+  {
+   "id": "07a_dad_pointed",
+   "cue": 45,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "mugGlow": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      -2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 18,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      },
+      {
+       "clip": "reachForward",
+       "at": 4
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "f": 14,
+       "v": "neutralTalk"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 49,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.4,
+       4.25,
+       2.8
+      ],
+      "target": [
+       -1.6,
+       3.45,
+       -3.2
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       0.22,
+       4.178,
+       2.26
+      ],
+      "target": [
+       -1.6,
+       3.45,
+       -3.2
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "whoosh-1",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "id": "07b_red_mug_hot",
+   "cue": 53,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "mugGlow": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      -2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 14,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      },
+      {
+       "clip": "reachForward",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "f": 16,
+       "v": "deadpan"
+      }
+     ],
+     "talk": [
+      [
+       0,
+       7
+      ],
+      [
+       17,
+       21
+      ],
+      [
+       21,
+       27
+      ],
+      [
+       27,
+       34
+      ],
+      [
+       34,
+       38
+      ],
+      [
+       38,
+       45
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -1.0,
+       4.15,
+       1.0
+      ],
+      "target": [
+       -2.0,
+       3.85,
+       -3.7
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       -1.07,
+       4.129,
+       0.671
+      ],
+      "target": [
+       -2.0,
+       3.85,
+       -3.7
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   }
+  },
+  {
+   "id": "08_chuckled_softly",
+   "cue": 59,
+   "set": "familyDiningDinner",
+   "setParams": {},
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      0.0,
+      -0.35
+     ],
+     "y": 1.15,
+     "yaw": 180,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "laugh"
+      },
+      {
+       "f": 12,
+       "v": "bigHappy"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -0.9,
+       4.15,
+       -4.1
+      ],
+      "target": [
+       0.0,
+       3.85,
+       -0.35
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       -0.828,
+       4.126,
+       -3.8
+      ],
+      "target": [
+       0.0,
+       3.85,
+       -0.35
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "id": "09a_wait_joke",
+   "cue": 62,
+   "set": "familyDiningDinner",
+   "setParams": {},
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      0.0,
+      -0.35
+     ],
+     "y": 1.15,
+     "yaw": 176,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "f": 12,
+       "v": "nervous"
+      }
+     ],
+     "look": [
+      -0.04,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.8,
+       4.15,
+       -4.0
+      ],
+      "target": [
+       0.0,
+       3.85,
+       -0.35
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       0.736,
+       4.126,
+       -3.708
+      ],
+      "target": [
+       0.0,
+       3.85,
+       -0.35
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#c4d6ee",
+      "ground": "#5c5048",
+      "intensity": 1.56
+     },
+     "key": {
+      "color": "#e2edff",
+      "intensity": 2.08,
+      "from": [
+       -0.25,
+       0.8,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#1a2030",
+     "density": 0.0018
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.96,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.98
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.08,
+      "lift": [
+       0,
+       0,
+       0.01
+      ],
+      "gain": [
+       0.95,
+       0.98,
+       1.06
+      ],
+      "gamma": 1,
+      "vignette": 0.14
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "riser",
+     "at": 0,
+     "lead": 0.9
+    }
+   ]
+  },
+  {
+   "id": "09b_nobody_smiled",
+   "cue": 66,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "mugGlow": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      -2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 6,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 18,
+       "v": "blank"
+      }
+     ],
+     "blink": false
+    },
+    {
+     "character": "mom",
+     "pos": [
+      0.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "f": 18,
+       "v": "deadpan"
+      }
+     ],
+     "blink": false
+    },
+    {
+     "character": "emma",
+     "pos": [
+      2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": -6,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 18,
+       "v": "blank"
+      }
+     ],
+     "blink": false
+    }
+   ],
+   "camera": {
+    "fov": 54,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.0,
+       4.35,
+       7.6
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -3.5
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       0.0,
+       4.322,
+       7.156
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -3.5
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#c4d6ee",
+      "ground": "#5c5048",
+      "intensity": 1.56
+     },
+     "key": {
+      "color": "#e2edff",
+      "intensity": 2.08,
+      "from": [
+       -0.25,
+       0.8,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#1a2030",
+     "density": 0.0018
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.96,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.98
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.08,
+      "lift": [
+       0,
+       0,
+       0.01
+      ],
+      "gain": [
+       0.95,
+       0.98,
+       1.06
+      ],
+      "gamma": 1,
+      "vignette": 0.14
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "hit",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "id": "10a1_her_mom",
+   "cue": 68,
+   "set": "familyDiningDinner",
+   "setParams": {},
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "mom",
+     "pos": [
+      0.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 4,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "f": 14,
+       "v": "deadpan"
+      }
+     ],
+     "blink": false
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -0.8,
+       4.3,
+       1.2
+      ],
+      "target": [
+       0.0,
+       4.1,
+       -3.7
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       -0.752,
+       4.288,
+       0.906
+      ],
+      "target": [
+       0.0,
+       4.1,
+       -3.7
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#c4d6ee",
+      "ground": "#5c5048",
+      "intensity": 1.56
+     },
+     "key": {
+      "color": "#e2edff",
+      "intensity": 2.08,
+      "from": [
+       -0.25,
+       0.8,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#1a2030",
+     "density": 0.0018
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.96,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.98
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.08,
+      "lift": [
+       0,
+       0,
+       0.01
+      ],
+      "gain": [
+       0.95,
+       0.98,
+       1.06
+      ],
+      "gamma": 1,
+      "vignette": 0.14
+     }
+    }
+   }
+  },
+  {
+   "id": "10a2_nodded_seriously",
+   "cue": 70,
+   "set": "familyDiningDinner",
+   "setParams": {},
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "mom",
+     "pos": [
+      0.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": -4,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "f": 10,
+       "v": "blank"
+      }
+     ],
+     "blink": false
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.7,
+       4.3,
+       1.3
+      ],
+      "target": [
+       0.0,
+       4.05,
+       -3.7
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       0.658,
+       4.285,
+       1.0
+      ],
+      "target": [
+       0.0,
+       4.05,
+       -3.7
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#c4d6ee",
+      "ground": "#5c5048",
+      "intensity": 1.56
+     },
+     "key": {
+      "color": "#e2edff",
+      "intensity": 2.08,
+      "from": [
+       -0.25,
+       0.8,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#1a2030",
+     "density": 0.0018
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.96,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.98
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.08,
+      "lift": [
+       0,
+       0,
+       0.01
+      ],
+      "gain": [
+       0.95,
+       0.98,
+       1.06
+      ],
+      "gamma": 1,
+      "vignette": 0.14
+     }
+    }
+   }
+  },
+  {
+   "id": "10b1_we_bought",
+   "cue": 72,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "mugGlow": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "mom",
+     "pos": [
+      0.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "f": 18,
+       "v": "deadpan"
+      }
+     ],
+     "talk": [
+      [
+       0,
+       4
+      ],
+      [
+       4,
+       10
+      ],
+      [
+       10,
+       16
+      ],
+      [
+       16,
+       21
+      ],
+      [
+       21,
+       28
+      ],
+      [
+       28,
+       34
+      ],
+      [
+       34,
+       42
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 49,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       1.1,
+       4.35,
+       1.8
+      ],
+      "target": [
+       0.0,
+       4.15,
+       -4.0
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       1.034,
+       4.338,
+       1.452
+      ],
+      "target": [
+       0.0,
+       4.15,
+       -4.0
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#c4d6ee",
+      "ground": "#5c5048",
+      "intensity": 1.56
+     },
+     "key": {
+      "color": "#e2edff",
+      "intensity": 2.08,
+      "from": [
+       -0.25,
+       0.8,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#1a2030",
+     "density": 0.0018
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.96,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.98
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.08,
+      "lift": [
+       0,
+       0,
+       0.01
+      ],
+      "gain": [
+       0.95,
+       0.98,
+       1.06
+      ],
+      "gamma": 1,
+      "vignette": 0.14
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "click",
+     "at": 4
+    }
+   ]
+  },
+  {
+   "id": "10b2_mug_paris",
+   "cue": 75,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "mugGlow": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "mom",
+     "pos": [
+      0.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 4,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "f": 10,
+       "v": "blank"
+      }
+     ],
+     "talk": [
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       5,
+       12
+      ],
+      [
+       12,
+       18
+      ],
+      [
+       18,
+       26
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 49,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -0.8,
+       4.2,
+       2.4
+      ],
+      "target": [
+       0.0,
+       3.7,
+       -3.3
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       -0.752,
+       4.17,
+       2.058
+      ],
+      "target": [
+       0.0,
+       3.7,
+       -3.3
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#c4d6ee",
+      "ground": "#5c5048",
+      "intensity": 1.56
+     },
+     "key": {
+      "color": "#e2edff",
+      "intensity": 2.08,
+      "from": [
+       -0.25,
+       0.8,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#1a2030",
+     "density": 0.0018
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.96,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.98
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.08,
+      "lift": [
+       0,
+       0,
+       0.01
+      ],
+      "gain": [
+       0.95,
+       0.98,
+       1.06
+      ],
+      "gamma": 1,
+      "vignette": 0.14
+     }
+    }
+   }
+  },
+  {
+   "id": "11a_then_emma_stared",
+   "cue": 79,
+   "set": "familyDiningDinner",
+   "setParams": {},
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "emma",
+     "pos": [
+      2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": -10,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 18,
+       "v": "blank"
+      }
+     ],
+     "blink": false
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       1.2,
+       4.15,
+       0.9
+      ],
+      "target": [
+       2.0,
+       3.9,
+       -3.7
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       1.264,
+       4.13,
+       0.532
+      ],
+      "target": [
+       2.0,
+       3.9,
+       -3.7
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#c4d6ee",
+      "ground": "#5c5048",
+      "intensity": 1.56
+     },
+     "key": {
+      "color": "#e2edff",
+      "intensity": 2.08,
+      "from": [
+       -0.25,
+       0.8,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#1a2030",
+     "density": 0.0018
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.96,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.98
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.08,
+      "lift": [
+       0,
+       0,
+       0.01
+      ],
+      "gain": [
+       0.95,
+       0.98,
+       1.06
+      ],
+      "gamma": 1,
+      "vignette": 0.14
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "whoosh-2",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "11b_straight_asked",
+   "cue": 83,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "mugGlow": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "emma",
+     "pos": [
+      2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": -8,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 16,
+       "v": "blank"
+      }
+     ],
+     "blink": false
+    }
+   ],
+   "camera": {
+    "fov": 49,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.2,
+       4.15,
+       2.6
+      ],
+      "target": [
+       1.4,
+       3.45,
+       -3.1
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       0.296,
+       4.094,
+       2.144
+      ],
+      "target": [
+       1.4,
+       3.45,
+       -3.1
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#c4d6ee",
+      "ground": "#5c5048",
+      "intensity": 1.56
+     },
+     "key": {
+      "color": "#e2edff",
+      "intensity": 2.08,
+      "from": [
+       -0.25,
+       0.8,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#1a2030",
+     "density": 0.0018
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.96,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.98
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.08,
+      "lift": [
+       0,
+       0,
+       0.01
+      ],
+      "gain": [
+       0.95,
+       0.98,
+       1.06
+      ],
+      "gamma": 1,
+      "vignette": 0.14
+     }
+    }
+   }
+  },
+  {
+   "id": "12a_babe_pass",
+   "cue": 87,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "mugGlow": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "emma",
+     "pos": [
+      2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": -6,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "f": 14,
+       "v": "neutralTalk"
+      }
+     ],
+     "talk": [
+      [
+       0,
+       8
+      ],
+      [
+       8,
+       24
+      ],
+      [
+       24,
+       30
+      ],
+      [
+       30,
+       34
+      ],
+      [
+       34,
+       41
+      ],
+      [
+       43,
+       49
+      ]
+     ],
+     "blink": false
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       2.2,
+       4.15,
+       0.8
+      ],
+      "target": [
+       2.0,
+       3.85,
+       -3.7
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       2.186,
+       4.129,
+       0.485
+      ],
+      "target": [
+       2.0,
+       3.85,
+       -3.7
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#c4d6ee",
+      "ground": "#5c5048",
+      "intensity": 1.56
+     },
+     "key": {
+      "color": "#e2edff",
+      "intensity": 2.08,
+      "from": [
+       -0.25,
+       0.8,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#1a2030",
+     "density": 0.0018
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.96,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.98
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.08,
+      "lift": [
+       0,
+       0,
+       0.01
+      ],
+      "gain": [
+       0.95,
+       0.98,
+       1.06
+      ],
+      "gamma": 1,
+      "vignette": 0.14
+     }
+    }
+   }
+  },
+  {
+   "id": "12b_red_mug_please",
+   "cue": 89,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "mugGlow": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "emma",
+     "pos": [
+      2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": -10,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "f": 14,
+       "v": "blank"
+      }
+     ],
+     "talk": [
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       6,
+       10
+      ],
+      [
+       10,
+       17
+      ],
+      [
+       19,
+       25
+      ]
+     ],
+     "blink": false
+    }
+   ],
+   "camera": {
+    "fov": 49,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -0.4,
+       4.05,
+       2.1
+      ],
+      "target": [
+       1.0,
+       3.25,
+       -2.9
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       -0.288,
+       3.986,
+       1.7
+      ],
+      "target": [
+       1.0,
+       3.25,
+       -2.9
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#c4d6ee",
+      "ground": "#5c5048",
+      "intensity": 1.56
+     },
+     "key": {
+      "color": "#e2edff",
+      "intensity": 2.08,
+      "from": [
+       -0.25,
+       0.8,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#1a2030",
+     "density": 0.0018
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.96,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.98
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.08,
+      "lift": [
+       0,
+       0,
+       0.01
+      ],
+      "gain": [
+       0.95,
+       0.98,
+       1.06
+      ],
+      "gamma": 1,
+      "vignette": 0.14
+     }
+    }
+   }
+  },
+  {
+   "id": "13_heart_pounded",
+   "cue": 93,
+   "set": "familyDiningDinner",
+   "setParams": {},
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      0.0,
+      -0.35
+     ],
+     "y": 1.15,
+     "yaw": 180,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatShock"
+      },
+      {
+       "f": 14,
+       "v": "sweatShock"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -0.4,
+       4.15,
+       -4.1
+      ],
+      "target": [
+       0.0,
+       3.85,
+       -0.35
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       -0.368,
+       4.126,
+       -3.8
+      ],
+      "target": [
+       0.0,
+       3.85,
+       -0.35
+      ]
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 14,
+      "ampDeg": [
+       0.4,
+       0.25
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#c4d6ee",
+      "ground": "#5c5048",
+      "intensity": 1.56
+     },
+     "key": {
+      "color": "#e2edff",
+      "intensity": 2.08,
+      "from": [
+       -0.25,
+       0.8,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#1a2030",
+     "density": 0.0018
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.96,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.98
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.08,
+      "lift": [
+       0,
+       0,
+       0.01
+      ],
+      "gain": [
+       0.95,
+       0.98,
+       1.06
+      ],
+      "gamma": 1,
+      "vignette": 0.14
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "extra_hit",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "id": "14a_three_pairs",
+   "cue": 96,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "mugGlow": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      -2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 10,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 18,
+       "v": "blank"
+      }
+     ],
+     "blink": false
+    },
+    {
+     "character": "mom",
+     "pos": [
+      0.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 18,
+       "v": "blank"
+      }
+     ],
+     "blink": false
+    },
+    {
+     "character": "emma",
+     "pos": [
+      2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": -10,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 18,
+       "v": "blank"
+      }
+     ],
+     "blink": false
+    }
+   ],
+   "camera": {
+    "fov": 54,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.0,
+       4.35,
+       7.8
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -3.5
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       0.0,
+       4.315,
+       7.235
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -3.5
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#c4d6ee",
+      "ground": "#5c5048",
+      "intensity": 1.56
+     },
+     "key": {
+      "color": "#e2edff",
+      "intensity": 2.08,
+      "from": [
+       -0.25,
+       0.8,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#1a2030",
+     "density": 0.0018
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.96,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.98
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.08,
+      "lift": [
+       0,
+       0,
+       0.01
+      ],
+      "gain": [
+       0.95,
+       0.98,
+       1.06
+      ],
+      "gamma": 1,
+      "vignette": 0.14
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "riser_fear",
+     "at": 0,
+     "lead": 1.6
+    }
+   ]
+  },
+  {
+   "id": "14b_locked_onto_mine",
+   "cue": 100,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "mugGlow": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      -2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 12,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "f": 16,
+       "v": "blank"
+      }
+     ],
+     "blink": false
+    },
+    {
+     "character": "mom",
+     "pos": [
+      0.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 4,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 16,
+       "v": "deadpan"
+      }
+     ],
+     "blink": false
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -0.8,
+       4.2,
+       4.6
+      ],
+      "target": [
+       -1.0,
+       3.85,
+       -3.7
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       -0.812,
+       4.179,
+       4.102
+      ],
+      "target": [
+       -1.0,
+       3.85,
+       -3.7
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#c4d6ee",
+      "ground": "#5c5048",
+      "intensity": 1.56
+     },
+     "key": {
+      "color": "#e2edff",
+      "intensity": 2.08,
+      "from": [
+       -0.25,
+       0.8,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#1a2030",
+     "density": 0.0018
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.96,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.98
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.08,
+      "lift": [
+       0,
+       0,
+       0.01
+      ],
+      "gain": [
+       0.95,
+       0.98,
+       1.06
+      ],
+      "gamma": 1,
+      "vignette": 0.14
+     }
+    }
+   }
+  },
+  {
+   "id": "15a_pressuring_me",
+   "cue": 103,
+   "set": "familyDiningDinner",
+   "setParams": {},
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      -2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 14,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "f": 10,
+       "v": "blank"
+      }
+     ],
+     "blink": false
+    },
+    {
+     "character": "mom",
+     "pos": [
+      0.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 4,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "f": 10,
+       "v": "blank"
+      }
+     ],
+     "blink": false
+    },
+    {
+     "character": "emma",
+     "pos": [
+      2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": -8,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "f": 10,
+       "v": "blank"
+      }
+     ],
+     "blink": false
+    }
+   ],
+   "camera": {
+    "fov": 54,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       2.2,
+       4.3,
+       7.2
+      ],
+      "target": [
+       0.0,
+       3.7,
+       -3.6
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       2.068,
+       4.264,
+       6.552
+      ],
+      "target": [
+       0.0,
+       3.7,
+       -3.6
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#a8c0e6",
+      "ground": "#444048",
+      "intensity": 1.42
+     },
+     "key": {
+      "color": "#cce0ff",
+      "intensity": 1.95,
+      "from": [
+       -0.2,
+       0.82,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#121826",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.15,
+      "radius": 0.55,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.02,
+      "contrast": 1.1,
+      "lift": [
+       0,
+       0,
+       0.02
+      ],
+      "gain": [
+       0.89,
+       0.95,
+       1.12
+      ],
+      "gamma": 1,
+      "vignette": 0.18
+     }
+    }
+   }
+  },
+  {
+   "id": "15b_deny_eyes",
+   "cue": 108,
+   "set": "familyDiningDinner",
+   "setParams": {},
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      0.0,
+      -0.35
+     ],
+     "y": 1.15,
+     "yaw": 180,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatNer"
+      },
+      {
+       "f": 14,
+       "v": "sweatShock"
+      }
+     ],
+     "look": [
+      0.04,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.7,
+       4.1,
+       -3.9
+      ],
+      "target": [
+       0.0,
+       3.85,
+       -0.35
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       0.651,
+       4.082,
+       -3.651
+      ],
+      "target": [
+       0.0,
+       3.85,
+       -0.35
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#a8c0e6",
+      "ground": "#444048",
+      "intensity": 1.42
+     },
+     "key": {
+      "color": "#cce0ff",
+      "intensity": 1.95,
+      "from": [
+       -0.2,
+       0.82,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#121826",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.15,
+      "radius": 0.55,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.02,
+      "contrast": 1.1,
+      "lift": [
+       0,
+       0,
+       0.02
+      ],
+      "gain": [
+       0.89,
+       0.95,
+       1.12
+      ],
+      "gamma": 1,
+      "vignette": 0.18
+     }
+    }
+   }
+  },
+  {
+   "id": "16_gripped_table",
+   "cue": 113,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "mugGlow": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      0.0,
+      -0.35
+     ],
+     "y": 1.15,
+     "yaw": 180,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      },
+      {
+       "clip": "readLetter",
+       "at": 4
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "f": 16,
+       "v": "angryFrown"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 48,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -1.5,
+       4.2,
+       -4.4
+      ],
+      "target": [
+       0.0,
+       3.25,
+       -1.2
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       -1.35,
+       4.105,
+       -4.08
+      ],
+      "target": [
+       0.0,
+       3.25,
+       -1.2
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#a8c0e6",
+      "ground": "#444048",
+      "intensity": 1.42
+     },
+     "key": {
+      "color": "#cce0ff",
+      "intensity": 1.95,
+      "from": [
+       -0.2,
+       0.82,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#121826",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.15,
+      "radius": 0.55,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.02,
+      "contrast": 1.1,
+      "lift": [
+       0,
+       0,
+       0.02
+      ],
+      "gain": [
+       0.89,
+       0.95,
+       1.12
+      ],
+      "gamma": 1,
+      "vignette": 0.18
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "whoosh-3",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "17a_im_sorry",
+   "cue": 120,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "mugGlow": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      0.0,
+      -0.35
+     ],
+     "y": 1.15,
+     "yaw": 180,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "angryFrown"
+      },
+      {
+       "f": 14,
+       "v": "angryFrown"
+      }
+     ],
+     "talk": [
+      [
+       0,
+       8
+      ],
+      [
+       8,
+       19
+      ],
+      [
+       28,
+       33
+      ],
+      [
+       33,
+       39
+      ],
+      [
+       39,
+       45
+      ],
+      [
+       45,
+       52
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       1.2,
+       4.15,
+       -4.0
+      ],
+      "target": [
+       0.0,
+       3.85,
+       -0.35
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       1.104,
+       4.126,
+       -3.708
+      ],
+      "target": [
+       0.0,
+       3.85,
+       -0.35
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#a8c0e6",
+      "ground": "#444048",
+      "intensity": 1.42
+     },
+     "key": {
+      "color": "#cce0ff",
+      "intensity": 1.95,
+      "from": [
+       -0.2,
+       0.82,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#121826",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.15,
+      "radius": 0.55,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.02,
+      "contrast": 1.1,
+      "lift": [
+       0,
+       0,
+       0.02
+      ],
+      "gain": [
+       0.89,
+       0.95,
+       1.12
+      ],
+      "gamma": 1,
+      "vignette": 0.18
+     }
+    }
+   }
+  },
+  {
+   "id": "17b_mug_is_blue",
+   "cue": 122,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "mugGlow": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      0.0,
+      -0.35
+     ],
+     "y": 1.15,
+     "yaw": 180,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      },
+      {
+       "clip": "reachForward",
+       "at": 2
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "angryFrown"
+      },
+      {
+       "f": 10,
+       "v": "grittedAngry"
+      }
+     ],
+     "talk": [
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       5
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       11,
+       17
+      ],
+      [
+       17,
+       24
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 49,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -1.1,
+       4.15,
+       -4.6
+      ],
+      "target": [
+       0.0,
+       3.6,
+       -1.0
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       -1.023,
+       4.112,
+       -4.348
+      ],
+      "target": [
+       0.0,
+       3.6,
+       -1.0
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#a8c0e6",
+      "ground": "#444048",
+      "intensity": 1.42
+     },
+     "key": {
+      "color": "#cce0ff",
+      "intensity": 1.95,
+      "from": [
+       -0.2,
+       0.82,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#121826",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.15,
+      "radius": 0.55,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.02,
+      "contrast": 1.1,
+      "lift": [
+       0,
+       0,
+       0.02
+      ],
+      "gain": [
+       0.89,
+       0.95,
+       1.12
+      ],
+      "gamma": 1,
+      "vignette": 0.18
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "hit",
+     "at": 10
+    }
+   ]
+  },
+  {
+   "id": "18_dead_silence",
+   "cue": 126,
+   "set": "familyDiningDinner",
+   "setParams": {},
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      -2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 6,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 10,
+       "v": "blank"
+      }
+     ],
+     "blink": false
+    },
+    {
+     "character": "mom",
+     "pos": [
+      0.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 10,
+       "v": "blank"
+      }
+     ],
+     "blink": false
+    },
+    {
+     "character": "emma",
+     "pos": [
+      2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": -6,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatShock"
+      },
+      {
+       "f": 10,
+       "v": "sweatShock"
+      }
+     ],
+     "blink": false
+    }
+   ],
+   "camera": {
+    "fov": 54,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.0,
+       4.35,
+       7.8
+      ],
+      "target": [
+       0.0,
+       3.55,
+       -3.4
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       0.0,
+       4.318,
+       7.352
+      ],
+      "target": [
+       0.0,
+       3.55,
+       -3.4
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#a8c0e6",
+      "ground": "#444048",
+      "intensity": 1.42
+     },
+     "key": {
+      "color": "#cce0ff",
+      "intensity": 1.95,
+      "from": [
+       -0.2,
+       0.82,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#121826",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.15,
+      "radius": 0.55,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.02,
+      "contrast": 1.1,
+      "lift": [
+       0,
+       0,
+       0.02
+      ],
+      "gain": [
+       0.89,
+       0.95,
+       1.12
+      ],
+      "gamma": 1,
+      "vignette": 0.18
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "pop_soft_in",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "19_dad_icy_cold",
+   "cue": 128,
+   "set": "familyDiningDinner",
+   "setParams": {},
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      -2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 8,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "angryFrown"
+      },
+      {
+       "f": 14,
+       "v": "grittedAngry"
+      }
+     ],
+     "blink": false
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -1.6,
+       4.15,
+       0.9
+      ],
+      "target": [
+       -2.0,
+       3.9,
+       -3.7
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       -1.632,
+       4.13,
+       0.532
+      ],
+      "target": [
+       -2.0,
+       3.9,
+       -3.7
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#a8c0e6",
+      "ground": "#444048",
+      "intensity": 1.42
+     },
+     "key": {
+      "color": "#cce0ff",
+      "intensity": 1.95,
+      "from": [
+       -0.2,
+       0.82,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#121826",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.15,
+      "radius": 0.55,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.02,
+      "contrast": 1.1,
+      "lift": [
+       0,
+       0,
+       0.02
+      ],
+      "gain": [
+       0.89,
+       0.95,
+       1.12
+      ],
+      "gamma": 1,
+      "vignette": 0.18
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "extra_hit",
+     "at": 6
+    }
+   ]
+  },
+  {
+   "id": "20_started_clapping",
+   "cue": 134,
+   "set": "familyDiningDinner",
+   "setParams": {},
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      -2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 10,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      },
+      {
+       "clip": "cheerLoop",
+       "at": 4
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "f": 8,
+       "v": "laugh"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -1.4,
+       4.35,
+       3.8
+      ],
+      "target": [
+       -2.0,
+       4.0,
+       -3.7
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       -1.43,
+       4.332,
+       3.425
+      ],
+      "target": [
+       -2.0,
+       4.0,
+       -3.7
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "clap",
+     "at": 6
+    }
+   ]
+  },
+  {
+   "id": "21a_slid_open_book",
+   "cue": 138,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "bookMode": "sliding"
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      -2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 14,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      },
+      {
+       "clip": "reachForward",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "f": 10,
+       "v": "happyArcs"
+      }
+     ]
+    },
+    {
+     "character": "mom",
+     "pos": [
+      0.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 10,
+       "v": "bigHappy"
+      }
+     ]
+    },
+    {
+     "character": "emma",
+     "pos": [
+      2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": -6,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 10,
+       "v": "bigHappy"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 54,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.6,
+       4.95,
+       6.2
+      ],
+      "target": [
+       0.0,
+       2.85,
+       -2.2
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       0.57,
+       4.845,
+       5.78
+      ],
+      "target": [
+       0.0,
+       2.85,
+       -2.2
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "whoosh_quick",
+     "at": 4
+    }
+   ]
+  },
+  {
+   "id": "21b_across_table",
+   "cue": 143,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "bookMode": "open"
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "mom",
+     "pos": [
+      0.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 10,
+       "v": "bigHappy"
+      }
+     ]
+    },
+    {
+     "character": "emma",
+     "pos": [
+      2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": -6,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 10,
+       "v": "bigHappy"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 51,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -0.4,
+       4.8,
+       4.8
+      ],
+      "target": [
+       0.55,
+       2.65,
+       -2.0
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       -0.343,
+       4.671,
+       4.392
+      ],
+      "target": [
+       0.55,
+       2.65,
+       -2.0
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   }
+  },
+  {
+   "id": "22a_asch_study",
+   "cue": 146,
+   "set": "blueMugMacro",
+   "setParams": {
+    "item": "aschBook"
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [],
+   "camera": {
+    "fov": 50,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.0,
+       8.6,
+       3.7
+      ],
+      "target": [
+       0.0,
+       0.15,
+       0.9
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       0.0,
+       8.262,
+       3.588
+      ],
+      "target": [
+       0.0,
+       0.15,
+       0.9
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff7eb",
+      "ground": "#ab8e72",
+      "intensity": 1.9
+     },
+     "key": {
+      "color": "#fff5e2",
+      "intensity": 2.25,
+      "from": [
+       0.3,
+       0.88,
+       0.6
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#ece4d8",
+     "density": 0.0004
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.02,
+     "bloom": {
+      "strength": 0.12,
+      "radius": 0.5,
+      "threshold": 0.96
+     },
+     "ao": {
+      "radius": 1.0,
+      "intensity": 0.88
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.02,
+       1.0,
+       0.98
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "ting",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "id": "22b_75_pct",
+   "cue": 149,
+   "set": "blueMugMacro",
+   "setParams": {
+    "item": "aschBook"
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [],
+   "camera": {
+    "fov": 49,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.92,
+       6.9,
+       3.0
+      ],
+      "target": [
+       0.92,
+       0.15,
+       0.82
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       0.92,
+       6.562,
+       2.891
+      ],
+      "target": [
+       0.92,
+       0.15,
+       0.82
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff7eb",
+      "ground": "#ab8e72",
+      "intensity": 1.9
+     },
+     "key": {
+      "color": "#fff5e2",
+      "intensity": 2.25,
+      "from": [
+       0.3,
+       0.88,
+       0.6
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#ece4d8",
+     "density": 0.0004
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.02,
+     "bloom": {
+      "strength": 0.12,
+      "radius": 0.5,
+      "threshold": 0.96
+     },
+     "ao": {
+      "radius": 1.0,
+      "intensity": 0.88
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.02,
+       1.0,
+       0.98
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "bell_pop",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "id": "22c_fit_in",
+   "cue": 151,
+   "set": "blueMugMacro",
+   "setParams": {
+    "item": "aschBook"
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [],
+   "camera": {
+    "fov": 48,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.96,
+       6.3,
+       2.7
+      ],
+      "target": [
+       0.96,
+       0.15,
+       0.8
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       0.96,
+       5.992,
+       2.605
+      ],
+      "target": [
+       0.96,
+       0.15,
+       0.8
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff7eb",
+      "ground": "#ab8e72",
+      "intensity": 1.9
+     },
+     "key": {
+      "color": "#fff5e2",
+      "intensity": 2.25,
+      "from": [
+       0.3,
+       0.88,
+       0.6
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#ece4d8",
+     "density": 0.0004
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.02,
+     "bloom": {
+      "strength": 0.12,
+      "radius": 0.5,
+      "threshold": 0.96
+     },
+     "ao": {
+      "radius": 1.0,
+      "intensity": 0.88
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.02,
+       1.0,
+       0.98
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   }
+  },
+  {
+   "id": "23_he_smiled",
+   "cue": 155,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "bookMode": "open"
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      -2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 8,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "f": 12,
+       "v": "happyArcs"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -1.4,
+       4.15,
+       0.9
+      ],
+      "target": [
+       -2.0,
+       3.9,
+       -3.7
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       -1.442,
+       4.133,
+       0.578
+      ],
+      "target": [
+       -2.0,
+       3.9,
+       -3.7
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   }
+  },
+  {
+   "id": "24a_exes_called",
+   "cue": 157,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "bookMode": "open"
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      -2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 12,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 10,
+       "v": "bigHappy"
+      }
+     ],
+     "talk": [
+      [
+       0,
+       8
+      ],
+      [
+       8,
+       17
+      ],
+      [
+       17,
+       21
+      ],
+      [
+       21,
+       27
+      ],
+      [
+       27,
+       30
+      ],
+      [
+       30,
+       37
+      ],
+      [
+       37,
+       42
+      ],
+      [
+       42,
+       51
+      ]
+     ]
+    },
+    {
+     "character": "mom",
+     "pos": [
+      0.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "f": 10,
+       "v": "happyArcs"
+      }
+     ]
+    },
+    {
+     "character": "emma",
+     "pos": [
+      2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": -12,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 10,
+       "v": "bigHappy"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 54,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.0,
+       4.35,
+       7.8
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -3.6
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       0.0,
+       4.315,
+       7.23
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -3.6
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "pop_soft_in",
+     "at": 4
+    }
+   ]
+  },
+  {
+   "id": "24b_red_in_seconds",
+   "cue": 161,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "bookMode": "open"
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "emma",
+     "pos": [
+      2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": -10,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 14,
+       "v": "laugh"
+      }
+     ]
+    },
+    {
+     "character": "mom",
+     "pos": [
+      0.4,
+      -3.7
+     ],
+     "yaw": 82,
+     "clips": [
+      {
+       "clip": "walk",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 10,
+       "v": "bigHappy"
+      }
+     ],
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        0.4,
+        -3.7
+       ]
+      },
+      {
+       "f": 32,
+       "pos": [
+        3.8,
+        -3.5
+       ]
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 52,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       1.4,
+       4.35,
+       5.4
+      ],
+      "target": [
+       2.0,
+       3.7,
+       -3.6
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       1.442,
+       4.304,
+       4.77
+      ],
+      "target": [
+       2.0,
+       3.7,
+       -3.6
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   }
+  },
+  {
+   "id": "25_someone_with_spine",
+   "cue": 165,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "bookMode": "open"
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      -2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 14,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "f": 18,
+       "v": "smug"
+      }
+     ],
+     "talk": [
+      [
+       0,
+       4
+      ],
+      [
+       4,
+       8
+      ],
+      [
+       8,
+       16
+      ],
+      [
+       16,
+       20
+      ],
+      [
+       20,
+       23
+      ],
+      [
+       23,
+       33
+      ]
+     ]
+    },
+    {
+     "character": "emma",
+     "pos": [
+      2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": -8,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 10,
+       "v": "bigHappy"
+      }
+     ]
+    },
+    {
+     "character": "mom",
+     "pos": [
+      4.6,
+      -3.4
+     ],
+     "yaw": 88,
+     "clips": [
+      {
+       "clip": "walk",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 10,
+       "v": "bigHappy"
+      }
+     ],
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        4.6,
+        -3.4
+       ]
+      },
+      {
+       "f": 44,
+       "pos": [
+        9.8,
+        -3.6
+       ]
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 55,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.8,
+       4.5,
+       9.4
+      ],
+      "target": [
+       1.7,
+       3.65,
+       -3.5
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       0.845,
+       4.457,
+       8.755
+      ],
+      "target": [
+       1.7,
+       3.65,
+       -3.5
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "snap",
+     "at": 10
+    }
+   ]
+  },
+  {
+   "id": "26_sighed_relief",
+   "cue": 171,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "bookMode": "open"
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      0.0,
+      -0.35
+     ],
+     "y": 1.15,
+     "yaw": 180,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 16,
+       "v": "worried"
+      }
+     ],
+     "look": [
+      -0.04,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -1.0,
+       4.15,
+       -4.1
+      ],
+      "target": [
+       0.0,
+       3.85,
+       -0.35
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       -0.93,
+       4.129,
+       -3.837
+      ],
+      "target": [
+       0.0,
+       3.85,
+       -0.35
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "pop_b",
+     "at": 4
+    }
+   ]
+  },
+  {
+   "id": "27a_mom_walked_out",
+   "cue": 175,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "bookMode": "open"
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "mom",
+     "pos": [
+      11.4,
+      -3.8
+     ],
+     "yaw": -84,
+     "clips": [
+      {
+       "clip": "walk",
+       "at": 0
+      },
+      {
+       "clip": "presentPlate",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 10,
+       "v": "bigHappy"
+      }
+     ],
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        11.4,
+        -3.8
+       ]
+      },
+      {
+       "f": 20,
+       "pos": [
+        8.4,
+        -3.2
+       ]
+      }
+     ],
+     "prop": "burntPie"
+    }
+   ],
+   "camera": {
+    "fov": 54,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       3.6,
+       4.5,
+       2.6
+      ],
+      "target": [
+       9.8,
+       2.85,
+       -3.6
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       4.096,
+       4.368,
+       2.104
+      ],
+      "target": [
+       9.8,
+       2.85,
+       -3.6
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "transition",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "27b_holding_pitch_black",
+   "cue": 178,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "bookMode": "open"
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "mom",
+     "pos": [
+      7.8,
+      -3.1
+     ],
+     "yaw": -78,
+     "clips": [
+      {
+       "clip": "walk",
+       "at": 0
+      },
+      {
+       "clip": "presentPlate",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "f": 10,
+       "v": "happyArcs"
+      }
+     ],
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        7.8,
+        -3.1
+       ]
+      },
+      {
+       "f": 27,
+       "pos": [
+        3.6,
+        -2.6
+       ]
+      }
+     ],
+     "prop": "burntPie"
+    },
+    {
+     "character": "emma",
+     "pos": [
+      2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 35,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatShock"
+      },
+      {
+       "f": 10,
+       "v": "sweatShock"
+      }
+     ],
+     "look": [
+      -0.04,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 54,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       3.2,
+       4.45,
+       7.0
+      ],
+      "target": [
+       4.6,
+       3.5,
+       -3.0
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       3.284,
+       4.393,
+       6.4
+      ],
+      "target": [
+       4.6,
+       3.5,
+       -3.0
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   }
+  },
+  {
+   "id": "28_smoking_burnt_pie",
+   "cue": 181,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "pieOnTable": true,
+    "bookMode": "open"
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "mom",
+     "pos": [
+      1.1,
+      -3.8
+     ],
+     "yaw": -12,
+     "clips": [
+      {
+       "clip": "rest",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 10,
+       "v": "bigHappy"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 52,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       1.0,
+       4.2,
+       4.2
+      ],
+      "target": [
+       0.55,
+       2.75,
+       -2.4
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       0.964,
+       4.084,
+       3.672
+      ],
+      "target": [
+       0.55,
+       2.75,
+       -2.4
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "hiss",
+     "at": 2
+    },
+    {
+     "type": "extra_hit",
+     "at": 6
+    }
+   ]
+  },
+  {
+   "id": "29a_dad_grinned",
+   "cue": 184,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "pieOnTable": true,
+    "bookMode": "open"
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      -2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 14,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "f": 12,
+       "v": "bigHappy"
+      }
+     ]
+    },
+    {
+     "character": "mom",
+     "pos": [
+      -0.85,
+      -4.0
+     ],
+     "yaw": 4,
+     "clips": [
+      {
+       "clip": "rest",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 10,
+       "v": "bigHappy"
+      }
+     ]
+    },
+    {
+     "character": "emma",
+     "pos": [
+      2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": -12,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatNer"
+      },
+      {
+       "f": 10,
+       "v": "nervous"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 54,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.0,
+       4.35,
+       7.8
+      ],
+      "target": [
+       0.0,
+       3.45,
+       -2.5
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       0.0,
+       4.305,
+       7.285
+      ],
+      "target": [
+       0.0,
+       3.45,
+       -2.5
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "pop_soft_in",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "id": "29b_hows_moms_pie",
+   "cue": 186,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "pieOnTable": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      -2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 10,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "f": 14,
+       "v": "bigHappy"
+      }
+     ],
+     "talk": [
+      [
+       0,
+       6
+      ],
+      [
+       6,
+       15
+      ],
+      [
+       15,
+       21
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -1.3,
+       4.15,
+       0.9
+      ],
+      "target": [
+       -2.0,
+       3.9,
+       -3.7
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       -1.349,
+       4.133,
+       0.578
+      ],
+      "target": [
+       -2.0,
+       3.9,
+       -3.7
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   }
+  },
+  {
+   "id": "30a_behind_him",
+   "cue": 189,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "pieOnTable": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      -2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 16,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "f": 10,
+       "v": "happyArcs"
+      }
+     ],
+     "look": [
+      0.03,
+      0
+     ]
+    },
+    {
+     "character": "emma",
+     "pos": [
+      2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": -14,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      },
+      {
+       "clip": "shrugOut",
+       "at": 2
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatShock"
+      },
+      {
+       "f": 14,
+       "v": "sweatShock"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 54,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.0,
+       4.3,
+       7.4
+      ],
+      "target": [
+       0.0,
+       3.6,
+       -3.4
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       0.0,
+       4.265,
+       6.86
+      ],
+      "target": [
+       0.0,
+       3.6,
+       -3.4
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   }
+  },
+  {
+   "id": "30b_emma_whispered",
+   "cue": 191,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "pieOnTable": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "mom",
+     "pos": [
+      -0.85,
+      -4.0
+     ],
+     "yaw": 8,
+     "clips": [
+      {
+       "clip": "rest",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 10,
+       "v": "bigHappy"
+      }
+     ]
+    },
+    {
+     "character": "emma",
+     "pos": [
+      2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": -14,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      },
+      {
+       "clip": "shrugOut",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatShock"
+      },
+      {
+       "f": 14,
+       "v": "nervous"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       1.3,
+       4.2,
+       3.6
+      ],
+      "target": [
+       1.6,
+       3.85,
+       -3.6
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       1.321,
+       4.176,
+       3.096
+      ],
+      "target": [
+       1.6,
+       3.85,
+       -3.6
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "whoosh_quick",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "id": "31_say_delicious",
+   "cue": 194,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "pieOnTable": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "emma",
+     "pos": [
+      2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": -10,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      },
+      {
+       "clip": "shrugOut",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatShock"
+      },
+      {
+       "f": 12,
+       "v": "sweatNer"
+      }
+     ],
+     "talk": [
+      [
+       0,
+       6
+      ],
+      [
+       6,
+       25
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       1.6,
+       4.15,
+       0.9
+      ],
+      "target": [
+       2.0,
+       3.9,
+       -3.7
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       1.628,
+       4.133,
+       0.578
+      ],
+      "target": [
+       2.0,
+       3.9,
+       -3.7
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "32_stared_at_smoke",
+   "cue": 196,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "pieOnTable": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      0.0,
+      -0.35
+     ],
+     "y": 1.15,
+     "yaw": 180,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatShock"
+      },
+      {
+       "f": 20,
+       "v": "bigHappy"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 49,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       1.0,
+       4.15,
+       -4.5
+      ],
+      "target": [
+       0.0,
+       3.75,
+       -0.5
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       0.92,
+       4.118,
+       -4.18
+      ],
+      "target": [
+       0.0,
+       3.75,
+       -0.5
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "riser",
+     "at": 0,
+     "lead": 1.3
+    }
+   ]
+  },
+  {
+   "id": "33a_best_pie_ever",
+   "cue": 203,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "pieOnTable": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      0.0,
+      -0.35
+     ],
+     "y": 1.15,
+     "yaw": 180,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      },
+      {
+       "clip": "shrugOut",
+       "at": 2
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "f": 12,
+       "v": "happyArcs"
+      }
+     ],
+     "talk": [
+      [
+       0,
+       6
+      ],
+      [
+       6,
+       14
+      ],
+      [
+       14,
+       19
+      ],
+      [
+       19,
+       22
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 49,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -1.3,
+       4.15,
+       -4.6
+      ],
+      "target": [
+       0.0,
+       3.85,
+       -0.5
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       -1.196,
+       4.126,
+       -4.272
+      ],
+      "target": [
+       0.0,
+       3.85,
+       -0.5
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "snap",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "id": "33b_tasted_finale",
+   "cue": 206,
+   "set": "familyDiningDinner",
+   "setParams": {
+    "pieOnTable": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      -2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": 10,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "laugh"
+      },
+      {
+       "f": 10,
+       "v": "happyArcs"
+      }
+     ]
+    },
+    {
+     "character": "mom",
+     "pos": [
+      -0.85,
+      -4.0
+     ],
+     "yaw": 4,
+     "clips": [
+      {
+       "clip": "rest",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 10,
+       "v": "bigHappy"
+      }
+     ]
+    },
+    {
+     "character": "emma",
+     "pos": [
+      2.0,
+      -3.7
+     ],
+     "y": 1.15,
+     "yaw": -12,
+     "clips": [
+      {
+       "clip": "sit",
+       "at": 0
+      }
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "laugh"
+      },
+      {
+       "f": 10,
+       "v": "happyArcs"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 54,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -0.3,
+       4.3,
+       6.8
+      ],
+      "target": [
+       0.0,
+       3.45,
+       -2.8
+      ]
+     },
+     {
+      "f": 48,
+      "pos": [
+       -0.33,
+       4.385,
+       7.76
+      ],
+      "target": [
+       0.0,
+       3.45,
+       -2.8
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#fff2dd",
+      "ground": "#7c6044",
+      "intensity": 1.82
+     },
+     "key": {
+      "color": "#ffe5bc",
+      "intensity": 2.38,
+      "from": [
+       -0.3,
+       0.86,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8cebc",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.16,
+      "radius": 0.55,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.05,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.06
+     }
+    }
+   },
+   "sfx": [
+    {
+     "type": "bell_pop",
+     "at": 4
+    }
+   ]
+  }
+ ]
+}

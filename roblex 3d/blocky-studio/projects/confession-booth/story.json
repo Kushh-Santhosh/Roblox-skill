@@ -1,0 +1,7798 @@
+{
+ "audio": "audio/confession-booth.wav",
+ "width": 720,
+ "height": 1280,
+ "names": [
+  "Emily",
+  "Jake",
+  "Father",
+  "God"
+ ],
+ "sfx": [],
+ "endHoldFrames": 30,
+ "shots": [
+  {
+   "id": "01_dressed_priest",
+   "cue": 0,
+   "set": "churchInterior",
+   "setParams": {
+    "boothDoor": "closed",
+    "frontDoorsOpen": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      0.0,
+      -6.5
+     ],
+     "yaw": 12,
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "f": 18,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "shrugOut",
+       "at": 8
+      }
+     ],
+     "look": [
+      0.02,
+      0.03
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 48,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       1.4,
+       4.3,
+       2.8
+      ],
+      "target": [
+       0.0,
+       3.6,
+       -6.5
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.092,
+       4.238,
+       0.754
+      ],
+      "target": [
+       0.0,
+       3.6,
+       -6.5
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "whoosh-1",
+     "at": 0
+    },
+    {
+     "type": "pop_soft_in",
+     "at": 8
+    }
+   ]
+  },
+  {
+   "id": "02_snuck_booth",
+   "cue": 6,
+   "set": "churchInterior",
+   "setParams": {
+    "boothDoor": "opening",
+    "frontDoorsOpen": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      2.8,
+      -3.0
+     ],
+     "yaw": 76,
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "f": 14,
+       "v": "laugh"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "walk",
+       "at": 0
+      }
+     ],
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        2.8,
+        -3.0
+       ]
+      },
+      {
+       "f": 30,
+       "pos": [
+        6.4,
+        -3.0
+       ]
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       7.6,
+       4.1,
+       3.2
+      ],
+      "target": [
+       4.6,
+       3.6,
+       -3.0
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       7.0,
+       4.06,
+       1.96
+      ],
+      "target": [
+       4.6,
+       3.6,
+       -3.0
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "transition",
+     "at": 4
+    },
+    {
+     "type": "click",
+     "at": 18
+    }
+   ]
+  },
+  {
+   "id": "03_as_a_prank",
+   "cue": 12,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 10,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "laugh"
+      },
+      {
+       "f": 18,
+       "v": "smug"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessSit",
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -2.0,
+       3.95,
+       5.4
+      ],
+      "target": [
+       -2.0,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -2.0,
+       3.934,
+       4.504
+      ],
+      "target": [
+       -2.0,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "bell_pop",
+     "at": 6
+    }
+   ]
+  },
+  {
+   "id": "04_five_secs",
+   "cue": 15,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 20,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 14,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "look": [
+      0.04,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -2.0,
+       3.95,
+       5.3
+      ],
+      "target": [
+       -1.81,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.823,
+       3.936,
+       4.53
+      ],
+      "target": [
+       -1.81,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "clock_tick",
+     "at": 2
+    },
+    {
+     "type": "clock_tick",
+     "at": 14
+    }
+   ]
+  },
+  {
+   "id": "05a_someone_actually",
+   "cue": 18,
+   "set": "churchInterior",
+   "setParams": {
+    "boothDoor": "open",
+    "frontDoorsOpen": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "emily",
+     "pos": [
+      2.8,
+      -3.0
+     ],
+     "yaw": 76,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "f": 14,
+       "v": "blank"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "walk",
+       "at": 0
+      }
+     ],
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        2.8,
+        -3.0
+       ]
+      },
+      {
+       "f": 24,
+       "pos": [
+        5.0,
+        -3.0
+       ]
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       6.6,
+       4.1,
+       3.8
+      ],
+      "target": [
+       3.8,
+       3.6,
+       -3.0
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       6.096,
+       4.064,
+       2.576
+      ],
+      "target": [
+       3.8,
+       3.6,
+       -3.0
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "whoosh-1",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "05b_walked_in",
+   "cue": 20,
+   "set": "churchInterior",
+   "setParams": {
+    "boothDoor": "slamming",
+    "frontDoorsOpen": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "emily",
+     "pos": [
+      5.0,
+      -3.0
+     ],
+     "yaw": 82,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "f": 10,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "walk",
+       "at": 0
+      }
+     ],
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        4.8,
+        -3.0
+       ]
+      },
+      {
+       "f": 22,
+       "pos": [
+        6.8,
+        -3.0
+       ]
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 48,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       5.4,
+       4.2,
+       4.2
+      ],
+      "target": [
+       5.8,
+       3.6,
+       -3.0
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       5.48,
+       4.152,
+       2.76
+      ],
+      "target": [
+       5.8,
+       3.6,
+       -3.0
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "click",
+     "at": 16
+    },
+    {
+     "type": "drop",
+     "at": 18
+    }
+   ]
+  },
+  {
+   "id": "06_i_froze",
+   "cue": 22,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 22,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatShock"
+      },
+      {
+       "f": 10,
+       "v": "sweatNer"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "look": [
+      0.04,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -2.2,
+       3.95,
+       5.2
+      ],
+      "target": [
+       -1.79,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -2.139,
+       3.935,
+       4.39
+      ],
+      "target": [
+       -1.79,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "hit",
+     "at": 4
+    }
+   ]
+  },
+  {
+   "id": "07_girlfriend_emily",
+   "cue": 27,
+   "set": "parkDate",
+   "setParams": {},
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#eef4ff",
+      "ground": "#7c9466",
+      "intensity": 1.85
+     },
+     "key": {
+      "color": "#fff5dc",
+      "intensity": 2.55,
+      "from": [
+       0.45,
+       0.85,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d6ecff",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.6,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.12,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.02,
+       1.01,
+       0.98
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -1.15,
+      -2.5
+     ],
+     "yaw": 12,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "f": 16,
+       "v": "laugh"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "rest",
+       "at": 0
+      }
+     ],
+     "look": [
+      0.04,
+      0
+     ]
+    },
+    {
+     "character": "emily",
+     "pos": [
+      1.15,
+      -2.5
+     ],
+     "yaw": -14,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "f": 16,
+       "v": "laugh"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "rest",
+       "at": 0
+      }
+     ],
+     "look": [
+      -0.04,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 52,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.0,
+       4.2,
+       7.6
+      ],
+      "target": [
+       0.0,
+       3.9,
+       -2.5
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.0,
+       4.181,
+       5.984
+      ],
+      "target": [
+       0.0,
+       3.9,
+       -2.5
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 4
+    },
+    {
+     "type": "ting",
+     "at": 12
+    }
+   ]
+  },
+  {
+   "id": "08_panicked_whisper",
+   "cue": 32,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 24,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatNer"
+      },
+      {
+       "f": 18,
+       "v": "sweatShock"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -1.3,
+       3.95,
+       5.3
+      ],
+      "target": [
+       -1.78,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.372,
+       3.935,
+       4.475
+      ],
+      "target": [
+       -1.78,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "whoosh_quick",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "09_go_ahead_child",
+   "cue": 36,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 28,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatNer"
+      },
+      {
+       "f": 10,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      36,
+      42
+     ]
+    },
+    {
+     "character": "emily",
+     "pos": [
+      2.0,
+      -0.35
+     ],
+     "yaw": -22,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "f": 10,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessSit",
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.0,
+       3.95,
+       8.8
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -0.35
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.0,
+       3.931,
+       7.336
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -0.35
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "pop_soft_in",
+     "at": 4
+    }
+   ]
+  },
+  {
+   "id": "10_god_listening",
+   "cue": 40,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 24,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatNer"
+      },
+      {
+       "f": 10,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      40,
+      42
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -1.0,
+       3.95,
+       5.3
+      ],
+      "target": [
+       -1.78,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.117,
+       3.935,
+       4.475
+      ],
+      "target": [
+       -1.78,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "11_she_sighed",
+   "cue": 43,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "emily",
+     "pos": [
+      2.0,
+      -0.35
+     ],
+     "yaw": -14,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "crying"
+      },
+      {
+       "f": 14,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessSit",
+       "at": 0
+      }
+     ],
+     "talk": [
+      45,
+      57
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       2.2,
+       3.95,
+       5.2
+      ],
+      "target": [
+       2.0,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       2.022,
+       3.936,
+       4.444
+      ],
+      "target": [
+       2.0,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "drip",
+     "at": 6
+    }
+   ]
+  },
+  {
+   "id": "12_dont_love_bf",
+   "cue": 46,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "emily",
+     "pos": [
+      2.0,
+      -0.35
+     ],
+     "yaw": -24,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "f": 18,
+       "v": "crying"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      46,
+      50
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       1.0,
+       3.95,
+       5.3
+      ],
+      "target": [
+       1.78,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.125,
+       3.934,
+       4.42
+      ],
+      "target": [
+       1.78,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "extra_hit",
+     "at": 12
+    }
+   ]
+  },
+  {
+   "id": "13a_cheating_on_him",
+   "cue": 51,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 18,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 14,
+       "v": "sweatShock"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessSit",
+       "at": 0
+      }
+     ]
+    },
+    {
+     "character": "emily",
+     "pos": [
+      2.0,
+      -0.35
+     ],
+     "yaw": -26,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "crying"
+      },
+      {
+       "f": 10,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      51,
+      57
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.0,
+       3.95,
+       8.7
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -0.35
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.0,
+       3.931,
+       7.252
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -0.35
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "riser_fear",
+     "at": 2,
+     "lead": 1.1
+    }
+   ]
+  },
+  {
+   "id": "13b_every_weekend",
+   "cue": 56,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "emily",
+     "pos": [
+      2.0,
+      -0.35
+     ],
+     "yaw": -18,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "f": 16,
+       "v": "crying"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      56,
+      57
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       1.4,
+       3.95,
+       5.2
+      ],
+      "target": [
+       1.83,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.464,
+       3.935,
+       4.39
+      ],
+      "target": [
+       1.83,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "extra_hit",
+     "at": 8
+    }
+   ]
+  },
+  {
+   "id": "14_what_shock",
+   "cue": 58,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 14,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatShock"
+      },
+      {
+       "f": 10,
+       "v": "sweatNer"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      58,
+      58
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -2.0,
+       3.95,
+       5.1
+      ],
+      "target": [
+       -1.87,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.977,
+       3.932,
+       4.146
+      ],
+      "target": [
+       -1.87,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 16,
+      "ampDeg": [
+       0.65,
+       0.45
+      ],
+      "decay": 0.85
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sound": "hit",
+   "sfx": [
+    {
+     "type": "extra_hit",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "15_deep_breath",
+   "cue": 59,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 14,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "angryFrown"
+      },
+      {
+       "f": 16,
+       "v": "grittedAngry"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessSit",
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -2.3,
+       3.95,
+       5.2
+      ],
+      "target": [
+       -2.0,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -2.078,
+       3.936,
+       4.444
+      ],
+      "target": [
+       -2.0,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "riser",
+     "at": 0,
+     "lead": 1.0
+    }
+   ]
+  },
+  {
+   "id": "16_and_said",
+   "cue": 64,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 16,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "grittedAngry"
+      },
+      {
+       "f": 10,
+       "v": "furiousRed"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -2.0,
+       3.95,
+       5.1
+      ],
+      "target": [
+       -1.85,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.973,
+       3.932,
+       4.146
+      ],
+      "target": [
+       -1.85,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "fire",
+     "at": 8
+    }
+   ]
+  },
+  {
+   "id": "17_god_very",
+   "cue": 66,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 28,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "furiousRed"
+      },
+      {
+       "f": 10,
+       "v": "rageScream"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      66,
+      69
+     ]
+    },
+    {
+     "character": "emily",
+     "pos": [
+      2.0,
+      -0.35
+     ],
+     "yaw": -16,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "crying"
+      },
+      {
+       "f": 10,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessSit",
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.0,
+       3.95,
+       8.7
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -0.35
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.0,
+       3.931,
+       7.252
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -0.35
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "whoosh-2",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "18_disappointed",
+   "cue": 69,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 20,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "furiousRed"
+      },
+      {
+       "f": 18,
+       "v": "rageScream"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      69,
+      71
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -1.4,
+       3.75,
+       5.1
+      ],
+      "target": [
+       -1.81,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.466,
+       3.747,
+       4.252
+      ],
+      "target": [
+       -1.81,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 4,
+      "f1": 22,
+      "ampDeg": [
+       0.65,
+       0.45
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "19_repent_leave",
+   "cue": 72,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 14,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "rageScream"
+      },
+      {
+       "f": 10,
+       "v": "furiousRed"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      72,
+      75
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 43,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -2.0,
+       3.95,
+       5.0
+      ],
+      "target": [
+       -1.87,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.979,
+       3.934,
+       4.168
+      ],
+      "target": [
+       -1.87,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 30,
+      "ampDeg": [
+       0.75,
+       0.5
+      ],
+      "decay": 0.9
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "hit",
+     "at": 2
+    },
+    {
+     "type": "thunder",
+     "at": 10
+    }
+   ]
+  },
+  {
+   "id": "20_emily_bursts_out",
+   "cue": 76,
+   "set": "churchInterior",
+   "setParams": {
+    "boothDoor": "open",
+    "frontDoorsOpen": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "emily",
+     "pos": [
+      7.0,
+      -3.0
+     ],
+     "yaw": -95,
+     "faces": [
+      {
+       "f": 0,
+       "v": "crying"
+      },
+      {
+       "f": 10,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "runLeaning",
+       "at": 0
+      }
+     ],
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        7.0,
+        -3.0
+       ]
+      },
+      {
+       "f": 30,
+       "pos": [
+        0.4,
+        -1.0
+       ]
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 48,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -4.5,
+       4.4,
+       6.2
+      ],
+      "target": [
+       2.8,
+       3.4,
+       -2.0
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -2.894,
+       4.312,
+       4.396
+      ],
+      "target": [
+       2.8,
+       3.4,
+       -2.0
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "whoosh-3",
+     "at": 0
+    },
+    {
+     "type": "click",
+     "at": 4
+    }
+   ]
+  },
+  {
+   "id": "21_emily_runs_exit",
+   "cue": 78,
+   "set": "churchInterior",
+   "setParams": {
+    "boothDoor": "open",
+    "frontDoorsOpen": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "emily",
+     "pos": [
+      0.0,
+      1.0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "crying"
+      },
+      {
+       "f": 10,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "runLeaning",
+       "at": 0
+      }
+     ],
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        0.0,
+        0.5
+       ]
+      },
+      {
+       "f": 34,
+       "pos": [
+        0.0,
+        15.5
+       ]
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 48,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       1.8,
+       4.6,
+       -4.5
+      ],
+      "target": [
+       0.0,
+       3.5,
+       9.0
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.404,
+       4.503,
+       -1.53
+      ],
+      "target": [
+       0.0,
+       3.5,
+       9.0
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "drip",
+     "at": 6
+    },
+    {
+     "type": "transition",
+     "at": 20
+    }
+   ]
+  },
+  {
+   "id": "22_next_dad_in",
+   "cue": 80,
+   "set": "churchInterior",
+   "setParams": {
+    "boothDoor": "opening",
+    "frontDoorsOpen": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      3.0,
+      -3.0
+     ],
+     "yaw": 76,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 18,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "walk",
+       "at": 0
+      }
+     ],
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        3.0,
+        -3.0
+       ]
+      },
+      {
+       "f": 36,
+       "pos": [
+        6.6,
+        -3.0
+       ]
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       7.2,
+       4.1,
+       4.0
+      ],
+      "target": [
+       4.6,
+       3.6,
+       -3.0
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       6.68,
+       4.06,
+       2.6
+      ],
+      "target": [
+       4.6,
+       3.6,
+       -3.0
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "pop_soft_in",
+     "at": 4
+    },
+    {
+     "type": "click",
+     "at": 24
+    }
+   ]
+  },
+  {
+   "id": "23_disguised_voice",
+   "cue": 86,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 22,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatNer"
+      },
+      {
+       "f": 18,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      92,
+      94
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -1.3,
+       3.95,
+       5.3
+      ],
+      "target": [
+       -1.79,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.373,
+       3.935,
+       4.475
+      ],
+      "target": [
+       -1.79,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "whoosh_quick",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "id": "24_go_ahead_brother",
+   "cue": 92,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 26,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "f": 10,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      92,
+      94
+     ]
+    },
+    {
+     "character": "dad",
+     "pos": [
+      2.0,
+      -0.35
+     ],
+     "yaw": -20,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 14,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessSit",
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.0,
+       3.95,
+       8.7
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -0.35
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.0,
+       3.931,
+       7.252
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -0.35
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "click",
+     "at": 6
+    }
+   ]
+  },
+  {
+   "id": "25_hiding_secret",
+   "cue": 95,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      2.0,
+      -0.35
+     ],
+     "yaw": -16,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "f": 16,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      97,
+      105
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       2.2,
+       3.95,
+       5.3
+      ],
+      "target": [
+       1.85,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.998,
+       3.935,
+       4.475
+      ],
+      "target": [
+       1.85,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "riser_fear",
+     "at": 6,
+     "lead": 1.0
+    }
+   ]
+  },
+  {
+   "id": "26_from_family",
+   "cue": 102,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      2.0,
+      -0.35
+     ],
+     "yaw": -22,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "f": 10,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      102,
+      105
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       1.1,
+       3.95,
+       5.3
+      ],
+      "target": [
+       1.79,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.204,
+       3.935,
+       4.475
+      ],
+      "target": [
+       1.79,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "27_i_asked",
+   "cue": 106,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 18,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 10,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      108,
+      109
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -2.2,
+       3.95,
+       5.3
+      ],
+      "target": [
+       -1.83,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -2.145,
+       3.935,
+       4.475
+      ],
+      "target": [
+       -1.83,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "28_what_secret",
+   "cue": 108,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 24,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "f": 10,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      108,
+      109
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -1.1,
+       3.95,
+       5.3
+      ],
+      "target": [
+       -1.78,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.202,
+       3.935,
+       4.475
+      ],
+      "target": [
+       -1.78,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "extra_click",
+     "at": 4
+    }
+   ]
+  },
+  {
+   "id": "29_he_whispered",
+   "cue": 110,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      2.0,
+      -0.35
+     ],
+     "yaw": -20,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "f": 10,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       1.6,
+       3.95,
+       5.3
+      ],
+      "target": [
+       1.81,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.632,
+       3.935,
+       4.475
+      ],
+      "target": [
+       1.81,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "riser",
+     "at": 0,
+     "lead": 1.0
+    }
+   ]
+  },
+  {
+   "id": "30_son_not_mine",
+   "cue": 112,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      2.0,
+      -0.35
+     ],
+     "yaw": -16,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "f": 14,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      112,
+      116
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       2.0,
+       3.95,
+       5.2
+      ],
+      "target": [
+       1.85,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.828,
+       3.935,
+       4.39
+      ],
+      "target": [
+       1.85,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "hit",
+     "at": 12
+    }
+   ]
+  },
+  {
+   "id": "31_adopted_still",
+   "cue": 117,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 16,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 14,
+       "v": "sweatShock"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessSit",
+       "at": 0
+      }
+     ]
+    },
+    {
+     "character": "dad",
+     "pos": [
+      2.0,
+      -0.35
+     ],
+     "yaw": -24,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "f": 10,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      117,
+      123
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.0,
+       3.95,
+       8.7
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -0.35
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.0,
+       3.931,
+       7.252
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -0.35
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "extra_hit",
+     "at": 8
+    }
+   ]
+  },
+  {
+   "id": "32_doesnt_know",
+   "cue": 122,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 10,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatShock"
+      },
+      {
+       "f": 10,
+       "v": "sweatNer"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessSit",
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -2.0,
+       3.95,
+       5.1
+      ],
+      "target": [
+       -2.0,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -2.0,
+       3.932,
+       4.146
+      ],
+      "target": [
+       -2.0,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 2,
+      "f1": 16,
+      "ampDeg": [
+       0.65,
+       0.45
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "hit",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "id": "33_blood_ran",
+   "cue": 124,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#527ed4",
+      "ground": "#131726",
+      "intensity": 1.25
+     },
+     "key": {
+      "color": "#80acff",
+      "intensity": 1.65,
+      "from": [
+       0.24,
+       0.6,
+       0.9
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#0b1326",
+     "density": 0.0046
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.8,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.15,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 0.94,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0.015
+      ],
+      "gain": [
+       0.76,
+       0.88,
+       1.22
+      ],
+      "gamma": 1,
+      "vignette": 0.22
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 8,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatShock"
+      },
+      {
+       "f": 14,
+       "v": "sweatNer"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessSit",
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -2.1,
+       3.95,
+       5.1
+      ],
+      "target": [
+       -2.0,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.934,
+       3.934,
+       4.252
+      ],
+      "target": [
+       -2.0,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "riser_fear",
+     "at": 0,
+     "lead": 1.1
+    }
+   ]
+  },
+  {
+   "id": "34_cold",
+   "cue": 126,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#527ed4",
+      "ground": "#131726",
+      "intensity": 1.25
+     },
+     "key": {
+      "color": "#80acff",
+      "intensity": 1.65,
+      "from": [
+       0.24,
+       0.6,
+       0.9
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#0b1326",
+     "density": 0.0046
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.8,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.15,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 0.94,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0.015
+      ],
+      "gain": [
+       0.76,
+       0.88,
+       1.22
+      ],
+      "gamma": 1,
+      "vignette": 0.22
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 10,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatShock"
+      },
+      {
+       "f": 18,
+       "v": "grittedAngry"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessSit",
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 43,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -2.0,
+       3.95,
+       4.9
+      ],
+      "target": [
+       -2.0,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -2.0,
+       3.934,
+       4.084
+      ],
+      "target": [
+       -2.0,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "hiss",
+     "at": 6
+    }
+   ]
+  },
+  {
+   "id": "35_i_shouted",
+   "cue": 128,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 16,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "furiousRed"
+      },
+      {
+       "f": 10,
+       "v": "rageScream"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 43,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -1.7,
+       3.75,
+       5.0
+      ],
+      "target": [
+       -1.85,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.727,
+       3.746,
+       4.064
+      ],
+      "target": [
+       -1.85,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 18,
+      "ampDeg": [
+       0.65,
+       0.45
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "fire",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "36_god_never_forgive",
+   "cue": 130,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 28,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "rageScream"
+      },
+      {
+       "f": 10,
+       "v": "furiousRed"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      130,
+      134
+     ]
+    },
+    {
+     "character": "dad",
+     "pos": [
+      2.0,
+      -0.35
+     ],
+     "yaw": -18,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatShock"
+      },
+      {
+       "f": 10,
+       "v": "sweatNer"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessSit",
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.0,
+       3.95,
+       8.7
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -0.35
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.0,
+       3.931,
+       7.252
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -0.35
+      ],
+      "ease": "smooth"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 30,
+      "ampDeg": [
+       0.65,
+       0.45
+      ],
+      "decay": 0.9
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "hit",
+     "at": 2
+    },
+    {
+     "type": "thunder",
+     "at": 12
+    }
+   ]
+  },
+  {
+   "id": "37_meteor_house",
+   "cue": 135,
+   "set": "meteorHouse",
+   "setParams": {},
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#eef4ff",
+      "ground": "#7c9466",
+      "intensity": 1.85
+     },
+     "key": {
+      "color": "#fff5dc",
+      "intensity": 2.55,
+      "from": [
+       0.45,
+       0.85,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d6ecff",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.6,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.12,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.02,
+       1.01,
+       0.98
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "fov": 58,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       2.8,
+       4.4,
+       25.5
+      ],
+      "target": [
+       -0.5,
+       10.6,
+       -10.5
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       2.338,
+       4.747,
+       20.46
+      ],
+      "target": [
+       -0.5,
+       10.6,
+       -10.5
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "fire",
+     "at": 0
+    },
+    {
+     "type": "whoosh-2",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "id": "38_house_tomorrow",
+   "cue": 140,
+   "set": "meteorHouse",
+   "setParams": {},
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#eef4ff",
+      "ground": "#7c9466",
+      "intensity": 1.85
+     },
+     "key": {
+      "color": "#fff5dc",
+      "intensity": 2.55,
+      "from": [
+       0.45,
+       0.85,
+       0.72
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d6ecff",
+     "density": 0.0012
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.6,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.92
+     },
+     "grade": {
+      "saturation": 1.12,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.02,
+       1.01,
+       0.98
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "actors": [],
+   "camera": {
+    "fov": 56,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -3.8,
+       4.2,
+       23.0
+      ],
+      "target": [
+       -1.0,
+       10.2,
+       -10.5
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -3.352,
+       4.584,
+       17.64
+      ],
+      "target": [
+       -1.0,
+       10.2,
+       -10.5
+      ],
+      "ease": "smooth"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 6,
+      "f1": 24,
+      "ampDeg": [
+       0.65,
+       0.45
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "thunder",
+     "at": 0
+    },
+    {
+     "type": "extra_hit",
+     "at": 12
+    }
+   ]
+  },
+  {
+   "id": "39_dad_get_out",
+   "cue": 142,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 28,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "rageScream"
+      },
+      {
+       "f": 10,
+       "v": "furiousRed"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      142,
+      143
+     ]
+    },
+    {
+     "character": "dad",
+     "pos": [
+      1.9,
+      -0.35
+     ],
+     "yaw": -14,
+     "y": 0.65,
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatShock"
+      },
+      {
+       "f": 10,
+       "v": "sweatNer"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "runLeaning",
+       "at": 0
+      }
+     ],
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        1.9,
+        -0.35
+       ]
+      },
+      {
+       "f": 18,
+       "pos": [
+        1.4,
+        1.5
+       ]
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.0,
+       3.95,
+       10.6
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -0.35
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.0,
+       3.933,
+       9.067
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -0.35
+      ],
+      "ease": "smooth"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 14,
+      "ampDeg": [
+       0.6,
+       0.4
+      ]
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "hit",
+     "at": 0
+    },
+    {
+     "type": "drop",
+     "at": 14
+    }
+   ]
+  },
+  {
+   "id": "40_real_priest_enters",
+   "cue": 144,
+   "set": "churchInterior",
+   "setParams": {
+    "boothDoor": "closed",
+    "frontDoorsOpen": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "father",
+     "pos": [
+      0.0,
+      14.5
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 18,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "walk",
+       "at": 0
+      }
+     ],
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        0.0,
+        15.0
+       ]
+      },
+      {
+       "f": 36,
+       "pos": [
+        0.0,
+        8.0
+       ]
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 48,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.0,
+       4.3,
+       -2.5
+      ],
+      "target": [
+       0.0,
+       4.0,
+       12.0
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.0,
+       4.276,
+       0.4
+      ],
+      "target": [
+       0.0,
+       4.0,
+       12.0
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "transition",
+     "at": 0
+    },
+    {
+     "type": "click",
+     "at": 14
+    }
+   ]
+  },
+  {
+   "id": "41_stepped_other_side",
+   "cue": 150,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 16,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 10,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessSit",
+       "at": 0
+      }
+     ]
+    },
+    {
+     "character": "father",
+     "pos": [
+      2.0,
+      -0.35
+     ],
+     "yaw": -16,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 18,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessSit",
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.0,
+       3.95,
+       8.7
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -0.35
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.0,
+       3.933,
+       7.433
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -0.35
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "pop_soft_in",
+     "at": 6
+    }
+   ]
+  },
+  {
+   "id": "42_confused_asked",
+   "cue": 155,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 20,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 14,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessSit",
+       "at": 0
+      }
+     ],
+     "look": [
+      0.04,
+      0.03
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -2.2,
+       3.95,
+       5.2
+      ],
+      "target": [
+       -2.0,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -2.022,
+       3.936,
+       4.444
+      ],
+      "target": [
+       -2.0,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "43_father_could_you",
+   "cue": 158,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": false
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdca8",
+      "ground": "#5c341d",
+      "intensity": 1.78
+     },
+     "key": {
+      "color": "#ffe2b0",
+      "intensity": 2.45,
+      "from": [
+       0.35,
+       0.72,
+       0.88
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#3d261a",
+     "density": 0.0022
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.2,
+      "radius": 0.65,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.1,
+      "intensity": 0.96
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.03,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0.04
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 24,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "f": 10,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      158,
+      165
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -1.2,
+       3.95,
+       5.3
+      ],
+      "target": [
+       -1.78,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.287,
+       3.935,
+       4.475
+      ],
+      "target": [
+       -1.78,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "44_possibly_confess",
+   "cue": 162,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#527ed4",
+      "ground": "#131726",
+      "intensity": 1.25
+     },
+     "key": {
+      "color": "#80acff",
+      "intensity": 1.65,
+      "from": [
+       0.24,
+       0.6,
+       0.9
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#0b1326",
+     "density": 0.0046
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.8,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.15,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 0.94,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0.015
+      ],
+      "gain": [
+       0.76,
+       0.88,
+       1.22
+      ],
+      "gamma": 1,
+      "vignette": 0.22
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 28,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "f": 10,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      162,
+      165
+     ]
+    },
+    {
+     "character": "father",
+     "pos": [
+      2.0,
+      -0.35
+     ],
+     "yaw": -22,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "f": 10,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessSit",
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.0,
+       3.95,
+       8.7
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -0.35
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.0,
+       3.933,
+       7.433
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -0.35
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "riser_fear",
+     "at": 4,
+     "lead": 1.3
+    }
+   ]
+  },
+  {
+   "id": "45_he_sighed",
+   "cue": 166,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#527ed4",
+      "ground": "#131726",
+      "intensity": 1.25
+     },
+     "key": {
+      "color": "#80acff",
+      "intensity": 1.65,
+      "from": [
+       0.24,
+       0.6,
+       0.9
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#0b1326",
+     "density": 0.0046
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.8,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.15,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 0.94,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0.015
+      ],
+      "gain": [
+       0.76,
+       0.88,
+       1.22
+      ],
+      "gamma": 1,
+      "vignette": 0.22
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "father",
+     "pos": [
+      2.0,
+      -0.35
+     ],
+     "yaw": -16,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "f": 16,
+       "v": "deadpan"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessSit",
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       2.2,
+       3.95,
+       5.2
+      ],
+      "target": [
+       2.0,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       2.022,
+       3.936,
+       4.444
+      ],
+      "target": [
+       2.0,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "hiss",
+     "at": 4
+    }
+   ]
+  },
+  {
+   "id": "46_miss_friend",
+   "cue": 168,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#527ed4",
+      "ground": "#131726",
+      "intensity": 1.25
+     },
+     "key": {
+      "color": "#80acff",
+      "intensity": 1.65,
+      "from": [
+       0.24,
+       0.6,
+       0.9
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#0b1326",
+     "density": 0.0046
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.8,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.15,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 0.94,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0.015
+      ],
+      "gain": [
+       0.76,
+       0.88,
+       1.22
+      ],
+      "gamma": 1,
+      "vignette": 0.22
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "father",
+     "pos": [
+      2.0,
+      -0.35
+     ],
+     "yaw": -22,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "f": 10,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      168,
+      173
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       1.2,
+       3.95,
+       5.3
+      ],
+      "target": [
+       1.79,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.288,
+       3.935,
+       4.475
+      ],
+      "target": [
+       1.79,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "47_jake_freeze",
+   "cue": 173,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#527ed4",
+      "ground": "#131726",
+      "intensity": 1.25
+     },
+     "key": {
+      "color": "#80acff",
+      "intensity": 1.65,
+      "from": [
+       0.24,
+       0.6,
+       0.9
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#0b1326",
+     "density": 0.0046
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.8,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.15,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 0.94,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0.015
+      ],
+      "gain": [
+       0.76,
+       0.88,
+       1.22
+      ],
+      "gamma": 1,
+      "vignette": 0.22
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 14,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatShock"
+      },
+      {
+       "f": 12,
+       "v": "sweatNer"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessSit",
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -2.0,
+       3.95,
+       5.1
+      ],
+      "target": [
+       -2.0,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -2.0,
+       3.934,
+       4.252
+      ],
+      "target": [
+       -2.0,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "hit",
+     "at": 2
+    }
+   ]
+  },
+  {
+   "id": "48_died_five_years",
+   "cue": 174,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#527ed4",
+      "ground": "#131726",
+      "intensity": 1.25
+     },
+     "key": {
+      "color": "#80acff",
+      "intensity": 1.65,
+      "from": [
+       0.24,
+       0.6,
+       0.9
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#0b1326",
+     "density": 0.0046
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.8,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.15,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 0.94,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0.015
+      ],
+      "gain": [
+       0.76,
+       0.88,
+       1.22
+      ],
+      "gamma": 1,
+      "vignette": 0.22
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "father",
+     "pos": [
+      2.0,
+      -0.35
+     ],
+     "yaw": -24,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "f": 14,
+       "v": "deadpan"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      174,
+      180
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       1.1,
+       3.95,
+       5.3
+      ],
+      "target": [
+       1.78,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.202,
+       3.935,
+       4.475
+      ],
+      "target": [
+       1.78,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "extra_hit",
+     "at": 10
+    }
+   ]
+  },
+  {
+   "id": "49_dressed_like_that",
+   "cue": 179,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#527ed4",
+      "ground": "#131726",
+      "intensity": 1.25
+     },
+     "key": {
+      "color": "#80acff",
+      "intensity": 1.65,
+      "from": [
+       0.24,
+       0.6,
+       0.9
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#0b1326",
+     "density": 0.0046
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.8,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.15,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 0.94,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0.015
+      ],
+      "gain": [
+       0.76,
+       0.88,
+       1.22
+      ],
+      "gamma": 1,
+      "vignette": 0.22
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 12,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatShock"
+      },
+      {
+       "f": 10,
+       "v": "sweatNer"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessSit",
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -2.0,
+       3.5,
+       5.2
+      ],
+      "target": [
+       -2.0,
+       3.2,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -2.0,
+       3.482,
+       4.39
+      ],
+      "target": [
+       -2.0,
+       3.2,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "riser_fear",
+     "at": 0,
+     "lead": 1.3
+    }
+   ]
+  },
+  {
+   "id": "50_heart_stopped",
+   "cue": 183,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#527ed4",
+      "ground": "#131726",
+      "intensity": 1.25
+     },
+     "key": {
+      "color": "#80acff",
+      "intensity": 1.65,
+      "from": [
+       0.24,
+       0.6,
+       0.9
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#0b1326",
+     "density": 0.0046
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.8,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.15,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 0.94,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0.015
+      ],
+      "gain": [
+       0.76,
+       0.88,
+       1.22
+      ],
+      "gamma": 1,
+      "vignette": 0.22
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 6,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatShock"
+      },
+      {
+       "f": 10,
+       "v": "sweatNer"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessSit",
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       -2.0,
+       3.95,
+       5.0
+      ],
+      "target": [
+       -2.0,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -2.0,
+       3.934,
+       4.168
+      ],
+      "target": [
+       -2.0,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 18,
+      "ampDeg": [
+       0.6,
+       0.4
+      ],
+      "decay": 0.9
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sound": "hit",
+   "sfx": [
+    {
+     "type": "hit",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "51_whispered_screen",
+   "cue": 186,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#527ed4",
+      "ground": "#131726",
+      "intensity": 1.25
+     },
+     "key": {
+      "color": "#80acff",
+      "intensity": 1.65,
+      "from": [
+       0.24,
+       0.6,
+       0.9
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#0b1326",
+     "density": 0.0046
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.8,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.15,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 0.94,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0.015
+      ],
+      "gain": [
+       0.76,
+       0.88,
+       1.22
+      ],
+      "gamma": 1,
+      "vignette": 0.22
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "father",
+     "pos": [
+      2.0,
+      -0.35
+     ],
+     "yaw": -24,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "f": 16,
+       "v": "smug"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       1.1,
+       3.95,
+       5.3
+      ],
+      "target": [
+       1.78,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.202,
+       3.935,
+       4.475
+      ],
+      "target": [
+       1.78,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "hiss",
+     "at": 6
+    }
+   ]
+  },
+  {
+   "id": "52_anyway_time",
+   "cue": 192,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#527ed4",
+      "ground": "#131726",
+      "intensity": 1.25
+     },
+     "key": {
+      "color": "#80acff",
+      "intensity": 1.65,
+      "from": [
+       0.24,
+       0.6,
+       0.9
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#0b1326",
+     "density": 0.0046
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.8,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.15,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 0.94,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0.015
+      ],
+      "gain": [
+       0.76,
+       0.88,
+       1.22
+      ],
+      "gamma": 1,
+      "vignette": 0.22
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 20,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatShock"
+      },
+      {
+       "f": 10,
+       "v": "sweatNer"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessSit",
+       "at": 0
+      }
+     ]
+    },
+    {
+     "character": "father",
+     "pos": [
+      2.0,
+      -0.35
+     ],
+     "yaw": -26,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "f": 16,
+       "v": "smug"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      192,
+      201
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.0,
+       3.95,
+       8.7
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -0.35
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.0,
+       3.932,
+       7.342
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -0.35
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "clock_tick",
+     "at": 4
+    }
+   ]
+  },
+  {
+   "id": "53_left_this_booth",
+   "cue": 197,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#527ed4",
+      "ground": "#131726",
+      "intensity": 1.25
+     },
+     "key": {
+      "color": "#80acff",
+      "intensity": 1.65,
+      "from": [
+       0.24,
+       0.6,
+       0.9
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#0b1326",
+     "density": 0.0046
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.8,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.15,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 0.94,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0.015
+      ],
+      "gain": [
+       0.76,
+       0.88,
+       1.22
+      ],
+      "gamma": 1,
+      "vignette": 0.22
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "father",
+     "pos": [
+      2.0,
+      -0.35
+     ],
+     "yaw": -16,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "f": 16,
+       "v": "smug"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      197,
+      201
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       2.0,
+       3.95,
+       5.1
+      ],
+      "target": [
+       1.85,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.978,
+       3.935,
+       4.305
+      ],
+      "target": [
+       1.85,
+       3.7,
+       -0.2
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off"
+  },
+  {
+   "id": "54_jake_ending",
+   "cue": 201,
+   "set": "confessionBooth",
+   "setParams": {
+    "eerie": true
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#527ed4",
+      "ground": "#131726",
+      "intensity": 1.25
+     },
+     "key": {
+      "color": "#80acff",
+      "intensity": 1.65,
+      "from": [
+       0.24,
+       0.6,
+       0.9
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#0b1326",
+     "density": 0.0046
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.8,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.15,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 0.94,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0.015
+      ],
+      "gain": [
+       0.76,
+       0.88,
+       1.22
+      ],
+      "gamma": 1,
+      "vignette": 0.22
+     }
+    }
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.0,
+      -0.35
+     ],
+     "yaw": 14,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "sweatShock"
+      },
+      {
+       "f": 10,
+       "v": "sweatNer"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessSit",
+       "at": 0
+      }
+     ]
+    },
+    {
+     "character": "father",
+     "pos": [
+      2.0,
+      -0.35
+     ],
+     "yaw": -20,
+     "y": 0.9,
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "f": 14,
+       "v": "deadpan"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "confessLean",
+       "at": 0
+      }
+     ],
+     "talk": [
+      201,
+      201
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 50,
+    "keys": [
+     {
+      "f": 0,
+      "pos": [
+       0.0,
+       3.95,
+       8.8
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -0.35
+      ],
+      "ease": "smooth"
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.0,
+       3.967,
+       10.081
+      ],
+      "target": [
+       0.0,
+       3.65,
+       -0.35
+      ],
+      "ease": "smooth"
+     }
+    ]
+   },
+   "motionBlur": "off",
+   "sfx": [
+    {
+     "type": "hit",
+     "at": 2
+    },
+    {
+     "type": "snap",
+     "at": 16
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+  "narrator": {
+    "skin": "#f6c724",
+    "faceStyle": "lego",
+    "hair": { "style": "handsomeFlow", "color": "#1c1e26" },
+    "outfit": {
+      "torso": { "kind": "coat", "color": "#26344a", "trim": "#ebe5d6" },
+      "sleeves": { "color": "#26344a", "cuff": "#182233" },
+      "legs": { "color": "#1c222b", "shoes": "#f2efe8" }
+    }
+  },
+  "emma": {
+    "skin": "#f1c4a0",
+    "hair": { "style": "ponytail", "color": "#5c2e1c" },
+    "outfit": {
+      "torso": { "kind": "varsity", "color": "#b54f74", "strip": "#faf3eb", "trim": "#faf3eb" },
+      "sleeves": { "color": "#b54f74", "cuff": "#8c3857" },
+      "legs": { "color": "#263a5c", "shoes": "#f2efe8" }
+    }
+  },
+  "dad": {
+    "skin": "#d9aa82",
+    "hair": { "style": "sidePart", "color": "#7b818c" },
+    "outfit": {
+      "torso": { "kind": "coat", "color": "#335443", "trim": "#e3dac8" },
+      "sleeves": { "color": "#335443", "cuff": "#22382c" },
+      "legs": { "color": "#2b2926", "shoes": "#3a2e25" }
+    }
+  },
+  "mom": {
+    "skin": "#ecd1b8",
+    "hair": { "style": "bun", "color": "#6e4c36" },
+    "outfit": {
+      "torso": { "kind": "coat", "color": "#34727a", "trim": "#f3efe6" },
+      "sleeves": { "color": "#34727a", "cuff": "#255258" },
+      "legs": { "color": "#28354a", "shoes": "#ede7dc" }
+    }
+  }
+}

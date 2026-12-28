@@ -1,0 +1,9175 @@
+{
+ "audio": "audio/midnight-name.wav",
+ "width": 720,
+ "height": 1280,
+ "names": [
+  "AM",
+  "Mom"
+ ],
+ "sfx": [
+  "STOP",
+  "LOOKING",
+  "FOR",
+  "HIM",
+  "YOU'RE",
+  "NEXT"
+ ],
+ "endHoldFrames": 32,
+ "shots": [
+  {
+   "id": "01_never_say",
+   "cue": 0,
+   "set": "fireStreet",
+   "setParams": {
+    "houses": {
+     "lit": 0.65
+    },
+    "flames": false
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#7c90b8",
+      "ground": "#2e2420",
+      "intensity": 1.35
+     },
+     "key": {
+      "color": "#ffd2aa",
+      "intensity": 2.6,
+      "from": [
+       0.4,
+       0.72,
+       0.8
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.0,
+     "bloom": {
+      "strength": 0.3,
+      "radius": 0.75,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.4,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.05,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.02,
+       0.98,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -10
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      0.0,
+      -4.0
+     ],
+     "yaw": 12,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 2,
+       "v": "nervous"
+      }
+     ],
+     "talk": true,
+     "look": [
+      0.03,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 48,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       5.5,
+       6.2,
+       16.0
+      ],
+      "target": [
+       0.0,
+       4.2,
+       -10.0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       4.348,
+       5.472,
+       6.536
+      ],
+      "target": [
+       0.0,
+       4.2,
+       -10.0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "water",
+     "count": 28,
+     "area": [
+      -7,
+      -55,
+      8,
+      -14
+     ],
+     "facing": 0,
+     "seed": 2,
+     "mood": "worried",
+     "walk": 0.45,
+     "bothWays": true
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh-1",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "02_midnight",
+   "cue": 5,
+   "set": "fireStreet",
+   "setParams": {
+    "houses": {
+     "lit": 0.65
+    },
+    "flames": false
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#7c90b8",
+      "ground": "#2e2420",
+      "intensity": 1.35
+     },
+     "key": {
+      "color": "#ffd2aa",
+      "intensity": 2.6,
+      "from": [
+       0.4,
+       0.72,
+       0.8
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.0,
+     "bloom": {
+      "strength": 0.3,
+      "radius": 0.75,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.4,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.05,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.02,
+       0.98,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -10
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      0.0,
+      -4.0
+     ],
+     "yaw": -20,
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "word": 6,
+       "v": "worried"
+      }
+     ],
+     "talk": true
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -1.5,
+       4.8,
+       3.8
+      ],
+      "target": [
+       0.0,
+       4.65,
+       -4.0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -0.5099999999999999,
+       4.7909999999999995,
+       3.332
+      ],
+      "target": [
+       0.0,
+       4.65,
+       -4.0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "clock_tick",
+     "at": 0,
+     "dur": 1.1,
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "03_my_town",
+   "cue": 7,
+   "set": "tabletPlaza",
+   "setParams": {},
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#7c90b8",
+      "ground": "#2e2420",
+      "intensity": 1.35
+     },
+     "key": {
+      "color": "#ffd2aa",
+      "intensity": 2.6,
+      "from": [
+       0.4,
+       0.72,
+       0.8
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.0,
+     "bloom": {
+      "strength": 0.3,
+      "radius": 0.75,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.4,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.05,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.02,
+       0.98,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -6
+    ],
+    "extent": 30
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -1.5,
+      -4.0
+     ],
+     "yaw": 20,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 9,
+       "v": "angryFrown"
+      }
+     ],
+     "talk": true
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "f": -1,
+      "pos": [
+       6.5,
+       6.8,
+       16.5
+      ],
+      "target": [
+       -7.0,
+       4.5,
+       -10.0
+      ]
+     },
+     {
+      "f": 4,
+      "pos": [
+       6.5,
+       6.8,
+       16.5
+      ],
+      "target": [
+       0.0,
+       4.5,
+       -10.0
+      ],
+      "ease": "easeOutCubic"
+     },
+     {
+      "u": 1,
+      "pos": [
+       4.984,
+       5.9628,
+       6.853999999999999
+      ],
+      "target": [
+       0.0,
+       4.5,
+       -10.0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "whoosh-2",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "04_one_rule",
+   "cue": 12,
+   "set": "tabletPlaza",
+   "setParams": {},
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#7c90b8",
+      "ground": "#2e2420",
+      "intensity": 1.35
+     },
+     "key": {
+      "color": "#ffd2aa",
+      "intensity": 2.6,
+      "from": [
+       0.4,
+       0.72,
+       0.8
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.0,
+     "bloom": {
+      "strength": 0.3,
+      "radius": 0.75,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.4,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.05,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.02,
+       0.98,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -6
+    ],
+    "extent": 30
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -1.2,
+      -4.0
+     ],
+     "yaw": 15,
+     "faces": [
+      {
+       "f": 0,
+       "v": "angryTalk"
+      },
+      {
+       "word": 14,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "pointUp",
+       "word": 12
+      }
+     ],
+     "talk": true
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -4.2,
+       4.5,
+       6.8
+      ],
+      "target": [
+       -1.2,
+       4.2,
+       -4.0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -2.336,
+       4.3986,
+       3.1495999999999995
+      ],
+      "target": [
+       -1.2,
+       4.2,
+       -4.0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sound": "hit",
+   "sfx": [
+    {
+     "type": "extra_pop",
+     "word": 13
+    }
+   ]
+  },
+  {
+   "id": "05_if_you_do",
+   "cue": 16,
+   "set": "fireStreet",
+   "setParams": {
+    "houses": {
+     "lit": 0.65
+    },
+    "flames": false
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#7c90b8",
+      "ground": "#2e2420",
+      "intensity": 1.35
+     },
+     "key": {
+      "color": "#ffd2aa",
+      "intensity": 2.6,
+      "from": [
+       0.4,
+       0.72,
+       0.8
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.0,
+     "bloom": {
+      "strength": 0.3,
+      "radius": 0.75,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.4,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.05,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.02,
+       0.98,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -10
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      0.2,
+      -4.0
+     ],
+     "yaw": 10,
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "word": 18,
+       "v": "worried"
+      }
+     ],
+     "talk": true
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.5999999999999999,
+       4.8,
+       3.8
+      ],
+      "target": [
+       0.2,
+       4.65,
+       -4.0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       2.416,
+       4.7909999999999995,
+       3.332
+      ],
+      "target": [
+       0.2,
+       4.65,
+       -4.0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "water",
+     "count": 28,
+     "area": [
+      -7,
+      -55,
+      8,
+      -14
+     ],
+     "facing": 0,
+     "seed": 2,
+     "mood": "worried",
+     "walk": 0.45,
+     "bothWays": true
+    }
+   ]
+  },
+  {
+   "id": "06_forget",
+   "cue": 20,
+   "set": "fireStreet",
+   "setParams": {
+    "houses": {
+     "lit": 0.65
+    },
+    "flames": false
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#7c90b8",
+      "ground": "#2e2420",
+      "intensity": 1.35
+     },
+     "key": {
+      "color": "#ffd2aa",
+      "intensity": 2.6,
+      "from": [
+       0.4,
+       0.72,
+       0.8
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.0,
+     "bloom": {
+      "strength": 0.3,
+      "radius": 0.75,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.4,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.05,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.02,
+       0.98,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -10
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      0.2,
+      -4.0
+     ],
+     "yaw": 18,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 22,
+       "v": "worried"
+      }
+     ],
+     "talk": true,
+     "look": [
+      -0.04,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -6.5,
+       6.2,
+       9.5
+      ],
+      "target": [
+       0.2,
+       4.5,
+       -12.0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -3.2111999999999994,
+       5.5812,
+       1.6739999999999986
+      ],
+      "target": [
+       0.2,
+       4.5,
+       -12.0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "water",
+     "count": 28,
+     "area": [
+      -7,
+      -55,
+      8,
+      -14
+     ],
+     "facing": 0,
+     "seed": 2,
+     "mood": "worried",
+     "walk": 0.45,
+     "bothWays": true
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh-3",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "07_existed",
+   "cue": 23,
+   "set": "fireStreet",
+   "setParams": {
+    "houses": {
+     "lit": 0.65
+    },
+    "flames": false
+   },
+   "look": "NIGHT_EMBER",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#7c90b8",
+      "ground": "#2e2420",
+      "intensity": 1.35
+     },
+     "key": {
+      "color": "#ffd2aa",
+      "intensity": 2.6,
+      "from": [
+       0.4,
+       0.72,
+       0.8
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.0,
+     "bloom": {
+      "strength": 0.3,
+      "radius": 0.75,
+      "threshold": 0.92
+     },
+     "ao": {
+      "radius": 1.4,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.05,
+      "contrast": 1.05,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.02,
+       0.98,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -10
+    ],
+    "extent": 40
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      0.2,
+      -4.0
+     ],
+     "yaw": -25,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 25,
+       "v": "nervous"
+      }
+     ],
+     "talk": true
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -1.4000000000000001,
+       4.8,
+       3.8
+      ],
+      "target": [
+       0.2,
+       4.65,
+       -4.0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -2.204,
+       4.7909999999999995,
+       3.332
+      ],
+      "target": [
+       0.2,
+       4.65,
+       -4.0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "drop",
+     "word": 25
+    }
+   ]
+  },
+  {
+   "id": "08_never_believed",
+   "cue": 26,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#9eb2db",
+      "ground": "#5c4838",
+      "intensity": 1.6
+     },
+     "key": {
+      "color": "#ffe2bc",
+      "intensity": 2.65,
+      "from": [
+       0.35,
+       0.72,
+       0.85
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.3,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.2,
+      -4.8
+     ],
+     "yaw": 30,
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "word": 29,
+       "v": "worried"
+      }
+     ],
+     "talk": true
+    },
+    {
+     "character": "brother",
+     "pos": [
+      1.8,
+      -5.8
+     ],
+     "yaw": -20,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "word": 29,
+       "v": "neutralTalk"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 48,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       8.5,
+       7.2,
+       12.0
+      ],
+      "target": [
+       -0.2,
+       4.2,
+       -6.4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       4.257000000000001,
+       6.03,
+       4.824000000000001
+      ],
+      "target": [
+       -0.2,
+       4.2,
+       -6.4
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "transition",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "09_brother_broke",
+   "cue": 31,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#9eb2db",
+      "ground": "#5c4838",
+      "intensity": 1.6
+     },
+     "key": {
+      "color": "#ffe2bc",
+      "intensity": 2.65,
+      "from": [
+       0.35,
+       0.72,
+       0.85
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.3,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "brother",
+     "pos": [
+      1.8,
+      -5.8
+     ],
+     "yaw": 12,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "word": 34,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "shrugOut",
+       "word": 33
+      }
+     ],
+     "look": [
+      0.03,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       3.0,
+       3.65,
+       1.0
+      ],
+      "target": [
+       1.8,
+       3.55,
+       -5.8
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       3.828,
+       3.644,
+       0.5920000000000001
+      ],
+      "target": [
+       1.8,
+       3.55,
+       -5.8
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "pop_soft",
+     "word": 34
+    }
+   ]
+  },
+  {
+   "id": "10_1201",
+   "cue": 37,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#9eb2db",
+      "ground": "#5c4838",
+      "intensity": 1.6
+     },
+     "key": {
+      "color": "#ffe2bc",
+      "intensity": 2.65,
+      "from": [
+       0.35,
+       0.72,
+       0.85
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.3,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "brother",
+     "pos": [
+      -5.2,
+      -5.8
+     ],
+     "yaw": 25,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 39,
+       "v": "nervous"
+      }
+     ],
+     "look": [
+      -0.04,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.2,
+       4.4,
+       -1.5
+      ],
+      "target": [
+       -4.8,
+       3.2,
+       -8.2
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -0.06000000000000005,
+       4.328,
+       -1.902
+      ],
+      "target": [
+       -4.8,
+       3.2,
+       -8.2
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "ting",
+     "word": 39
+    },
+    {
+     "type": "clock_tick",
+     "word": 39,
+     "dur": 1.6,
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "11_he_heard",
+   "cue": 40,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#9eb2db",
+      "ground": "#5c4838",
+      "intensity": 1.6
+     },
+     "key": {
+      "color": "#ffe2bc",
+      "intensity": 2.65,
+      "from": [
+       0.35,
+       0.72,
+       0.85
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.3,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "brother",
+     "pos": [
+      -5.2,
+      -5.8
+     ],
+     "yaw": -45,
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "word": 42,
+       "v": "scream"
+      }
+     ],
+     "look": [
+      -0.05,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -4.0,
+       3.65,
+       1.0
+      ],
+      "target": [
+       -5.2,
+       3.55,
+       -5.8
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -3.172,
+       3.644,
+       0.5920000000000001
+      ],
+      "target": [
+       -5.2,
+       3.55,
+       -5.8
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sound": "hit"
+  },
+  {
+   "id": "12_outside_window",
+   "cue": 45,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#9eb2db",
+      "ground": "#5c4838",
+      "intensity": 1.6
+     },
+     "key": {
+      "color": "#ffe2bc",
+      "intensity": 2.65,
+      "from": [
+       0.35,
+       0.72,
+       0.85
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.3,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "brother",
+     "pos": [
+      -9.5,
+      -3.2
+     ],
+     "yaw": -65,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 47,
+       "v": "nervous"
+      }
+     ],
+     "look": [
+      -0.05,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -1.8,
+       4.6,
+       5.2
+      ],
+      "target": [
+       -9.5,
+       3.8,
+       -3.4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -5.2526,
+       4.329599999999999,
+       2.2932
+      ],
+      "target": [
+       -9.5,
+       3.8,
+       -3.4
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "whoosh_air",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "13_shouted_back",
+   "cue": 50,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#9eb2db",
+      "ground": "#5c4838",
+      "intensity": 1.6
+     },
+     "key": {
+      "color": "#ffe2bc",
+      "intensity": 2.65,
+      "from": [
+       0.35,
+       0.72,
+       0.85
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.3,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "brother",
+     "pos": [
+      -5.5,
+      -5.2
+     ],
+     "yaw": -35,
+     "faces": [
+      {
+       "f": 0,
+       "v": "angryTalk"
+      },
+      {
+       "word": 53,
+       "v": "scream"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "shrugOut",
+       "word": 51
+      }
+     ],
+     "look": [
+      -0.04,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -4.5,
+       3.65,
+       1.5999999999999996
+      ],
+      "target": [
+       -5.5,
+       3.55,
+       -5.2
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -3.6599999999999997,
+       3.644,
+       1.1919999999999997
+      ],
+      "target": [
+       -5.5,
+       3.55,
+       -5.2
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "extra_hit",
+     "word": 51
+    }
+   ]
+  },
+  {
+   "id": "14_lights_out",
+   "cue": 56,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#1b2438",
+      "ground": "#0a0c12",
+      "intensity": 0.25
+     },
+     "key": {
+      "color": "#7b94c8",
+      "intensity": 0.35,
+      "from": [
+       0.35,
+       0.7,
+       0.8
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.45,
+     "bloom": {
+      "strength": 0.15,
+      "radius": 0.5,
+      "threshold": 0.95
+     },
+     "ao": {
+      "radius": 1.2,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 0.7,
+      "contrast": 1.2,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.85,
+       0.9,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "brother",
+     "pos": [
+      -5.5,
+      -5.2
+     ],
+     "yaw": 15,
+     "faces": [
+      {
+       "f": 0,
+       "v": "scream"
+      },
+      {
+       "word": 58,
+       "v": "nervous"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       2.5,
+       5.2,
+       5.5
+      ],
+      "target": [
+       -4.5,
+       3.8,
+       -5.2
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -0.7160000000000001,
+       4.7268,
+       1.8834
+      ],
+      "target": [
+       -4.5,
+       3.8,
+       -5.2
+      ],
+      "ease": "linear"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 10,
+      "ampDeg": [
+       0.5,
+       0.5
+      ],
+      "mode": "alt",
+      "decay": 0.75
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "break",
+     "at": 0
+    },
+    {
+     "type": "snap",
+     "word": 58
+    }
+   ]
+  },
+  {
+   "id": "15_came_back_on",
+   "cue": 60,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#9eb2db",
+      "ground": "#5c4838",
+      "intensity": 1.6
+     },
+     "key": {
+      "color": "#ffe2bc",
+      "intensity": 2.65,
+      "from": [
+       0.35,
+       0.72,
+       0.85
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.3,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       4.5,
+       5.4,
+       5.5
+      ],
+      "target": [
+       -3.5,
+       4.2,
+       -6.5
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       2.4379999999999997,
+       4.9632000000000005,
+       1.1319999999999997
+      ],
+      "target": [
+       -3.5,
+       4.2,
+       -6.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "pop_b",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "16_he_was_gone",
+   "cue": 65,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#9eb2db",
+      "ground": "#5c4838",
+      "intensity": 1.6
+     },
+     "key": {
+      "color": "#ffe2bc",
+      "intensity": 2.65,
+      "from": [
+       0.35,
+       0.72,
+       0.85
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.3,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -1.0,
+       2.8,
+       1.5
+      ],
+      "target": [
+       -6.2,
+       3.6,
+       -7.8
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -3.6076,
+       3.0704,
+       -1.6434000000000006
+      ],
+      "target": [
+       -6.2,
+       3.6,
+       -7.8
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sound": "hit",
+   "sfx": [
+    {
+     "type": "drop",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "17_next_morning",
+   "cue": 68,
+   "set": "kitchen",
+   "setParams": {
+    "table": {
+     "x": 1.8,
+     "z": -5.4,
+     "yaw": 0,
+     "length": 7.5,
+     "width": 2.6,
+     "height": 2.6,
+     "color": "#c8a468"
+    },
+    "chairs": [
+     {
+      "x": -3.2,
+      "z": -5.4,
+      "yaw": 35
+     },
+     {
+      "x": 2.8,
+      "z": -7.2,
+      "yaw": 10
+     }
+    ]
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#e8dfd4",
+      "ground": "#8a7a6a",
+      "intensity": 1.9
+     },
+     "key": {
+      "color": "#ffe8c6",
+      "intensity": 2.5,
+      "from": [
+       0.45,
+       0.8,
+       0.7
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8dce6",
+     "density": 0.0022
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -4
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "mom",
+     "pos": [
+      0.5,
+      -3.2
+     ],
+     "yaw": -25,
+     "faces": [
+      {
+       "f": 0,
+       "v": "dotSmile"
+      },
+      {
+       "word": 71,
+       "v": "happyArcs"
+      }
+     ],
+     "look": [
+      0.03,
+      0
+     ]
+    },
+    {
+     "character": "dad",
+     "pos": [
+      2.8,
+      -4.4
+     ],
+     "yaw": -35,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "word": 72,
+       "v": "dotSmile"
+      }
+     ],
+     "look": [
+      -0.03,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       2.0,
+       5.2,
+       13.5
+      ],
+      "target": [
+       1.5,
+       4.2,
+       -4.2
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       2.668,
+       4.836,
+       7.057199999999999
+      ],
+      "target": [
+       1.5,
+       4.2,
+       -4.2
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "transition",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "18_remember",
+   "cue": 73,
+   "set": "kitchen",
+   "setParams": {
+    "table": {
+     "x": 1.8,
+     "z": -5.4,
+     "yaw": 0,
+     "length": 7.5,
+     "width": 2.6,
+     "height": 2.6,
+     "color": "#c8a468"
+    },
+    "chairs": [
+     {
+      "x": -3.2,
+      "z": -5.4,
+      "yaw": 35
+     },
+     {
+      "x": 2.8,
+      "z": -7.2,
+      "yaw": 10
+     }
+    ]
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#e8dfd4",
+      "ground": "#8a7a6a",
+      "intensity": 1.9
+     },
+     "key": {
+      "color": "#ffe8c6",
+      "intensity": 2.5,
+      "from": [
+       0.45,
+       0.8,
+       0.7
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8dce6",
+     "density": 0.0022
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -4
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "mom",
+     "pos": [
+      0.6,
+      -3.2
+     ],
+     "yaw": 12,
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "word": 75,
+       "v": "smug"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "shrugOut",
+       "word": 74
+      }
+     ]
+    },
+    {
+     "character": "dad",
+     "pos": [
+      2.8,
+      -4.4
+     ],
+     "yaw": -15,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 75,
+       "v": "deadpan"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0.8,
+       4.7,
+       8.2
+      ],
+      "target": [
+       1.7,
+       4.3,
+       -3.8
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.9308,
+       4.5752,
+       4.4559999999999995
+      ],
+      "target": [
+       1.7,
+       4.3,
+       -3.8
+      ],
+      "ease": "linear"
+     }
+    ]
+   }
+  },
+  {
+   "id": "19_another_child",
+   "cue": 76,
+   "set": "kitchen",
+   "setParams": {
+    "table": {
+     "x": 1.8,
+     "z": -5.4,
+     "yaw": 0,
+     "length": 7.5,
+     "width": 2.6,
+     "height": 2.6,
+     "color": "#c8a468"
+    },
+    "chairs": [
+     {
+      "x": -3.2,
+      "z": -5.4,
+      "yaw": 35
+     },
+     {
+      "x": 2.8,
+      "z": -7.2,
+      "yaw": 10
+     }
+    ]
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#e8dfd4",
+      "ground": "#8a7a6a",
+      "intensity": 1.9
+     },
+     "key": {
+      "color": "#ffe8c6",
+      "intensity": 2.5,
+      "from": [
+       0.45,
+       0.8,
+       0.7
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8dce6",
+     "density": 0.0022
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -4
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "dad",
+     "pos": [
+      2.6,
+      -4.0
+     ],
+     "yaw": -18,
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "word": 78,
+       "v": "laugh"
+      }
+     ]
+    },
+    {
+     "character": "mom",
+     "pos": [
+      0.4,
+      -3.2
+     ],
+     "yaw": 20,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "word": 78,
+       "v": "dotSmile"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       2.4,
+       4.7,
+       7.6
+      ],
+      "target": [
+       1.5,
+       4.4,
+       -3.6
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       2.9692,
+       4.6064,
+       4.1056
+      ],
+      "target": [
+       1.5,
+       4.4,
+       -3.6
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "pop_c",
+     "word": 77
+    }
+   ]
+  },
+  {
+   "id": "20_knew_existed",
+   "cue": 79,
+   "set": "kitchen",
+   "setParams": {
+    "table": {
+     "x": 1.8,
+     "z": -5.4,
+     "yaw": 0,
+     "length": 7.5,
+     "width": 2.6,
+     "height": 2.6,
+     "color": "#c8a468"
+    },
+    "chairs": [
+     {
+      "x": -3.2,
+      "z": -5.4,
+      "yaw": 35
+     },
+     {
+      "x": 2.8,
+      "z": -7.2,
+      "yaw": 10
+     }
+    ]
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#e8dfd4",
+      "ground": "#8a7a6a",
+      "intensity": 1.9
+     },
+     "key": {
+      "color": "#ffe8c6",
+      "intensity": 2.5,
+      "from": [
+       0.45,
+       0.8,
+       0.7
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8dce6",
+     "density": 0.0022
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -4
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -2.2,
+      -3.2
+     ],
+     "yaw": 18,
+     "faces": [
+      {
+       "f": 0,
+       "v": "angryFrown"
+      },
+      {
+       "word": 82,
+       "v": "worried"
+      }
+     ],
+     "talk": true
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -0.9000000000000001,
+       4.8,
+       4.6
+      ],
+      "target": [
+       -2.2,
+       4.65,
+       -3.2
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.8780000000000001,
+       4.7909999999999995,
+       4.132
+      ],
+      "target": [
+       -2.2,
+       4.65,
+       -3.2
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sound": "hit"
+  },
+  {
+   "id": "21_searching_proof",
+   "cue": 84,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#9eb2db",
+      "ground": "#5c4838",
+      "intensity": 1.6
+     },
+     "key": {
+      "color": "#ffe2bc",
+      "intensity": 2.65,
+      "from": [
+       0.35,
+       0.72,
+       0.85
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.3,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -3.0,
+      -4.2
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 88,
+       "v": "blank"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "walk",
+       "at": -10
+      }
+     ],
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -3.0,
+        -4.2
+       ]
+      },
+      {
+       "u": 1,
+       "pos": [
+        2.2,
+        -4.2
+       ]
+      }
+     ],
+     "prop": "phone",
+     "talk": true
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -0.5,
+       4.8,
+       5.5
+      ],
+      "target": [
+       -3.0,
+       4.2,
+       -4.2
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       4.55,
+       4.764,
+       4.918
+      ],
+      "target": [
+       2.2,
+       4.2,
+       -4.2
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "whoosh_quick",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "22_birthday_video",
+   "cue": 91,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#9eb2db",
+      "ground": "#5c4838",
+      "intensity": 1.6
+     },
+     "key": {
+      "color": "#ffe2bc",
+      "intensity": 2.65,
+      "from": [
+       0.35,
+       0.72,
+       0.85
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.3,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      1.8,
+      -4.5
+     ],
+     "yaw": 20,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 94,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "reachForward",
+       "at": -10
+      }
+     ],
+     "prop": "phone",
+     "talk": true,
+     "look": [
+      0,
+      0.04
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0.30000000000000004,
+       4.9,
+       3.3
+      ],
+      "target": [
+       1.8,
+       4.55,
+       -4.5
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.29,
+       4.8790000000000004,
+       2.832
+      ],
+      "target": [
+       1.8,
+       4.55,
+       -4.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "camera",
+     "word": 92
+    }
+   ]
+  },
+  {
+   "id": "23_hit_play",
+   "cue": 97,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#9eb2db",
+      "ground": "#5c4838",
+      "intensity": 1.6
+     },
+     "key": {
+      "color": "#ffe2bc",
+      "intensity": 2.65,
+      "from": [
+       0.35,
+       0.72,
+       0.85
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.3,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      1.8,
+      -4.5
+     ],
+     "yaw": -22,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 100,
+       "v": "nervous"
+      }
+     ],
+     "prop": "phone",
+     "talk": true,
+     "look": [
+      0,
+      0.04
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       3.3,
+       4.8,
+       3.0999999999999996
+      ],
+      "target": [
+       1.8,
+       4.65,
+       -4.5
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       4.11,
+       4.7909999999999995,
+       2.6439999999999997
+      ],
+      "target": [
+       1.8,
+       4.65,
+       -4.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "extra_click",
+     "word": 98
+    }
+   ]
+  },
+  {
+   "id": "24_celebrating_alone",
+   "cue": 103,
+   "set": "kitchen",
+   "setParams": {
+    "table": {
+     "x": 0.0,
+     "z": -3.6,
+     "yaw": 0,
+     "length": 6.4,
+     "width": 2.6,
+     "height": 2.5,
+     "color": "#d4ad6e"
+    },
+    "chairs": [
+     {
+      "x": -4.6,
+      "z": -5.6,
+      "yaw": 35
+     },
+     {
+      "x": 4.6,
+      "z": -5.6,
+      "yaw": -35
+     }
+    ]
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdfc2",
+      "ground": "#9e7c5a",
+      "intensity": 1.85
+     },
+     "key": {
+      "color": "#ffd6a0",
+      "intensity": 2.7,
+      "from": [
+       0.45,
+       0.75,
+       0.75
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.32,
+      "radius": 0.7,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.2,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.12,
+      "contrast": 1.02,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.08,
+       1.0,
+       0.9
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -5
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      0.0,
+      -5.6
+     ],
+     "yaw": 10,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "word": 105,
+       "v": "laugh"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "cheerLoop",
+       "word": 103
+      }
+     ],
+     "talk": true
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       7.5,
+       6.2,
+       12.5
+      ],
+      "target": [
+       0.0,
+       4.2,
+       -4.2
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       3.9199999999999995,
+       5.472,
+       6.4212
+      ],
+      "target": [
+       0.0,
+       4.2,
+       -4.2
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.9,
+        -3.5
+       ],
+       "size": [
+        0.95,
+        0.65
+       ],
+       "color": "#f6e7dc"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        3.3,
+        -3.5
+       ],
+       "size": [
+        0.75,
+        0.25
+       ],
+       "color": "#e86a88"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        3.65,
+        -3.5
+       ],
+       "size": [
+        0.07,
+        0.5
+       ],
+       "color": "#ffd24a"
+      }
+     ]
+    },
+    {
+     "type": "flame",
+     "pos": [
+      0.0,
+      4.0,
+      -3.5
+     ],
+     "size": 0.45,
+     "light": 4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "bell_pop",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "25_little_boy",
+   "cue": 106,
+   "set": "kitchen",
+   "setParams": {
+    "table": {
+     "x": 0.0,
+     "z": -3.6,
+     "yaw": 0,
+     "length": 6.4,
+     "width": 2.6,
+     "height": 2.5,
+     "color": "#d4ad6e"
+    },
+    "chairs": [
+     {
+      "x": -4.6,
+      "z": -5.6,
+      "yaw": 35
+     },
+     {
+      "x": 4.6,
+      "z": -5.6,
+      "yaw": -35
+     }
+    ]
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdfc2",
+      "ground": "#9e7c5a",
+      "intensity": 1.85
+     },
+     "key": {
+      "color": "#ffd6a0",
+      "intensity": 2.7,
+      "from": [
+       0.45,
+       0.75,
+       0.75
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.32,
+      "radius": 0.7,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.2,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.12,
+      "contrast": 1.02,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.08,
+       1.0,
+       0.9
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -5
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -1.6,
+      -4.2
+     ],
+     "yaw": 25,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "word": 108,
+       "v": "happyArcs"
+      }
+     ]
+    },
+    {
+     "character": "brother",
+     "pos": [
+      1.8,
+      -8.8
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 110,
+       "v": "deadpan"
+      }
+     ],
+     "blink": false
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "f": -1,
+      "pos": [
+       -2.2,
+       4.4,
+       5.8
+      ],
+      "target": [
+       7.7,
+       3.6,
+       -8.2
+      ]
+     },
+     {
+      "f": 4,
+      "pos": [
+       -2.2,
+       4.4,
+       5.8
+      ],
+      "target": [
+       1.2,
+       3.6,
+       -8.2
+      ],
+      "ease": "easeOutCubic"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.7239999999999998,
+       4.088,
+       0.33999999999999986
+      ],
+      "target": [
+       1.2,
+       3.6,
+       -8.2
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.9,
+        -3.5
+       ],
+       "size": [
+        0.95,
+        0.65
+       ],
+       "color": "#f6e7dc"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        3.3,
+        -3.5
+       ],
+       "size": [
+        0.75,
+        0.25
+       ],
+       "color": "#e86a88"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        3.65,
+        -3.5
+       ],
+       "size": [
+        0.07,
+        0.5
+       ],
+       "color": "#ffd24a"
+      }
+     ]
+    },
+    {
+     "type": "flame",
+     "pos": [
+      0.0,
+      4.0,
+      -3.5
+     ],
+     "size": 0.45,
+     "light": 4
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh-1",
+     "at": 0
+    },
+    {
+     "type": "pop_soft_in",
+     "word": 110
+    }
+   ]
+  },
+  {
+   "id": "26_staring_straight",
+   "cue": 113,
+   "set": "kitchen",
+   "setParams": {
+    "table": {
+     "x": 0.0,
+     "z": -3.6,
+     "yaw": 0,
+     "length": 6.4,
+     "width": 2.6,
+     "height": 2.5,
+     "color": "#d4ad6e"
+    },
+    "chairs": [
+     {
+      "x": -4.6,
+      "z": -5.6,
+      "yaw": 35
+     },
+     {
+      "x": 4.6,
+      "z": -5.6,
+      "yaw": -35
+     }
+    ]
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdfc2",
+      "ground": "#9e7c5a",
+      "intensity": 1.85
+     },
+     "key": {
+      "color": "#ffd6a0",
+      "intensity": 2.7,
+      "from": [
+       0.45,
+       0.75,
+       0.75
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.32,
+      "radius": 0.7,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.2,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.12,
+      "contrast": 1.02,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.08,
+       1.0,
+       0.9
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -5
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "brother",
+     "pos": [
+      3.4,
+      -8.8
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "word": 116,
+       "v": "worried"
+      }
+     ],
+     "blink": false
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       2.4,
+       3.8,
+       -0.5
+      ],
+      "target": [
+       3.4,
+       3.55,
+       -8.8
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       3.36,
+       3.7849999999999997,
+       -0.998
+      ],
+      "target": [
+       3.4,
+       3.55,
+       -8.8
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "props",
+     "items": [
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        2.9,
+        -3.5
+       ],
+       "size": [
+        0.95,
+        0.65
+       ],
+       "color": "#f6e7dc"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        3.3,
+        -3.5
+       ],
+       "size": [
+        0.75,
+        0.25
+       ],
+       "color": "#e86a88"
+      },
+      {
+       "shape": "cyl",
+       "pos": [
+        0.0,
+        3.65,
+        -3.5
+       ],
+       "size": [
+        0.07,
+        0.5
+       ],
+       "color": "#ffd24a"
+      }
+     ]
+    },
+    {
+     "type": "flame",
+     "pos": [
+      0.0,
+      4.0,
+      -3.5
+     ],
+     "size": 0.45,
+     "light": 4
+    }
+   ]
+  },
+  {
+   "id": "27_at_camera",
+   "cue": 118,
+   "set": "kitchen",
+   "setParams": {
+    "table": {
+     "x": 0.0,
+     "z": -3.6,
+     "yaw": 0,
+     "length": 6.4,
+     "width": 2.6,
+     "height": 2.5,
+     "color": "#d4ad6e"
+    },
+    "chairs": [
+     {
+      "x": -4.6,
+      "z": -5.6,
+      "yaw": 35
+     },
+     {
+      "x": 4.6,
+      "z": -5.6,
+      "yaw": -35
+     }
+    ]
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdfc2",
+      "ground": "#9e7c5a",
+      "intensity": 1.85
+     },
+     "key": {
+      "color": "#ffd6a0",
+      "intensity": 2.7,
+      "from": [
+       0.45,
+       0.75,
+       0.75
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.32,
+      "radius": 0.7,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.2,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.12,
+      "contrast": 1.02,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.08,
+       1.0,
+       0.9
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -5
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "brother",
+     "pos": [
+      3.4,
+      -8.8
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 120,
+       "v": "nervous"
+      }
+     ],
+     "blink": false
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       4.0,
+       3.65,
+       -2.200000000000001
+      ],
+      "target": [
+       3.4,
+       3.55,
+       -8.8
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       4.864,
+       3.644,
+       -2.596000000000001
+      ],
+      "target": [
+       3.4,
+       3.55,
+       -8.8
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sound": "hit"
+  },
+  {
+   "id": "28_was_brother",
+   "cue": 121,
+   "set": "kitchen",
+   "setParams": {
+    "table": {
+     "x": 0.0,
+     "z": -3.6,
+     "yaw": 0,
+     "length": 6.4,
+     "width": 2.6,
+     "height": 2.5,
+     "color": "#d4ad6e"
+    },
+    "chairs": [
+     {
+      "x": -4.6,
+      "z": -5.6,
+      "yaw": 35
+     },
+     {
+      "x": 4.6,
+      "z": -5.6,
+      "yaw": -35
+     }
+    ]
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#ffdfc2",
+      "ground": "#9e7c5a",
+      "intensity": 1.85
+     },
+     "key": {
+      "color": "#ffd6a0",
+      "intensity": 2.7,
+      "from": [
+       0.45,
+       0.75,
+       0.75
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.32,
+      "radius": 0.7,
+      "threshold": 0.9
+     },
+     "ao": {
+      "radius": 1.2,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.12,
+      "contrast": 1.02,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.08,
+       1.0,
+       0.9
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -5
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -1.5,
+      -4.5
+     ],
+     "yaw": 25,
+     "faces": [
+      {
+       "f": 0,
+       "v": "scream"
+      },
+      {
+       "word": 123,
+       "v": "nervous"
+      }
+     ],
+     "talk": true
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -3.0,
+       4.8,
+       3.3
+      ],
+      "target": [
+       -1.5,
+       4.65,
+       -4.5
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -2.0100000000000002,
+       4.7909999999999995,
+       2.832
+      ],
+      "target": [
+       -1.5,
+       4.65,
+       -4.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "extra_pop",
+     "word": 124
+    }
+   ]
+  },
+  {
+   "id": "29_message_popped",
+   "cue": 125,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#9eb2db",
+      "ground": "#5c4838",
+      "intensity": 1.6
+     },
+     "key": {
+      "color": "#ffe2bc",
+      "intensity": 2.65,
+      "from": [
+       0.35,
+       0.72,
+       0.85
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 1.04,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.3,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 1.08,
+      "contrast": 1.04,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       1.04,
+       1.0,
+       0.96
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      0.5,
+      -4.6
+     ],
+     "yaw": 12,
+     "faces": [
+      {
+       "f": 0,
+       "v": "scream"
+      },
+      {
+       "word": 127,
+       "v": "nervous"
+      }
+     ],
+     "prop": "phone",
+     "talk": true
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.8,
+       4.8,
+       3.2
+      ],
+      "target": [
+       0.5,
+       4.65,
+       -4.6
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       2.622,
+       4.7909999999999995,
+       2.732
+      ],
+      "target": [
+       0.5,
+       4.65,
+       -4.6
+      ],
+      "ease": "linear"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 10,
+      "ampDeg": [
+       0.5,
+       0.5
+      ],
+      "mode": "alt",
+      "decay": 0.75
+     }
+    ]
+   },
+   "sound": "hit",
+   "sfx": [
+    {
+     "type": "ting",
+     "word": 128
+    }
+   ]
+  },
+  {
+   "id": "30_on_screen",
+   "cue": 129,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#1b2438",
+      "ground": "#0a0c12",
+      "intensity": 0.25
+     },
+     "key": {
+      "color": "#7b94c8",
+      "intensity": 0.35,
+      "from": [
+       0.35,
+       0.7,
+       0.8
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.45,
+     "bloom": {
+      "strength": 0.15,
+      "radius": 0.5,
+      "threshold": 0.95
+     },
+     "ao": {
+      "radius": 1.2,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 0.7,
+      "contrast": 1.2,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.85,
+       0.9,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.4,
+       4.7,
+       5.8
+      ],
+      "target": [
+       0.0,
+       4.5,
+       -5.0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.07679999999999987,
+       4.6324000000000005,
+       2.1495999999999995
+      ],
+      "target": [
+       0.0,
+       4.5,
+       -5.0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "screenCard",
+     "pos": [
+      0,
+      4.5,
+      -5.0
+     ],
+     "size": [
+      2.8,
+      4.8
+     ],
+     "bg": "#0b0d14",
+     "border": "#1b202c",
+     "accent": "#ff3b30",
+     "title": "UNKNOWN SENDER",
+     "lines": [
+      "STOP LOOKING",
+      "FOR HIM.",
+      "",
+      "YOU'RE NEXT."
+     ],
+     "textColor": "#ff453a",
+     "fontSize": 52,
+     "glow": 1.05,
+     "appear": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop_b",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "31_stop_looking",
+   "cue": 133,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#1b2438",
+      "ground": "#0a0c12",
+      "intensity": 0.25
+     },
+     "key": {
+      "color": "#7b94c8",
+      "intensity": 0.35,
+      "from": [
+       0.35,
+       0.7,
+       0.8
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.45,
+     "bloom": {
+      "strength": 0.15,
+      "radius": 0.5,
+      "threshold": 0.95
+     },
+     "ao": {
+      "radius": 1.2,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 0.7,
+      "contrast": 1.2,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.85,
+       0.9,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [],
+   "camera": {
+    "fov": 42,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -1.0,
+       4.8,
+       3.6
+      ],
+      "target": [
+       0.0,
+       4.7,
+       -5.0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.8399999999999999,
+       4.794,
+       3.084
+      ],
+      "target": [
+       0.0,
+       4.7,
+       -5.0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "screenCard",
+     "pos": [
+      0,
+      4.5,
+      -5.0
+     ],
+     "size": [
+      2.8,
+      4.8
+     ],
+     "bg": "#0b0d14",
+     "border": "#1b202c",
+     "accent": "#ff3b30",
+     "title": "UNKNOWN SENDER",
+     "lines": [
+      "STOP LOOKING",
+      "FOR HIM.",
+      "",
+      "YOU'RE NEXT."
+     ],
+     "textColor": "#ff453a",
+     "fontSize": 52,
+     "glow": 1.05,
+     "appear": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "extra_hit",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "32_youre_next",
+   "cue": 137,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#1b2438",
+      "ground": "#0a0c12",
+      "intensity": 0.25
+     },
+     "key": {
+      "color": "#7b94c8",
+      "intensity": 0.35,
+      "from": [
+       0.35,
+       0.7,
+       0.8
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.45,
+     "bloom": {
+      "strength": 0.15,
+      "radius": 0.5,
+      "threshold": 0.95
+     },
+     "ao": {
+      "radius": 1.2,
+      "intensity": 1.0
+     },
+     "grade": {
+      "saturation": 0.7,
+      "contrast": 1.2,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.85,
+       0.9,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [],
+   "camera": {
+    "fov": 40,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0.6,
+       4.2,
+       2.4
+      ],
+      "target": [
+       0.0,
+       4.1,
+       -5.0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -0.3360000000000001,
+       4.194,
+       1.956
+      ],
+      "target": [
+       0.0,
+       4.1,
+       -5.0
+      ],
+      "ease": "linear"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 10,
+      "ampDeg": [
+       0.5,
+       0.5
+      ],
+      "mode": "alt",
+      "decay": 0.75
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "screenCard",
+     "pos": [
+      0,
+      4.5,
+      -5.0
+     ],
+     "size": [
+      2.8,
+      4.8
+     ],
+     "bg": "#0b0d14",
+     "border": "#1b202c",
+     "accent": "#ff3b30",
+     "title": "UNKNOWN SENDER",
+     "lines": [
+      "STOP LOOKING",
+      "FOR HIM.",
+      "",
+      "YOU'RE NEXT."
+     ],
+     "textColor": "#ff453a",
+     "fontSize": 52,
+     "glow": 1.05,
+     "appear": 0
+    }
+   ],
+   "sound": "hit"
+  },
+  {
+   "id": "33_grabbed_photo",
+   "cue": 139,
+   "set": "darkHouse",
+   "setParams": {
+    "upstairsDoorOpen": 0.48
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#7c90b8",
+      "ground": "#3a353a",
+      "intensity": 1.4
+     },
+     "key": {
+      "color": "#ecdcc8",
+      "intensity": 2.35,
+      "from": [
+       0.4,
+       0.75,
+       0.8
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.98,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.4,
+      "intensity": 1.1
+     },
+     "grade": {
+      "saturation": 1.02,
+      "contrast": 1.06,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.97,
+       0.99,
+       1.04
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -5
+    ],
+    "extent": 32
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      2.0,
+      -4.5
+     ],
+     "yaw": 30,
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "word": 142,
+       "v": "scream"
+      }
+     ],
+     "prop": "photo",
+     "talk": true
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       8.5,
+       6.2,
+       12.5
+      ],
+      "target": [
+       2.0,
+       4.2,
+       -5.0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       6.984,
+       5.472,
+       6.129999999999999
+      ],
+      "target": [
+       2.0,
+       4.2,
+       -5.0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "embers",
+     "count": 120,
+     "box": [
+      26,
+      12,
+      22
+     ],
+     "centre": [
+      0,
+      5,
+      -4
+     ],
+     "size": 0.13,
+     "gain": 0.45,
+     "rise": 0.3,
+     "wind": [
+      0.12,
+      0,
+      0.04
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh-2",
+     "at": 0
+    },
+    {
+     "type": "camera",
+     "word": 143
+    }
+   ]
+  },
+  {
+   "id": "34_blood_cold",
+   "cue": 144,
+   "set": "darkHouse",
+   "setParams": {
+    "upstairsDoorOpen": 0.48
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#7c90b8",
+      "ground": "#3a353a",
+      "intensity": 1.4
+     },
+     "key": {
+      "color": "#ecdcc8",
+      "intensity": 2.35,
+      "from": [
+       0.4,
+       0.75,
+       0.8
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.98,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.4,
+      "intensity": 1.1
+     },
+     "grade": {
+      "saturation": 1.02,
+      "contrast": 1.06,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.97,
+       0.99,
+       1.04
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -5
+    ],
+    "extent": 32
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      2.0,
+      -4.5
+     ],
+     "yaw": 10,
+     "faces": [
+      {
+       "f": 0,
+       "v": "scream"
+      },
+      {
+       "word": 146,
+       "v": "nervous"
+      }
+     ],
+     "prop": "photo",
+     "talk": true
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0.5,
+       4.8,
+       3.0999999999999996
+      ],
+      "target": [
+       2.0,
+       4.65,
+       -4.5
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.49,
+       4.7909999999999995,
+       2.6439999999999997
+      ],
+      "target": [
+       2.0,
+       4.65,
+       -4.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "embers",
+     "count": 120,
+     "box": [
+      26,
+      12,
+      22
+     ],
+     "centre": [
+      0,
+      5,
+      -4
+     ],
+     "size": 0.13,
+     "gain": 0.45,
+     "rise": 0.3,
+     "wind": [
+      0.12,
+      0,
+      0.04
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "drop",
+     "at": 0
+    },
+    {
+     "type": "riser",
+     "at": 0,
+     "lead": 0.4
+    }
+   ]
+  },
+  {
+   "id": "35_strange_man",
+   "cue": 148,
+   "set": "darkHouse",
+   "setParams": {
+    "upstairsDoorOpen": 0.1
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#52668e",
+      "ground": "#1c1a22",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#d4e2ff",
+      "intensity": 2.55,
+      "from": [
+       0.45,
+       0.68,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1.2
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.92,
+       0.96,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     4,
+     2,
+     -5
+    ],
+    "extent": 24
+   },
+   "actors": [
+    {
+     "character": "mom",
+     "pos": [
+      2.6,
+      -4.6
+     ],
+     "yaw": -15,
+     "faces": [
+      {
+       "f": 0,
+       "v": "dotSmile"
+      },
+      {
+       "word": 151,
+       "v": "happyArcs"
+      }
+     ],
+     "look": [
+      0.04,
+      -0.02
+     ]
+    },
+    {
+     "character": "stranger",
+     "pos": [
+      4.8,
+      -5.4
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "scarySmile"
+      },
+      {
+       "word": 151,
+       "v": "scaryStare"
+      }
+     ],
+     "blink": false
+    },
+    {
+     "character": "dad",
+     "pos": [
+      7.0,
+      -4.6
+     ],
+     "yaw": 15,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "word": 151,
+       "v": "dotSmile"
+      }
+     ],
+     "look": [
+      -0.04,
+      -0.02
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": -1,
+      "pos": [
+       4.8,
+       4.8,
+       10.6
+      ],
+      "target": [
+       12.3,
+       4.4,
+       -5.0
+      ]
+     },
+     {
+      "f": 4,
+      "pos": [
+       4.8,
+       4.8,
+       10.6
+      ],
+      "target": [
+       4.8,
+       4.4,
+       -5.0
+      ],
+      "ease": "easeOutCubic"
+     },
+     {
+      "u": 1,
+      "pos": [
+       5.6499999999999995,
+       4.6752,
+       5.7328
+      ],
+      "target": [
+       4.8,
+       4.4,
+       -5.0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "embers",
+     "count": 120,
+     "box": [
+      26,
+      12,
+      22
+     ],
+     "centre": [
+      0,
+      5,
+      -4
+     ],
+     "size": 0.13,
+     "gain": 0.45,
+     "rise": 0.3,
+     "wind": [
+      0.12,
+      0,
+      0.04
+     ]
+    }
+   ],
+   "sound": "hit",
+   "sfx": [
+    {
+     "type": "whoosh-3",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "36_between_parents",
+   "cue": 153,
+   "set": "darkHouse",
+   "setParams": {
+    "upstairsDoorOpen": 0.1
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#52668e",
+      "ground": "#1c1a22",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#d4e2ff",
+      "intensity": 2.55,
+      "from": [
+       0.45,
+       0.68,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1.2
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.92,
+       0.96,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     4,
+     2,
+     -5
+    ],
+    "extent": 24
+   },
+   "actors": [
+    {
+     "character": "mom",
+     "pos": [
+      2.6,
+      -4.6
+     ],
+     "yaw": -18,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "word": 157,
+       "v": "dotSmile"
+      }
+     ],
+     "look": [
+      0.04,
+      -0.02
+     ]
+    },
+    {
+     "character": "stranger",
+     "pos": [
+      4.8,
+      -5.4
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "scarySmile"
+      },
+      {
+       "word": 156,
+       "v": "scarySmile"
+      }
+     ],
+     "blink": false
+    },
+    {
+     "character": "dad",
+     "pos": [
+      7.0,
+      -4.6
+     ],
+     "yaw": 18,
+     "faces": [
+      {
+       "f": 0,
+       "v": "dotSmile"
+      },
+      {
+       "word": 157,
+       "v": "happyArcs"
+      }
+     ],
+     "look": [
+      -0.04,
+      -0.02
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       2.2,
+       4.5,
+       5.8
+      ],
+      "target": [
+       3.7,
+       4.5,
+       -5.0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       3.5180000000000002,
+       4.5,
+       2.4303999999999997
+      ],
+      "target": [
+       3.7,
+       4.5,
+       -5.0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "embers",
+     "count": 120,
+     "box": [
+      26,
+      12,
+      22
+     ],
+     "centre": [
+      0,
+      5,
+      -4
+     ],
+     "size": 0.13,
+     "gain": 0.45,
+     "rise": 0.3,
+     "wind": [
+      0.12,
+      0,
+      0.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "37_smiling_at_him",
+   "cue": 159,
+   "set": "darkHouse",
+   "setParams": {
+    "upstairsDoorOpen": 0.1
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#52668e",
+      "ground": "#1c1a22",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#d4e2ff",
+      "intensity": 2.55,
+      "from": [
+       0.45,
+       0.68,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1.2
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.92,
+       0.96,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     4,
+     2,
+     -5
+    ],
+    "extent": 24
+   },
+   "actors": [
+    {
+     "character": "mom",
+     "pos": [
+      2.6,
+      -4.6
+     ],
+     "yaw": -25,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      },
+      {
+       "word": 163,
+       "v": "laugh"
+      }
+     ],
+     "look": [
+      0.05,
+      -0.02
+     ]
+    },
+    {
+     "character": "stranger",
+     "pos": [
+      4.8,
+      -5.4
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "scaryStare"
+      },
+      {
+       "word": 162,
+       "v": "scarySmile"
+      }
+     ],
+     "blink": false
+    },
+    {
+     "character": "dad",
+     "pos": [
+      7.0,
+      -4.6
+     ],
+     "yaw": 25,
+     "faces": [
+      {
+       "f": 0,
+       "v": "laugh"
+      },
+      {
+       "word": 163,
+       "v": "bigHappy"
+      }
+     ],
+     "look": [
+      -0.05,
+      -0.02
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       7.4,
+       4.7,
+       5.8
+      ],
+      "target": [
+       5.9,
+       4.6,
+       -5.0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       7.821,
+       4.6714,
+       2.7111999999999994
+      ],
+      "target": [
+       5.9,
+       4.6,
+       -5.0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "embers",
+     "count": 120,
+     "box": [
+      26,
+      12,
+      22
+     ],
+     "centre": [
+      0,
+      5,
+      -4
+     ],
+     "size": 0.13,
+     "gain": 0.45,
+     "rise": 0.3,
+     "wind": [
+      0.12,
+      0,
+      0.04
+     ]
+    }
+   ]
+  },
+  {
+   "id": "38_part_of_family",
+   "cue": 166,
+   "set": "darkHouse",
+   "setParams": {
+    "upstairsDoorOpen": 0.1
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#52668e",
+      "ground": "#1c1a22",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#d4e2ff",
+      "intensity": 2.55,
+      "from": [
+       0.45,
+       0.68,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1.2
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.92,
+       0.96,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     4,
+     2,
+     -5
+    ],
+    "extent": 24
+   },
+   "actors": [
+    {
+     "character": "stranger",
+     "pos": [
+      4.8,
+      -5.4
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "scarySmile"
+      },
+      {
+       "word": 169,
+       "v": "scaryStare"
+      },
+      {
+       "word": 170,
+       "v": "scarySmile"
+      }
+     ],
+     "blink": false
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       5.7,
+       4.7,
+       2.1999999999999993
+      ],
+      "target": [
+       4.8,
+       4.95,
+       -5.4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       4.7459999999999996,
+       4.715,
+       1.7439999999999993
+      ],
+      "target": [
+       4.8,
+       4.95,
+       -5.4
+      ],
+      "ease": "linear"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 30,
+      "ampDeg": [
+       0.22,
+       0.3
+      ],
+      "mode": "random"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "embers",
+     "count": 120,
+     "box": [
+      26,
+      12,
+      22
+     ],
+     "centre": [
+      0,
+      5,
+      -4
+     ],
+     "size": 0.13,
+     "gain": 0.45,
+     "rise": 0.3,
+     "wind": [
+      0.12,
+      0,
+      0.04
+     ]
+    }
+   ],
+   "sound": "hit"
+  },
+  {
+   "id": "39_laughing_upstairs",
+   "cue": 171,
+   "set": "darkHouse",
+   "setParams": {
+    "upstairsDoorOpen": 0.48
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#7c90b8",
+      "ground": "#3a353a",
+      "intensity": 1.4
+     },
+     "key": {
+      "color": "#ecdcc8",
+      "intensity": 2.35,
+      "from": [
+       0.4,
+       0.75,
+       0.8
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.98,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.4,
+      "intensity": 1.1
+     },
+     "grade": {
+      "saturation": 1.02,
+      "contrast": 1.06,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.97,
+       0.99,
+       1.04
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -5
+    ],
+    "extent": 32
+   },
+   "actors": [],
+   "camera": {
+    "fov": 46,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       2.2,
+       3.6,
+       -1.5
+      ],
+      "target": [
+       -11.5,
+       9.2,
+       -10.2
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.9368000000000003,
+       5.638400000000001,
+       -4.6668
+      ],
+      "target": [
+       -11.5,
+       9.2,
+       -10.2
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "embers",
+     "count": 120,
+     "box": [
+      26,
+      12,
+      22
+     ],
+     "centre": [
+      0,
+      5,
+      -4
+     ],
+     "size": 0.13,
+     "gain": 0.45,
+     "rise": 0.3,
+     "wind": [
+      0.12,
+      0,
+      0.04
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh_air",
+     "at": 0
+    },
+    {
+     "type": "riser_fear",
+     "at": 0,
+     "lead": 0.0
+    }
+   ]
+  },
+  {
+   "id": "40_rushed_room",
+   "cue": 177,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#52668e",
+      "ground": "#1c1a22",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#d4e2ff",
+      "intensity": 2.55,
+      "from": [
+       0.45,
+       0.68,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1.2
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.92,
+       0.96,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     -4,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      2.2,
+      -8.6
+     ],
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "word": 180,
+       "v": "scream"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "walk",
+       "at": -10
+      }
+     ],
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        2.2,
+        -8.6
+       ]
+      },
+      {
+       "u": 1,
+       "pos": [
+        -2.2,
+        -5.2
+       ]
+      }
+     ],
+     "talk": true
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -2.5,
+       4.6,
+       2.8
+      ],
+      "target": [
+       2.2,
+       4.2,
+       -8.6
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -6.430000000000001,
+       4.56,
+       5.06
+      ],
+      "target": [
+       -2.2,
+       4.2,
+       -5.199999999999999
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "whoosh_quick",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "41_sitting_on_bed",
+   "cue": 183,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#52668e",
+      "ground": "#1c1a22",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#d4e2ff",
+      "intensity": 2.55,
+      "from": [
+       0.45,
+       0.68,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1.2
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.92,
+       0.96,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     -4,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "brother",
+     "pos": [
+      -8.0,
+      -6.5
+     ],
+     "y": 1.65,
+     "yaw": 70,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 187,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -10
+      }
+     ],
+     "look": [
+      0.04,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.5,
+       5.6,
+       4.8
+      ],
+      "target": [
+       -8.0,
+       4.2,
+       -6.5
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.1080000000000005,
+       5.0904,
+       0.686799999999999
+      ],
+      "target": [
+       -8.0,
+       4.2,
+       -6.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "embers",
+     "count": 120,
+     "box": [
+      26,
+      12,
+      22
+     ],
+     "centre": [
+      0,
+      5,
+      -4
+     ],
+     "size": 0.13,
+     "gain": 0.45,
+     "rise": 0.3,
+     "wind": [
+      0.12,
+      0,
+      0.04
+     ]
+    }
+   ],
+   "sound": "hit"
+  },
+  {
+   "id": "42_tried_hug",
+   "cue": 191,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#52668e",
+      "ground": "#1c1a22",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#d4e2ff",
+      "intensity": 2.55,
+      "from": [
+       0.45,
+       0.68,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1.2
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.92,
+       0.96,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     -4,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -4.4,
+      -5.6
+     ],
+     "yaw": -75,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 195,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "reachForward",
+       "word": 194
+      }
+     ],
+     "talk": true,
+     "look": [
+      0.04,
+      0
+     ]
+    },
+    {
+     "character": "brother",
+     "pos": [
+      -8.0,
+      -6.5
+     ],
+     "y": 1.65,
+     "yaw": 75,
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "word": 195,
+       "v": "scream"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -10
+      }
+     ],
+     "look": [
+      -0.04,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -4.5,
+       4.9,
+       6.2
+      ],
+      "target": [
+       -6.2,
+       4.2,
+       -6.0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -5.9246,
+       4.6634,
+       2.0764000000000005
+      ],
+      "target": [
+       -6.2,
+       4.2,
+       -6.0
+      ],
+      "ease": "linear"
+     }
+    ]
+   }
+  },
+  {
+   "id": "43_backed_away",
+   "cue": 197,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#52668e",
+      "ground": "#1c1a22",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#d4e2ff",
+      "intensity": 2.55,
+      "from": [
+       0.45,
+       0.68,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1.2
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.92,
+       0.96,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     -4,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "brother",
+     "pos": [
+      -8.2,
+      -6.5
+     ],
+     "y": 1.65,
+     "yaw": 45,
+     "faces": [
+      {
+       "f": 0,
+       "v": "scream"
+      },
+      {
+       "word": 200,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -10
+      }
+     ],
+     "look": [
+      0.04,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -6.6,
+       4.3,
+       0.2999999999999998
+      ],
+      "target": [
+       -8.2,
+       4.199999999999999,
+       -6.5
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -5.795999999999999,
+       4.294,
+       -0.10800000000000015
+      ],
+      "target": [
+       -8.2,
+       4.199999999999999,
+       -6.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "pop_soft",
+     "word": 199
+    }
+   ]
+  },
+  {
+   "id": "44_shouldnt_come",
+   "cue": 202,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#52668e",
+      "ground": "#1c1a22",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#d4e2ff",
+      "intensity": 2.55,
+      "from": [
+       0.45,
+       0.68,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1.2
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.92,
+       0.96,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     -4,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "brother",
+     "pos": [
+      -8.2,
+      -6.5
+     ],
+     "y": 1.65,
+     "yaw": 35,
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "word": 204,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -10
+      }
+     ],
+     "talk": true
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -9.399999999999999,
+       4.3,
+       0.2999999999999998
+      ],
+      "target": [
+       -8.2,
+       4.199999999999999,
+       -6.5
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -8.427999999999999,
+       4.294,
+       -0.10800000000000015
+      ],
+      "target": [
+       -8.2,
+       4.199999999999999,
+       -6.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   }
+  },
+  {
+   "id": "45_looking_for_me",
+   "cue": 206,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#52668e",
+      "ground": "#1c1a22",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#d4e2ff",
+      "intensity": 2.55,
+      "from": [
+       0.45,
+       0.68,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1.2
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.92,
+       0.96,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     -4,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -4.2,
+      -5.2
+     ],
+     "yaw": -55,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 208,
+       "v": "nervous"
+      }
+     ],
+     "look": [
+      -0.04,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -2.6,
+       4.8,
+       2.5999999999999996
+      ],
+      "target": [
+       -4.2,
+       4.65,
+       -5.2
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.7960000000000003,
+       4.7909999999999995,
+       2.1319999999999997
+      ],
+      "target": [
+       -4.2,
+       4.65,
+       -5.2
+      ],
+      "ease": "linear"
+     }
+    ]
+   }
+  },
+  {
+   "id": "46_if_you_stay",
+   "cue": 209,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#52668e",
+      "ground": "#1c1a22",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#d4e2ff",
+      "intensity": 2.55,
+      "from": [
+       0.45,
+       0.68,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1.2
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.92,
+       0.96,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     -4,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "brother",
+     "pos": [
+      -8.2,
+      -6.5
+     ],
+     "y": 1.65,
+     "yaw": 40,
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "word": 211,
+       "v": "scream"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -10
+      }
+     ],
+     "talk": true
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -6.8999999999999995,
+       4.3,
+       0.09999999999999964
+      ],
+      "target": [
+       -8.2,
+       4.199999999999999,
+       -6.5
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -7.878,
+       4.294,
+       -0.2960000000000003
+      ],
+      "target": [
+       -8.2,
+       4.199999999999999,
+       -6.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "extra_pop",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "47_take_you_too",
+   "cue": 212,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#52668e",
+      "ground": "#1c1a22",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#d4e2ff",
+      "intensity": 2.55,
+      "from": [
+       0.45,
+       0.68,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1.2
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.92,
+       0.96,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     -4,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "brother",
+     "pos": [
+      -8.2,
+      -6.5
+     ],
+     "y": 1.65,
+     "yaw": 50,
+     "faces": [
+      {
+       "f": 0,
+       "v": "scream"
+      },
+      {
+       "word": 214,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -10
+      }
+     ],
+     "talk": true,
+     "blink": false
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -4.2,
+       4.4,
+       2.2
+      ],
+      "target": [
+       -8.2,
+       4.2,
+       -6.5
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -4.494000000000001,
+       4.3428,
+       -0.2881999999999998
+      ],
+      "target": [
+       -8.2,
+       4.2,
+       -6.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sound": "hit"
+  },
+  {
+   "id": "48_hit_me",
+   "cue": 216,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#52668e",
+      "ground": "#1c1a22",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#d4e2ff",
+      "intensity": 2.55,
+      "from": [
+       0.45,
+       0.68,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1.2
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.92,
+       0.96,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     -4,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -4.2,
+      -5.2
+     ],
+     "yaw": 15,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 218,
+       "v": "scream"
+      }
+     ],
+     "talk": true
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -5.6,
+       4.8,
+       2.3999999999999995
+      ],
+      "target": [
+       -4.2,
+       4.65,
+       -5.2
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -4.616,
+       4.7909999999999995,
+       1.9439999999999995
+      ],
+      "target": [
+       -4.2,
+       4.65,
+       -5.2
+      ],
+      "ease": "linear"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 10,
+      "ampDeg": [
+       0.5,
+       0.5
+      ],
+      "mode": "alt",
+      "decay": 0.75
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "ting",
+     "word": 218
+    }
+   ]
+  },
+  {
+   "id": "49_didnt_kill",
+   "cue": 220,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#52668e",
+      "ground": "#1c1a22",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#d4e2ff",
+      "intensity": 2.55,
+      "from": [
+       0.45,
+       0.68,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1.2
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.92,
+       0.96,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     -4,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -4.4,
+      -5.6
+     ],
+     "yaw": -45,
+     "faces": [
+      {
+       "f": 0,
+       "v": "angryFrown"
+      },
+      {
+       "word": 223,
+       "v": "worried"
+      }
+     ],
+     "talk": true
+    },
+    {
+     "character": "brother",
+     "pos": [
+      -8.0,
+      -6.5
+     ],
+     "y": 1.65,
+     "yaw": 65,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 223,
+       "v": "blank"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -10
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -3.8,
+       4.9,
+       6.8
+      ],
+      "target": [
+       -6.2,
+       4.2,
+       -6.0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -3.7612,
+       4.6634,
+       2.4735999999999994
+      ],
+      "target": [
+       -6.2,
+       4.2,
+       -6.0
+      ],
+      "ease": "linear"
+     }
+    ]
+   }
+  },
+  {
+   "id": "50_swapped_them",
+   "cue": 225,
+   "set": "darkHouse",
+   "setParams": {
+    "upstairsDoorOpen": 0.1
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#52668e",
+      "ground": "#1c1a22",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#d4e2ff",
+      "intensity": 2.55,
+      "from": [
+       0.45,
+       0.68,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1.2
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.92,
+       0.96,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     4,
+     2,
+     -5
+    ],
+    "extent": 24
+   },
+   "actors": [
+    {
+     "character": "mom",
+     "pos": [
+      2.6,
+      -4.6
+     ],
+     "yaw": -15,
+     "faces": [
+      {
+       "f": 0,
+       "v": "dotSmile"
+      },
+      {
+       "word": 229,
+       "v": "happyArcs"
+      }
+     ]
+    },
+    {
+     "character": "stranger",
+     "pos": [
+      4.8,
+      -5.4
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "scarySmile"
+      },
+      {
+       "word": 229,
+       "v": "scaryStare"
+      }
+     ],
+     "blink": false
+    },
+    {
+     "character": "dad",
+     "pos": [
+      7.0,
+      -4.6
+     ],
+     "yaw": 15,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "word": 229,
+       "v": "dotSmile"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 45,
+    "keys": [
+     {
+      "f": -1,
+      "pos": [
+       4.8,
+       4.7,
+       9.8
+      ],
+      "target": [
+       -1.7000000000000002,
+       4.5,
+       -5.0
+      ]
+     },
+     {
+      "f": 4,
+      "pos": [
+       4.8,
+       4.7,
+       9.8
+      ],
+      "target": [
+       4.8,
+       4.5,
+       -5.0
+      ],
+      "ease": "easeOutCubic"
+     },
+     {
+      "u": 1,
+      "pos": [
+       3.9499999999999997,
+       4.6324000000000005,
+       4.7976
+      ],
+      "target": [
+       4.8,
+       4.5,
+       -5.0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "embers",
+     "count": 120,
+     "box": [
+      26,
+      12,
+      22
+     ],
+     "centre": [
+      0,
+      5,
+      -4
+     ],
+     "size": 0.13,
+     "gain": 0.45,
+     "rise": 0.3,
+     "wind": [
+      0.12,
+      0,
+      0.04
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh-1",
+     "at": 0
+    },
+    {
+     "type": "extra_hit",
+     "word": 226
+    }
+   ]
+  },
+  {
+   "id": "51_only_way_back",
+   "cue": 232,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#52668e",
+      "ground": "#1c1a22",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#d4e2ff",
+      "intensity": 2.55,
+      "from": [
+       0.45,
+       0.68,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1.2
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.92,
+       0.96,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     -4,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -4.2,
+      -5.2
+     ],
+     "yaw": 15,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 237,
+       "v": "angryFrown"
+      }
+     ],
+     "talk": true
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -2.7,
+       4.8,
+       2.5999999999999996
+      ],
+      "target": [
+       -4.2,
+       4.65,
+       -5.2
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.8900000000000001,
+       4.7909999999999995,
+       2.1319999999999997
+      ],
+      "target": [
+       -4.2,
+       4.65,
+       -5.2
+      ],
+      "ease": "linear"
+     }
+    ]
+   }
+  },
+  {
+   "id": "52_took_place",
+   "cue": 241,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#52668e",
+      "ground": "#1c1a22",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#d4e2ff",
+      "intensity": 2.55,
+      "from": [
+       0.45,
+       0.68,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1.2
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.92,
+       0.96,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     -4,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -4.2,
+      -5.2
+     ],
+     "yaw": -20,
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "word": 242,
+       "v": "angryFrown"
+      }
+     ],
+     "talk": true,
+     "blink": false
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -2.5,
+       4.0,
+       3.2
+      ],
+      "target": [
+       -4.2,
+       4.6,
+       -5.2
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -3.502,
+       4.036,
+       2.696
+      ],
+      "target": [
+       -4.2,
+       4.6,
+       -5.2
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sound": "hit"
+  },
+  {
+   "id": "53_wasnt_hiding",
+   "cue": 244,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#52668e",
+      "ground": "#1c1a22",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#d4e2ff",
+      "intensity": 2.55,
+      "from": [
+       0.45,
+       0.68,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1.2
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.92,
+       0.96,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     -4,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "brother",
+     "pos": [
+      -8.2,
+      -6.5
+     ],
+     "y": 1.65,
+     "yaw": 45,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 246,
+       "v": "blank"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -10
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -9.5,
+       4.3,
+       0.2999999999999998
+      ],
+      "target": [
+       -8.2,
+       4.199999999999999,
+       -6.5
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -10.322000000000001,
+       4.294,
+       -0.10800000000000015
+      ],
+      "target": [
+       -8.2,
+       4.199999999999999,
+       -6.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "pop_soft_in",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "54_waiting_for_me",
+   "cue": 248,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#52668e",
+      "ground": "#1c1a22",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#d4e2ff",
+      "intensity": 2.55,
+      "from": [
+       0.45,
+       0.68,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1.2
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.92,
+       0.96,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     -4,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "brother",
+     "pos": [
+      -8.2,
+      -6.5
+     ],
+     "y": 1.65,
+     "yaw": 35,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 250,
+       "v": "dotSmile"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -10
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -6.999999999999999,
+       4.3,
+       0.09999999999999964
+      ],
+      "target": [
+       -8.2,
+       4.199999999999999,
+       -6.5
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -7.9719999999999995,
+       4.294,
+       -0.2960000000000003
+      ],
+      "target": [
+       -8.2,
+       4.199999999999999,
+       -6.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   }
+  },
+  {
+   "id": "55_held_hand",
+   "cue": 253,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#52668e",
+      "ground": "#1c1a22",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#d4e2ff",
+      "intensity": 2.55,
+      "from": [
+       0.45,
+       0.68,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1.2
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.92,
+       0.96,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     -4,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -4.4,
+      -5.6
+     ],
+     "yaw": -75,
+     "faces": [
+      {
+       "f": 0,
+       "v": "dotSmile"
+      },
+      {
+       "word": 256,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "reachForward",
+       "word": 254
+      }
+     ],
+     "talk": true
+    },
+    {
+     "character": "brother",
+     "pos": [
+      -8.0,
+      -6.5
+     ],
+     "y": 1.65,
+     "yaw": 70,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 256,
+       "v": "dotSmile"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -10
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -4.4,
+       4.7,
+       6.4
+      ],
+      "target": [
+       -6.2,
+       4.2,
+       -6.0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -4.1584,
+       4.531000000000001,
+       2.2088
+      ],
+      "target": [
+       -6.2,
+       4.2,
+       -6.0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "whoosh-2",
+     "word": 254
+    }
+   ]
+  },
+  {
+   "id": "56_wasnt_leaving",
+   "cue": 259,
+   "set": "bedroom",
+   "setParams": {
+    "doorVisible": false,
+    "clockText": "12:01"
+   },
+   "look": "NIGHT_HOUSE",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#52668e",
+      "ground": "#1c1a22",
+      "intensity": 1.0
+     },
+     "key": {
+      "color": "#d4e2ff",
+      "intensity": 2.55,
+      "from": [
+       0.45,
+       0.68,
+       0.78
+      ],
+      "shadow": true
+     }
+    },
+    "post": {
+     "toneMapping": "none",
+     "exposure": 0.92,
+     "bloom": {
+      "strength": 0.22,
+      "radius": 0.65,
+      "threshold": 0.94
+     },
+     "ao": {
+      "radius": 1.5,
+      "intensity": 1.2
+     },
+     "grade": {
+      "saturation": 1.04,
+      "contrast": 1.12,
+      "lift": [
+       0,
+       0,
+       0
+      ],
+      "gain": [
+       0.92,
+       0.96,
+       1.08
+      ],
+      "gamma": 1,
+      "vignette": 0
+     }
+    }
+   },
+   "shadow": {
+    "focus": [
+     -4,
+     2,
+     -6
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "narrator",
+     "pos": [
+      -4.6,
+      -5.2
+     ],
+     "yaw": -25,
+     "faces": [
+      {
+       "f": 0,
+       "v": "dotSmile"
+      },
+      {
+       "word": 261,
+       "v": "deadpan"
+      }
+     ],
+     "talk": true
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -3.1999999999999997,
+       4.8,
+       2.3999999999999995
+      ],
+      "target": [
+       -4.6,
+       4.65,
+       -5.2
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -4.184,
+       4.7909999999999995,
+       1.9439999999999995
+      ],
+      "target": [
+       -4.6,
+       4.65,
+       -5.2
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "riser_burst",
+     "at": 0,
+     "lead": 1.1
+    }
+   ]
+  },
+  {
+   "id": "57_morning_parents",
+   "cue": 263,
+   "set": "kitchen",
+   "setParams": {
+    "table": {
+     "x": 1.8,
+     "z": -5.4,
+     "yaw": 0,
+     "length": 7.5,
+     "width": 2.6,
+     "height": 2.6,
+     "color": "#c8a468"
+    },
+    "chairs": [
+     {
+      "x": -3.2,
+      "z": -5.4,
+      "yaw": 35
+     },
+     {
+      "x": 2.8,
+      "z": -7.2,
+      "yaw": 10
+     }
+    ]
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#e8dfd4",
+      "ground": "#8a7a6a",
+      "intensity": 1.9
+     },
+     "key": {
+      "color": "#ffe8c6",
+      "intensity": 2.5,
+      "from": [
+       0.45,
+       0.8,
+       0.7
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8dce6",
+     "density": 0.0022
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -4
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "mom",
+     "pos": [
+      2.8,
+      -3.2
+     ],
+     "yaw": -45,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      },
+      {
+       "word": 267,
+       "v": "blank"
+      }
+     ],
+     "look": [
+      -0.04,
+      0
+     ]
+    },
+    {
+     "character": "dad",
+     "pos": [
+      4.8,
+      -4.6
+     ],
+     "yaw": -55,
+     "faces": [
+      {
+       "f": 0,
+       "v": "dotSmile"
+      },
+      {
+       "word": 267,
+       "v": "worried"
+      }
+     ],
+     "look": [
+      -0.04,
+      0
+     ]
+    },
+    {
+     "character": "brother",
+     "pos": [
+      -3.2,
+      -5.4
+     ],
+     "y": 1.65,
+     "yaw": 35,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 267,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -10
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 48,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.5,
+       5.6,
+       14.5
+      ],
+      "target": [
+       0.4,
+       4.2,
+       -4.6
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.9495999999999998,
+       5.0904,
+       7.547599999999998
+      ],
+      "target": [
+       0.4,
+       4.2,
+       -4.6
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "transition",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "58_find_brother",
+   "cue": 270,
+   "set": "kitchen",
+   "setParams": {
+    "table": {
+     "x": 1.8,
+     "z": -5.4,
+     "yaw": 0,
+     "length": 7.5,
+     "width": 2.6,
+     "height": 2.6,
+     "color": "#c8a468"
+    },
+    "chairs": [
+     {
+      "x": -3.2,
+      "z": -5.4,
+      "yaw": 35
+     },
+     {
+      "x": 2.8,
+      "z": -7.2,
+      "yaw": 10
+     }
+    ]
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#e8dfd4",
+      "ground": "#8a7a6a",
+      "intensity": 1.9
+     },
+     "key": {
+      "color": "#ffe8c6",
+      "intensity": 2.5,
+      "from": [
+       0.45,
+       0.8,
+       0.7
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8dce6",
+     "density": 0.0022
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -4
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "mom",
+     "pos": [
+      2.8,
+      -3.2
+     ],
+     "yaw": -55,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 272,
+       "v": "worried"
+      }
+     ],
+     "look": [
+      -0.04,
+      0
+     ]
+    },
+    {
+     "character": "dad",
+     "pos": [
+      4.6,
+      -4.4
+     ],
+     "yaw": -60,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 272,
+       "v": "blank"
+      }
+     ],
+     "look": [
+      -0.04,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0.2,
+       4.6,
+       5.2
+      ],
+      "target": [
+       3.6,
+       4.3,
+       -3.8
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       2.1108,
+       4.506399999999999,
+       2.3920000000000003
+      ],
+      "target": [
+       3.6,
+       4.3,
+       -3.8
+      ],
+      "ease": "linear"
+     }
+    ]
+   }
+  },
+  {
+   "id": "59_breakfast_table",
+   "cue": 274,
+   "set": "kitchen",
+   "setParams": {
+    "table": {
+     "x": 1.8,
+     "z": -5.4,
+     "yaw": 0,
+     "length": 7.5,
+     "width": 2.6,
+     "height": 2.6,
+     "color": "#c8a468"
+    },
+    "chairs": [
+     {
+      "x": -3.2,
+      "z": -5.4,
+      "yaw": 35
+     },
+     {
+      "x": 2.8,
+      "z": -7.2,
+      "yaw": 10
+     }
+    ]
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#e8dfd4",
+      "ground": "#8a7a6a",
+      "intensity": 1.9
+     },
+     "key": {
+      "color": "#ffe8c6",
+      "intensity": 2.5,
+      "from": [
+       0.45,
+       0.8,
+       0.7
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8dce6",
+     "density": 0.0022
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -4
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "brother",
+     "pos": [
+      -3.2,
+      -5.4
+     ],
+     "y": 1.65,
+     "yaw": 35,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 277,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -10
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -4.5,
+       5.2,
+       7.2
+      ],
+      "target": [
+       -1.8,
+       4.2,
+       -5.4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -4.3671999999999995,
+       4.836,
+       2.613599999999999
+      ],
+      "target": [
+       -1.8,
+       4.2,
+       -5.4
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sound": "hit"
+  },
+  {
+   "id": "60_crying",
+   "cue": 280,
+   "set": "kitchen",
+   "setParams": {
+    "table": {
+     "x": 1.8,
+     "z": -5.4,
+     "yaw": 0,
+     "length": 7.5,
+     "width": 2.6,
+     "height": 2.6,
+     "color": "#c8a468"
+    },
+    "chairs": [
+     {
+      "x": -3.2,
+      "z": -5.4,
+      "yaw": 35
+     },
+     {
+      "x": 2.8,
+      "z": -7.2,
+      "yaw": 10
+     }
+    ]
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#e8dfd4",
+      "ground": "#8a7a6a",
+      "intensity": 1.9
+     },
+     "key": {
+      "color": "#ffe8c6",
+      "intensity": 2.5,
+      "from": [
+       0.45,
+       0.8,
+       0.7
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8dce6",
+     "density": 0.0022
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -4
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "brother",
+     "pos": [
+      -3.2,
+      -5.4
+     ],
+     "y": 1.65,
+     "yaw": 20,
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "word": 282,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -10
+      }
+     ],
+     "look": [
+      0,
+      0.04
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -4.4,
+       4.3,
+       1.3999999999999995
+      ],
+      "target": [
+       -3.2,
+       4.199999999999999,
+       -5.4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -3.4280000000000004,
+       4.294,
+       0.9919999999999995
+      ],
+      "target": [
+       -3.2,
+       4.199999999999999,
+       -5.4
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "drop",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "61_holding_photo",
+   "cue": 283,
+   "set": "kitchen",
+   "setParams": {
+    "table": {
+     "x": 1.8,
+     "z": -5.4,
+     "yaw": 0,
+     "length": 7.5,
+     "width": 2.6,
+     "height": 2.6,
+     "color": "#c8a468"
+    },
+    "chairs": [
+     {
+      "x": -3.2,
+      "z": -5.4,
+      "yaw": 35
+     },
+     {
+      "x": 2.8,
+      "z": -7.2,
+      "yaw": 10
+     }
+    ]
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#e8dfd4",
+      "ground": "#8a7a6a",
+      "intensity": 1.9
+     },
+     "key": {
+      "color": "#ffe8c6",
+      "intensity": 2.5,
+      "from": [
+       0.45,
+       0.8,
+       0.7
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8dce6",
+     "density": 0.0022
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -4
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "brother",
+     "pos": [
+      -3.2,
+      -5.4
+     ],
+     "y": 1.65,
+     "yaw": 20,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 286,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -10
+      }
+     ],
+     "prop": "photo",
+     "look": [
+      0.04,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 46,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -0.4,
+       4.6,
+       5.4
+      ],
+      "target": [
+       -0.8,
+       4.2,
+       -4.8
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.3355999999999999,
+       4.4856,
+       2.4828
+      ],
+      "target": [
+       -0.8,
+       4.2,
+       -4.8
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "screenCard",
+     "pos": [
+      -0.3,
+      4.2,
+      -4.6
+     ],
+     "size": [
+      2.8,
+      2.1
+     ],
+     "bg": "#e6dfd3",
+     "border": "#f4f0e8",
+     "accent": "#4a5a78",
+     "title": "MEMORY",
+     "lines": [
+      "TWO BROTHERS",
+      "FOREVER"
+     ],
+     "textColor": "#2a3242",
+     "fontSize": 36,
+     "glow": 0.95,
+     "appear": 0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "camera",
+     "word": 285
+    }
+   ]
+  },
+  {
+   "id": "62_pointed_boy",
+   "cue": 289,
+   "set": "kitchen",
+   "setParams": {
+    "table": {
+     "x": 1.8,
+     "z": -5.4,
+     "yaw": 0,
+     "length": 7.5,
+     "width": 2.6,
+     "height": 2.6,
+     "color": "#c8a468"
+    },
+    "chairs": [
+     {
+      "x": -3.2,
+      "z": -5.4,
+      "yaw": 35
+     },
+     {
+      "x": 2.8,
+      "z": -7.2,
+      "yaw": 10
+     }
+    ]
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#e8dfd4",
+      "ground": "#8a7a6a",
+      "intensity": 1.9
+     },
+     "key": {
+      "color": "#ffe8c6",
+      "intensity": 2.5,
+      "from": [
+       0.45,
+       0.8,
+       0.7
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8dce6",
+     "density": 0.0022
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -4
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "brother",
+     "pos": [
+      -3.2,
+      -5.4
+     ],
+     "y": 1.65,
+     "yaw": 40,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 294,
+       "v": "blank"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -10
+      },
+      {
+       "clip": "reachForward",
+       "word": 290
+      }
+     ],
+     "prop": "photo",
+     "look": [
+      0.04,
+      -0.02
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -5.2,
+       4.4,
+       3.6
+      ],
+      "target": [
+       -2.4,
+       4.2,
+       -5.4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -4.132,
+       4.388,
+       3.06
+      ],
+      "target": [
+       -2.4,
+       4.2,
+       -5.4
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "pop_b",
+     "word": 290
+    }
+   ]
+  },
+  {
+   "id": "63_mom",
+   "cue": 297,
+   "set": "kitchen",
+   "setParams": {
+    "table": {
+     "x": 1.8,
+     "z": -5.4,
+     "yaw": 0,
+     "length": 7.5,
+     "width": 2.6,
+     "height": 2.6,
+     "color": "#c8a468"
+    },
+    "chairs": [
+     {
+      "x": -3.2,
+      "z": -5.4,
+      "yaw": 35
+     },
+     {
+      "x": 2.8,
+      "z": -7.2,
+      "yaw": 10
+     }
+    ]
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#e8dfd4",
+      "ground": "#8a7a6a",
+      "intensity": 1.9
+     },
+     "key": {
+      "color": "#ffe8c6",
+      "intensity": 2.5,
+      "from": [
+       0.45,
+       0.8,
+       0.7
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8dce6",
+     "density": 0.0022
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -4
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "mom",
+     "pos": [
+      2.8,
+      -3.2
+     ],
+     "yaw": -20,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 297,
+       "v": "worried"
+      }
+     ],
+     "look": [
+      -0.03,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.5999999999999999,
+       4.8,
+       4.3999999999999995
+      ],
+      "target": [
+       2.8,
+       4.65,
+       -3.2
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.7719999999999999,
+       4.7909999999999995,
+       3.9439999999999995
+      ],
+      "target": [
+       2.8,
+       4.65,
+       -3.2
+      ],
+      "ease": "linear"
+     }
+    ]
+   }
+  },
+  {
+   "id": "64_who_is_he",
+   "cue": 298,
+   "set": "kitchen",
+   "setParams": {
+    "table": {
+     "x": 1.8,
+     "z": -5.4,
+     "yaw": 0,
+     "length": 7.5,
+     "width": 2.6,
+     "height": 2.6,
+     "color": "#c8a468"
+    },
+    "chairs": [
+     {
+      "x": -3.2,
+      "z": -5.4,
+      "yaw": 35
+     },
+     {
+      "x": 2.8,
+      "z": -7.2,
+      "yaw": 10
+     }
+    ]
+   },
+   "look": "INTERIOR_NEUTRAL",
+   "lookOverrides": {
+    "lights": {
+     "hemi": {
+      "sky": "#e8dfd4",
+      "ground": "#8a7a6a",
+      "intensity": 1.9
+     },
+     "key": {
+      "color": "#ffe8c6",
+      "intensity": 2.5,
+      "from": [
+       0.45,
+       0.8,
+       0.7
+      ],
+      "shadow": true
+     }
+    },
+    "fog": {
+     "color": "#d8dce6",
+     "density": 0.0022
+    }
+   },
+   "shadow": {
+    "focus": [
+     0,
+     2,
+     -4
+    ],
+    "extent": 26
+   },
+   "actors": [
+    {
+     "character": "brother",
+     "pos": [
+      -3.2,
+      -5.4
+     ],
+     "y": 1.65,
+     "yaw": 28,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 299,
+       "v": "blank"
+      },
+      {
+       "word": 300,
+       "v": "nervous"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "sit",
+       "at": -10
+      }
+     ],
+     "prop": "photo",
+     "talk": [
+      298,
+      300
+     ],
+     "blink": false,
+     "look": [
+      0.04,
+      -0.02
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 44,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -2.1,
+       4.3,
+       1.1999999999999993
+      ],
+      "target": [
+       -3.2,
+       4.199999999999999,
+       -5.4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -3.066,
+       4.294,
+       0.8039999999999994
+      ],
+      "target": [
+       -3.2,
+       4.199999999999999,
+       -5.4
+      ],
+      "ease": "linear"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 20,
+      "ampDeg": [
+       0.22,
+       0.3
+      ],
+      "mode": "random"
+     }
+    ]
+   },
+   "sound": "hit"
+  }
+ ]
+}

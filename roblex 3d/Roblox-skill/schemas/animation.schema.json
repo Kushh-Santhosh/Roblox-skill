@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Kushh-Santhosh/Roblox-skill/schemas/animation.schema.json",
+  "title": "AnimationLayerSpec",
+  "description": "Schema describing character animation, facial acting, secondary motion, VFX, or motion-graphics animation events.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "target", "category", "action", "start", "duration", "easing"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "target": { "type": "string", "minLength": 1 },
+    "category": {
+      "type": "string",
+      "enum": [
+        "locomotion",
+        "upper_body",
+        "emotion",
+        "facial_expression",
+        "lip_sync",
+        "hair_secondary",
+        "physics_trajectory",
+        "vfx",
+        "motion_graphic",
+        "subtitle_anim"
+      ]
+    },
+    "action": { "type": "string", "minLength": 1 },
+    "start": { "type": "number", "minimum": 0 },
+    "duration": { "type": "number", "exclusiveMinimum": 0 },
+    "intensity": { "type": "number", "minimum": 0, "maximum": 2 },
+    "easing": {
+      "type": "string",
+      "enum": [
+        "cut",
+        "linear",
+        "smoothstep",
+        "smootherstep",
+        "cinematicEase",
+        "slowSettle",
+        "gentleDrift",
+        "easeIn",
+        "easeOut",
+        "easeInOut",
+        "spring_damped"
+      ]
+    },
+    "layerOrder": { "type": "integer", "minimum": 0, "maximum": 20 },
+    "mask": {
+      "type": "string",
+      "enum": ["full_body", "upper_body", "arms_only", "head_only", "legs_only", "face", "overlay"]
+    },
+    "parameters": { "type": "object" },
+    "evidence": { "type": "string", "enum": ["MEASURED", "ESTIMATED"] }
+  }
+}

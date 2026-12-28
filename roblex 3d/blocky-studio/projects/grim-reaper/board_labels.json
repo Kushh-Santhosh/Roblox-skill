@@ -1,0 +1,562 @@
+[
+ {
+  "n": 1,
+  "id": "01_everyone_school",
+  "t": 0,
+  "dur": 1,
+  "line": "Everyone in my school",
+  "look": "DAY_COOL",
+  "set": "schoolCourtyard",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 2,
+  "id": "02_guardian_angel",
+  "t": 1,
+  "dur": 0.97,
+  "line": "had a guardian angel.",
+  "look": "DAY_COOL",
+  "set": "schoolCourtyard",
+  "camera": "close-up, push-in 10 %"
+ },
+ {
+  "n": 3,
+  "id": "03_mine_reaper",
+  "t": 1.97,
+  "dur": 2.07,
+  "line": "Mine was the Grim Reaper.",
+  "look": "SUN_VALLEY",
+  "set": "schoolCourtyard",
+  "camera": "close-up, push-in 13 %"
+ },
+ {
+  "n": 4,
+  "id": "04_asked_mom_why",
+  "t": 4.03,
+  "dur": 1.4,
+  "line": "When I asked my mom why,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "diningRoomQuiet",
+  "camera": "close-up, push-in 15 %"
+ },
+ {
+  "n": 5,
+  "id": "05_started_crying",
+  "t": 5.43,
+  "dur": 1.13,
+  "line": "she started crying.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "diningRoomQuiet",
+  "camera": "close-up, push-in 12 %"
+ },
+ {
+  "n": 6,
+  "id": "06_apparently_ecg",
+  "t": 6.57,
+  "dur": 1.83,
+  "line": "Apparently, I was supposed to die",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "hospitalDelivery",
+  "camera": "close-up, push-in 13 %"
+ },
+ {
+  "n": 7,
+  "id": "07_day_i_born",
+  "t": 8.4,
+  "dur": 0.83,
+  "line": "the day I was born.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "hospitalDelivery",
+  "camera": "close-up, push-in 14 %"
+ },
+ {
+  "n": 8,
+  "id": "08a_but_some_reason",
+  "t": 9.23,
+  "dur": 1.33,
+  "line": "But for some reason,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "hospitalDelivery",
+  "camera": "close-up, push-in 15 %"
+ },
+ {
+  "n": 9,
+  "id": "08b_death_refused",
+  "t": 10.57,
+  "dur": 0.97,
+  "line": "Death refused",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "hospitalDelivery",
+  "camera": "close-up, push-in 15 %"
+ },
+ {
+  "n": 10,
+  "id": "09_to_take_me",
+  "t": 11.53,
+  "dur": 0.73,
+  "line": "to take me.",
+  "look": "NIGHT_HOUSE",
+  "set": "hospitalDelivery",
+  "camera": "close-up, push-in 14 %"
+ },
+ {
+  "n": 11,
+  "id": "10_followed_everywhere",
+  "t": 12.27,
+  "dur": 1.27,
+  "line": "He followed me everywhere.",
+  "look": "SUN_VALLEY",
+  "set": "cityCrosswalkTruck",
+  "camera": "close-up, push-in 10 %"
+ },
+ {
+  "n": 12,
+  "id": "11_rooftop_at_7",
+  "t": 13.53,
+  "dur": 1.83,
+  "line": "When I fell off a rooftop at 7,",
+  "look": "SUN_VALLEY",
+  "set": "cityRooftopCatch",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 13,
+  "id": "12_caught_one_hand",
+  "t": 15.37,
+  "dur": 1.23,
+  "line": "he caught me with one hand.",
+  "look": "SUN_VALLEY",
+  "set": "cityRooftopCatch",
+  "camera": "close-up, push-in 14 %"
+ },
+ {
+  "n": 14,
+  "id": "13_not_yet_kid_1",
+  "t": 16.6,
+  "dur": 1.07,
+  "line": "\"Not yet, kid.\"",
+  "look": "SUN_VALLEY",
+  "set": "cityRooftopCatch",
+  "camera": "close-up, push-in 14 %"
+ },
+ {
+  "n": 15,
+  "id": "14a_truck_nearly",
+  "t": 17.67,
+  "dur": 1.13,
+  "line": "When a truck nearly",
+  "look": "SUN_VALLEY",
+  "set": "cityCrosswalkTruck",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 16,
+  "id": "14b_hit_me_13",
+  "t": 18.8,
+  "dur": 1.03,
+  "line": "hit me at 13,",
+  "look": "SUN_VALLEY",
+  "set": "cityCrosswalkTruck",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 17,
+  "id": "15_stopped_with_scythe",
+  "t": 19.83,
+  "dur": 1.4,
+  "line": "he stopped it with his scythe.",
+  "look": "SUN_VALLEY",
+  "set": "cityCrosswalkTruck",
+  "camera": "medium, push-in 12 %, shake"
+ },
+ {
+  "n": 18,
+  "id": "16_not_yet_kid_2",
+  "t": 21.23,
+  "dur": 1.23,
+  "line": "\"Not yet, kid.\"",
+  "look": "SUN_VALLEY",
+  "set": "cityCrosswalkTruck",
+  "camera": "close-up, push-in 15 %"
+ },
+ {
+  "n": 19,
+  "id": "17a_for_18_years",
+  "t": 22.47,
+  "dur": 1.37,
+  "line": "For 18 years,",
+  "look": "SUN_VALLEY",
+  "set": "cityCrosswalkTruck",
+  "camera": "close-up, push-in 10 %"
+ },
+ {
+  "n": 20,
+  "id": "17b_those_only_words",
+  "t": 23.83,
+  "dur": 1.47,
+  "line": "those were the only words",
+  "look": "SUN_VALLEY",
+  "set": "cityCrosswalkTruck",
+  "camera": "close-up, push-in 12 %"
+ },
+ {
+  "n": 21,
+  "id": "18_ever_said_to_me",
+  "t": 25.3,
+  "dur": 0.9,
+  "line": "he ever said to me.",
+  "look": "NIGHT_HOUSE",
+  "set": "cityCrosswalkTruck",
+  "camera": "close-up, push-in 13 %"
+ },
+ {
+  "n": 22,
+  "id": "19_18th_birthday_cake",
+  "t": 26.2,
+  "dur": 1.77,
+  "line": "Then, on my 18th birthday,",
+  "look": "NIGHT_HOUSE",
+  "set": "birthdayPatioNight",
+  "camera": "close-up, push-in 12 %"
+ },
+ {
+  "n": 23,
+  "id": "20a_he_showed_up",
+  "t": 27.97,
+  "dur": 0.97,
+  "line": "he showed up",
+  "look": "NIGHT_HOUSE",
+  "set": "birthdayPatioNight",
+  "camera": "close-up, push-in 12 %"
+ },
+ {
+  "n": 24,
+  "id": "20b_golden_coffin",
+  "t": 28.93,
+  "dur": 1.77,
+  "line": "carrying a golden coffin.",
+  "look": "NIGHT_HOUSE",
+  "set": "birthdayPatioNight",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 25,
+  "id": "21_twice_my_size",
+  "t": 30.7,
+  "dur": 1.53,
+  "line": "It was twice my size.",
+  "look": "NIGHT_HOUSE",
+  "set": "birthdayPatioNight",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 26,
+  "id": "22_is_that_for_me",
+  "t": 32.23,
+  "dur": 1,
+  "line": "\"Is that for me?\"",
+  "look": "NIGHT_HOUSE",
+  "set": "birthdayPatioNight",
+  "camera": "close-up, push-in 12 %"
+ },
+ {
+  "n": 27,
+  "id": "23a_he_laughed",
+  "t": 33.23,
+  "dur": 0.7,
+  "line": "He laughed for",
+  "look": "NIGHT_HOUSE",
+  "set": "birthdayPatioNight",
+  "camera": "close-up, push-in 12 %"
+ },
+ {
+  "n": 28,
+  "id": "23b_first_time_18",
+  "t": 33.93,
+  "dur": 2.07,
+  "line": "the first time in 18 years.",
+  "look": "NIGHT_HOUSE",
+  "set": "birthdayPatioNight",
+  "camera": "close-up, push-in 15 %"
+ },
+ {
+  "n": 29,
+  "id": "24_youll_see",
+  "t": 36,
+  "dur": 0.47,
+  "line": "\"You'll see.\"",
+  "look": "NIGHT_HOUSE",
+  "set": "birthdayPatioNight",
+  "camera": "close-up, push-in 14 %"
+ },
+ {
+  "n": 30,
+  "id": "25a_suddenly_entire",
+  "t": 36.47,
+  "dur": 1.67,
+  "line": "Suddenly, the entire",
+  "look": "FIRE_WARM",
+  "set": "birthdayPatioNight",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 31,
+  "id": "25b_sky_turned_gold",
+  "t": 38.13,
+  "dur": 1,
+  "line": "sky turned gold.",
+  "look": "FIRE_WARM",
+  "set": "goldenSkyAscent",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 32,
+  "id": "26a_angels_city",
+  "t": 39.13,
+  "dur": 2,
+  "line": "Every guardian angel in the city",
+  "look": "FIRE_WARM",
+  "set": "goldenSkyAscent",
+  "camera": "close-up, push-in 12 %"
+ },
+ {
+  "n": 33,
+  "id": "26b_dropped_knees",
+  "t": 41.13,
+  "dur": 0.93,
+  "line": "dropped to their knees.",
+  "look": "FIRE_WARM",
+  "set": "goldenSkyAscent",
+  "camera": "close-up, push-in 12 %"
+ },
+ {
+  "n": 34,
+  "id": "27a_gigantic_angel",
+  "t": 42.07,
+  "dur": 1.7,
+  "line": "A gigantic angel with",
+  "look": "FIRE_WARM",
+  "set": "goldenSkyAscent",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 35,
+  "id": "27b_six_wings_descended",
+  "t": 43.77,
+  "dur": 1.53,
+  "line": "six golden wings descended",
+  "look": "FIRE_WARM",
+  "set": "goldenSkyAscent",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 36,
+  "id": "28_holding_golden_book",
+  "t": 45.3,
+  "dur": 2.37,
+  "line": "from the clouds, holding a glowing golden book.",
+  "look": "FIRE_WARM",
+  "set": "goldenSkyAscent",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 37,
+  "id": "29_flipped_open_book",
+  "t": 47.67,
+  "dur": 2.37,
+  "line": "She flipped it open and pointed at my name.",
+  "look": "NIGHT_HOUSE",
+  "set": "reaperMacro",
+  "camera": "close-up, push-in 10 %"
+ },
+ {
+  "n": 38,
+  "id": "30a_boy_supposed",
+  "t": 50.03,
+  "dur": 1.7,
+  "line": "\"This boy was supposed",
+  "look": "FIRE_WARM",
+  "set": "goldenSkyAscent",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 39,
+  "id": "30b_die_18_ago",
+  "t": 51.73,
+  "dur": 3.13,
+  "line": "to die 18 years ago.",
+  "look": "FIRE_WARM",
+  "set": "goldenSkyAscent",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 40,
+  "id": "31_why_still_alive",
+  "t": 54.87,
+  "dur": 1.77,
+  "line": "Why is he still alive?\"",
+  "look": "FIRE_WARM",
+  "set": "goldenSkyAscent",
+  "camera": "close-up, push-in 12 %"
+ },
+ {
+  "n": 41,
+  "id": "32_death_stepped_front",
+  "t": 56.63,
+  "dur": 1.73,
+  "line": "Death stepped in front of me.",
+  "look": "FIRE_WARM",
+  "set": "goldenSkyAscent",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 42,
+  "id": "33_because_like_kid",
+  "t": 58.37,
+  "dur": 1.67,
+  "line": "\"Because I like the kid.\"",
+  "look": "NIGHT_HOUSE",
+  "set": "goldenSkyAscent",
+  "camera": "close-up, push-in 15 %"
+ },
+ {
+  "n": 43,
+  "id": "34_slammed_book_shut",
+  "t": 60.03,
+  "dur": 1.97,
+  "line": "The angel slammed her book shut.",
+  "look": "FIRE_WARM",
+  "set": "goldenSkyAscent",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 44,
+  "id": "35_take_life_myself",
+  "t": 62,
+  "dur": 2.4,
+  "line": "\"Then I'll take his life myself.\"",
+  "look": "FIRE_WARM",
+  "set": "goldenSkyAscent",
+  "camera": "close-up, push-in 13 %"
+ },
+ {
+  "n": 45,
+  "id": "36_drew_golden_sword",
+  "t": 64.4,
+  "dur": 1.8,
+  "line": "She drew her golden sword",
+  "look": "FIRE_WARM",
+  "set": "goldenSkyAscent",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 46,
+  "id": "37_ground_began_shake",
+  "t": 66.2,
+  "dur": 1.93,
+  "line": "and the ground began to shake.",
+  "look": "FIRE_WARM",
+  "set": "goldenSkyAscent",
+  "camera": "medium, push-in 12 %, shake"
+ },
+ {
+  "n": 47,
+  "id": "38_i_decide_who_lives",
+  "t": 68.13,
+  "dur": 1.87,
+  "line": "\"I decide who lives.\"",
+  "look": "FIRE_WARM",
+  "set": "goldenSkyAscent",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 48,
+  "id": "39a_pulled_hourglass",
+  "t": 70,
+  "dur": 2.13,
+  "line": "Death calmly pulled an hourglass",
+  "look": "NIGHT_HOUSE",
+  "set": "goldenSkyAscent",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 49,
+  "id": "39b_beneath_cloak",
+  "t": 72.13,
+  "dur": 0.83,
+  "line": "from beneath his cloak.",
+  "look": "NIGHT_HOUSE",
+  "set": "reaperMacro",
+  "camera": "close-up, push-in 13 %"
+ },
+ {
+  "n": 50,
+  "id": "40_last_grain_fell",
+  "t": 72.97,
+  "dur": 1.87,
+  "line": "The last grain of sand fell.",
+  "look": "NIGHT_HOUSE",
+  "set": "reaperMacro",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 51,
+  "id": "41a_and_i",
+  "t": 74.83,
+  "dur": 1.13,
+  "line": "\"And I",
+  "look": "NIGHT_HOUSE",
+  "set": "goldenSkyAscent",
+  "camera": "close-up, push-in 15 %"
+ },
+ {
+  "n": 52,
+  "id": "41b_decide_dies",
+  "t": 75.97,
+  "dur": 1.2,
+  "line": "decide who dies.\"",
+  "look": "NIGHT_HOUSE",
+  "set": "goldenSkyAscent",
+  "camera": "close-up, push-in 16 %"
+ },
+ {
+  "n": 53,
+  "id": "42_kicked_open_coffin",
+  "t": 77.17,
+  "dur": 1.87,
+  "line": "He kicked open the golden coffin",
+  "look": "FIRE_WARM",
+  "set": "birthdayPatioNight",
+  "camera": "medium, push-in 13 %, shake"
+ },
+ {
+  "n": 54,
+  "id": "43_pointed_inside",
+  "t": 79.03,
+  "dur": 1.03,
+  "line": "and pointed inside.",
+  "look": "FIRE_WARM",
+  "set": "birthdayPatioNight",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 55,
+  "id": "44_get_in",
+  "t": 80.07,
+  "dur": 1.2,
+  "line": "\"Get in,",
+  "look": "FIRE_WARM",
+  "set": "birthdayPatioNight",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 56,
+  "id": "45_bitch_bw_shock",
+  "t": 81.27,
+  "dur": 4.73,
+  "line": "bitch.\"",
+  "look": "NIGHT_HOUSE",
+  "set": "birthdayPatioNight",
+  "camera": "close-up, push-in 14 %, shake"
+ }
+]

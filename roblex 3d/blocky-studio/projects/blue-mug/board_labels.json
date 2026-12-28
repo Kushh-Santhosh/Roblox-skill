@@ -1,0 +1,542 @@
+[
+ {
+  "n": 1,
+  "id": "01_hook_thought",
+  "t": 0,
+  "dur": 0.63,
+  "line": "I honestly thought my",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 2,
+  "id": "02a_hook_dad",
+  "t": 0.63,
+  "dur": 1.4,
+  "line": "girlfriend's dad was an idiot.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 3,
+  "id": "02b_at_dinner",
+  "t": 2.03,
+  "dur": 0.9,
+  "line": "At dinner last night,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 4,
+  "id": "03_bright_blue_mug",
+  "t": 2.93,
+  "dur": 1.6,
+  "line": "he stared straight at a bright blue mug",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "blueMugMacro",
+  "camera": "close-up, push-in 12 %"
+ },
+ {
+  "n": 5,
+  "id": "04_swore_red",
+  "t": 4.53,
+  "dur": 1.63,
+  "line": "and swore it was red.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 6,
+  "id": "05a_first_time",
+  "t": 6.17,
+  "dur": 0.77,
+  "line": "It was my first time",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 7,
+  "id": "05b_meeting_parents",
+  "t": 6.93,
+  "dur": 1.23,
+  "line": "meeting Emma's parents.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 8,
+  "id": "06a_dead_center",
+  "t": 8.17,
+  "dur": 1.1,
+  "line": "Sitting dead center on the table",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 9,
+  "id": "06b_cobalt_mug",
+  "t": 9.27,
+  "dur": 1.93,
+  "line": "was a bright cobalt-blue mug.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "blueMugMacro",
+  "camera": "close-up, push-in 12 %"
+ },
+ {
+  "n": 10,
+  "id": "07a_dad_pointed",
+  "t": 11.2,
+  "dur": 1.83,
+  "line": "Suddenly, her dad pointed at it and said,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 9 %"
+ },
+ {
+  "n": 11,
+  "id": "07b_red_mug_hot",
+  "t": 13.03,
+  "dur": 1.5,
+  "line": "\"Careful, that red mug is hot.\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 12,
+  "id": "08_chuckled_softly",
+  "t": 14.53,
+  "dur": 1.3,
+  "line": "I chuckled softly.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 13,
+  "id": "09a_wait_joke",
+  "t": 15.83,
+  "dur": 1.77,
+  "line": "Wait-was that a joke?",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 14,
+  "id": "09b_nobody_smiled",
+  "t": 17.6,
+  "dur": 0.7,
+  "line": "Nobody smiled.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "medium, push-in 4 %"
+ },
+ {
+  "n": 15,
+  "id": "10a1_her_mom",
+  "t": 18.3,
+  "dur": 0.87,
+  "line": "Her mom",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 16,
+  "id": "10a2_nodded_seriously",
+  "t": 19.17,
+  "dur": 1.37,
+  "line": "nodded seriously.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 17,
+  "id": "10b1_we_bought",
+  "t": 20.53,
+  "dur": 0.53,
+  "line": "\"We bought that",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 18,
+  "id": "10b2_mug_paris",
+  "t": 21.07,
+  "dur": 1.5,
+  "line": "red mug in Paris.\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 19,
+  "id": "11a_then_emma_stared",
+  "t": 22.57,
+  "dur": 0.93,
+  "line": "Then Emma stared straight",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 20,
+  "id": "11b_straight_asked",
+  "t": 23.5,
+  "dur": 1.03,
+  "line": "at me and asked,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 21,
+  "id": "12a_babe_pass",
+  "t": 24.53,
+  "dur": 0.8,
+  "line": "\"Babe, pass",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 22,
+  "id": "12b_red_mug_please",
+  "t": 25.33,
+  "dur": 1.17,
+  "line": "the red mug, please?\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 23,
+  "id": "13_heart_pounded",
+  "t": 26.5,
+  "dur": 1.13,
+  "line": "My heart pounded.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 8 %, shake"
+ },
+ {
+  "n": 24,
+  "id": "14a_three_pairs",
+  "t": 27.63,
+  "dur": 0.7,
+  "line": "Three pairs of eyes",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 25,
+  "id": "14b_locked_onto_mine",
+  "t": 28.33,
+  "dur": 1.13,
+  "line": "locked onto mine.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 26,
+  "id": "15a_pressuring_me",
+  "t": 29.47,
+  "dur": 1.5,
+  "line": "Everyone was silently pressuring me",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 27,
+  "id": "15b_deny_eyes",
+  "t": 30.97,
+  "dur": 1.57,
+  "line": "to deny my own eyes.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 28,
+  "id": "16_gripped_table",
+  "t": 32.53,
+  "dur": 1.6,
+  "line": "I gripped the table and finally said,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 10 %"
+ },
+ {
+  "n": 29,
+  "id": "17a_im_sorry",
+  "t": 34.13,
+  "dur": 0.93,
+  "line": "\"I'm sorry.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 30,
+  "id": "17b_mug_is_blue",
+  "t": 35.07,
+  "dur": 1.4,
+  "line": "That mug is blue.\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 31,
+  "id": "18_dead_silence",
+  "t": 36.47,
+  "dur": 1.1,
+  "line": "Dead silence.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "medium, push-in 4 %"
+ },
+ {
+  "n": 32,
+  "id": "19_dad_icy_cold",
+  "t": 37.57,
+  "dur": 1.67,
+  "line": "Her dad's face went icy cold.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 33,
+  "id": "20_started_clapping",
+  "t": 39.23,
+  "dur": 1.1,
+  "line": "Suddenly, he started clapping",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 34,
+  "id": "21a_slid_open_book",
+  "t": 40.33,
+  "dur": 1.1,
+  "line": "and slid an open book",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 35,
+  "id": "21b_across_table",
+  "t": 41.43,
+  "dur": 1.13,
+  "line": "across the table:",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 36,
+  "id": "22a_asch_study",
+  "t": 42.57,
+  "dur": 1.23,
+  "line": "\"Asch Conformity Study:",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "blueMugMacro",
+  "camera": "medium, push-in 4 %"
+ },
+ {
+  "n": 37,
+  "id": "22b_75_pct",
+  "t": 43.8,
+  "dur": 1.63,
+  "line": "75% lie",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "blueMugMacro",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 38,
+  "id": "22c_fit_in",
+  "t": 45.43,
+  "dur": 0.93,
+  "line": "just to fit in.\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "blueMugMacro",
+  "camera": "close-up, push-in 5 %"
+ },
+ {
+  "n": 39,
+  "id": "23_he_smiled",
+  "t": 46.37,
+  "dur": 1,
+  "line": "He smiled.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 40,
+  "id": "24a_exes_called",
+  "t": 47.37,
+  "dur": 0.9,
+  "line": "\"Emma's exes all called",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 41,
+  "id": "24b_red_in_seconds",
+  "t": 48.27,
+  "dur": 1.13,
+  "line": "it red in seconds.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 42,
+  "id": "25_someone_with_spine",
+  "t": 49.4,
+  "dur": 1.57,
+  "line": "We needed someone with a spine.\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 43,
+  "id": "26_sighed_relief",
+  "t": 50.97,
+  "dur": 1.17,
+  "line": "I sighed in relief-until",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 44,
+  "id": "27a_mom_walked_out",
+  "t": 52.13,
+  "dur": 0.63,
+  "line": "Mom walked out",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 45,
+  "id": "27b_holding_pitch_black",
+  "t": 52.77,
+  "dur": 0.9,
+  "line": "holding a pitch-black,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 46,
+  "id": "28_smoking_burnt_pie",
+  "t": 53.67,
+  "dur": 1.57,
+  "line": "smoking burnt pie.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 47,
+  "id": "29a_dad_grinned",
+  "t": 55.23,
+  "dur": 0.93,
+  "line": "Dad grinned.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 48,
+  "id": "29b_hows_moms_pie",
+  "t": 56.17,
+  "dur": 0.7,
+  "line": "\"How's Mom's pie?\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 49,
+  "id": "30a_behind_him",
+  "t": 56.87,
+  "dur": 1,
+  "line": "Behind him,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "medium, push-in 5 %"
+ },
+ {
+  "n": 50,
+  "id": "30b_emma_whispered",
+  "t": 57.87,
+  "dur": 1.47,
+  "line": "Emma whispered frantically,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 51,
+  "id": "31_say_delicious",
+  "t": 59.33,
+  "dur": 0.83,
+  "line": "\"Say delicious!\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 52,
+  "id": "32_stared_at_smoke",
+  "t": 60.17,
+  "dur": 1.87,
+  "line": "I stared at the smoke and blurted,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 53,
+  "id": "33a_best_pie_ever",
+  "t": 62.03,
+  "dur": 0.63,
+  "line": "\"Best pie I've",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 54,
+  "id": "33b_tasted_finale",
+  "t": 62.67,
+  "dur": 1.57,
+  "line": "ever tasted!\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "familyDiningDinner",
+  "camera": "medium"
+ }
+]

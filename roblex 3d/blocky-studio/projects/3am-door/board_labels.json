@@ -1,0 +1,342 @@
+[
+ {
+  "n": 1,
+  "id": "01_3am",
+  "t": 0,
+  "dur": 2.43,
+  "line": "Every night at exactly 3 AM,",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "medium, push-in 34 %"
+ },
+ {
+  "n": 2,
+  "id": "02_door_appears",
+  "t": 2.43,
+  "dur": 2.4,
+  "line": "a mysterious door appears in my bedroom.",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "medium, whip-in, push-in 25 %"
+ },
+ {
+  "n": 3,
+  "id": "03_weirdest",
+  "t": 4.83,
+  "dur": 1.2,
+  "line": "The weirdest part?",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "close-up"
+ },
+ {
+  "n": 4,
+  "id": "04_nobody_sees",
+  "t": 6.03,
+  "dur": 1.4,
+  "line": "Nobody else can see it.",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "medium, push-in 34 %"
+ },
+ {
+  "n": 5,
+  "id": "05_told_parents",
+  "t": 7.43,
+  "dur": 0.73,
+  "line": "I told my parents,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 36 %"
+ },
+ {
+  "n": 6,
+  "id": "06_imagining",
+  "t": 8.17,
+  "dur": 1.9,
+  "line": "but they said I was imagining things.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, push-in 33 %"
+ },
+ {
+  "n": 7,
+  "id": "07_open_door",
+  "t": 10.07,
+  "dur": 2.17,
+  "line": "So one night, I decided to open it.",
+  "look": "NIGHT_HOUSE",
+  "set": "bedroom",
+  "camera": "close-up, push-in 32 %"
+ },
+ {
+  "n": 8,
+  "id": "08_copy_house",
+  "t": 12.23,
+  "dur": 2.23,
+  "line": "Behind the door was an exact copy of my house,",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "medium, whip-in, push-in 26 %"
+ },
+ {
+  "n": 9,
+  "id": "09_dark",
+  "t": 14.47,
+  "dur": 1.43,
+  "line": "except everything was dark",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "close-up"
+ },
+ {
+  "n": 10,
+  "id": "10_dust",
+  "t": 15.9,
+  "dur": 1.6,
+  "line": "and covered in dust.",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "medium, push-in 41 %"
+ },
+ {
+  "n": 11,
+  "id": "11_walk_downstairs",
+  "t": 17.5,
+  "dur": 1.53,
+  "line": "I slowly walked downstairs",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "medium, push-in 8 %, pan/whip"
+ },
+ {
+  "n": 12,
+  "id": "12_saw_family",
+  "t": 19.03,
+  "dur": 1.53,
+  "line": "and saw my family",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "close-up, push-in 41 %"
+ },
+ {
+  "n": 13,
+  "id": "13_living_room",
+  "t": 20.57,
+  "dur": 1.57,
+  "line": "standing in the living room.",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "close-up, push-in 35 %"
+ },
+ {
+  "n": 14,
+  "id": "14_terrified",
+  "t": 22.13,
+  "dur": 1.93,
+  "line": "But they looked terrified when they saw me.",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "close-up, whip-in, push-in 49 %"
+ },
+ {
+  "n": 15,
+  "id": "15_mom_grabbed",
+  "t": 24.07,
+  "dur": 1.87,
+  "line": "My mom immediately grabbed my arm and whispered,",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "close-up, push-in 33 %"
+ },
+ {
+  "n": 16,
+  "id": "16_get_back",
+  "t": 25.93,
+  "dur": 1.13,
+  "line": "\"You need to get back",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 17,
+  "id": "17_notices_here",
+  "t": 27.07,
+  "dur": 1.77,
+  "line": "before it notices you're here.\"",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "close-up"
+ },
+ {
+  "n": 18,
+  "id": "18_what_meant",
+  "t": 28.83,
+  "dur": 0.9,
+  "line": "I asked her what she meant,",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 19,
+  "id": "19_suddenly",
+  "t": 29.73,
+  "dur": 0.87,
+  "line": "but suddenly, I",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "close-up, whip-in, push-in 14 %, shake"
+ },
+ {
+  "n": 20,
+  "id": "20_footsteps",
+  "t": 30.6,
+  "dur": 1.77,
+  "line": "heard footsteps coming from upstairs.",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "medium, push-in 43 %"
+ },
+ {
+  "n": 21,
+  "id": "21_dad_looked",
+  "t": 32.37,
+  "dur": 1.5,
+  "line": "My dad looked at me and said,",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "close-up, whip-in, push-in 16 %"
+ },
+ {
+  "n": 22,
+  "id": "22_dont_turn",
+  "t": 33.87,
+  "dur": 0.97,
+  "line": "\"Don't turn around.",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "close-up, push-in 7 %"
+ },
+ {
+  "n": 23,
+  "id": "23_whatever_do",
+  "t": 34.83,
+  "dur": 0.83,
+  "line": "Whatever you do,",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "close-up"
+ },
+ {
+  "n": 24,
+  "id": "24_see_face",
+  "t": 35.67,
+  "dur": 1.57,
+  "line": "don't let it see your face.\"",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "medium, push-in 37 %"
+ },
+ {
+  "n": 25,
+  "id": "25_own_voice",
+  "t": 37.23,
+  "dur": 0.83,
+  "line": "Then I heard my own",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "close-up, whip-in, push-in 5 %"
+ },
+ {
+  "n": 26,
+  "id": "26_behind_me",
+  "t": 38.07,
+  "dur": 1.57,
+  "line": "voice coming from behind me.",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "close-up, push-in 38 %"
+ },
+ {
+  "n": 27,
+  "id": "27_mom_dad",
+  "t": 39.63,
+  "dur": 1.03,
+  "line": "\"Mom? Dad?",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "close-up, push-in 31 %"
+ },
+ {
+  "n": 28,
+  "id": "28_who_is_that",
+  "t": 40.67,
+  "dur": 1.27,
+  "line": "Who is that standing with you?\"",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 29,
+  "id": "29_turned_around",
+  "t": 41.93,
+  "dur": 0.9,
+  "line": "I slowly turned around,",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "close-up"
+ },
+ {
+  "n": 30,
+  "id": "30_top_stairs",
+  "t": 42.83,
+  "dur": 1.37,
+  "line": "and standing at the top of the stairs",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "medium, whip-in, push-in 18 %"
+ },
+ {
+  "n": 31,
+  "id": "31_another_me",
+  "t": 44.2,
+  "dur": 1.53,
+  "line": "was another version of me.",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "medium, push-in 24 %"
+ },
+ {
+  "n": 32,
+  "id": "32_it_smiled",
+  "t": 45.73,
+  "dur": 1.23,
+  "line": "It smiled and said,",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 33,
+  "id": "33_finally",
+  "t": 46.97,
+  "dur": 0.93,
+  "line": "\"Finally.",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "medium, whip-in, push-in 36 %"
+ },
+ {
+  "n": 34,
+  "id": "34_found_door",
+  "t": 47.9,
+  "dur": 2.2,
+  "line": "I found the door.\"",
+  "look": "NIGHT_HOUSE",
+  "set": "darkHouse",
+  "camera": "close-up, push-in 19 %, shake"
+ }
+]

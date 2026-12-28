@@ -1,0 +1,108 @@
+{
+  "narrator": {
+    "skin": "#f6c724",
+    "faceStyle": "lego",
+    "hair": { "style": "handsomeFlow", "color": "#1c1e26" },
+    "outfit": {
+      "torso": { "kind": "varsity", "color": "#78a2d4", "strip": "#f5f4ef", "trim": "#2a4468" },
+      "sleeves": { "color": "#78a2d4", "length": 0.65 },
+      "legs": { "color": "#1e3252", "shoes": "#e6e8ed" }
+    }
+  },
+  "narratorKid7": {
+    "skin": "#f6c724",
+    "scale": 0.72,
+    "faceStyle": "lego",
+    "hair": { "style": "handsomeFlow", "color": "#1c1e26" },
+    "outfit": {
+      "torso": { "kind": "varsity", "color": "#78a2d4", "strip": "#f5f4ef", "trim": "#2a4468" },
+      "sleeves": { "color": "#78a2d4", "length": 0.65 },
+      "legs": { "color": "#1e3252", "shoes": "#e6e8ed" }
+    }
+  },
+  "narratorTeen13": {
+    "skin": "#f6c724",
+    "scale": 0.85,
+    "faceStyle": "lego",
+    "hair": { "style": "handsomeFlow", "color": "#1c1e26" },
+    "outfit": {
+      "torso": { "kind": "varsity", "color": "#78a2d4", "strip": "#f5f4ef", "trim": "#2a4468" },
+      "sleeves": { "color": "#78a2d4", "length": 0.65 },
+      "legs": { "color": "#1e3252", "shoes": "#e6e8ed" }
+    }
+  },
+  "death": {
+    "skin": "#040508",
+    "scale": 1.28,
+    "hair": { "style": "reaperHood", "color": "#0c0e13" },
+    "outfit": {
+      "torso": { "kind": "coat", "color": "#0b0d12", "trim": "#2d3340" },
+      "sleeves": { "color": "#0b0d12", "cuff": "#1c2028" },
+      "legs": { "color": "#07080c", "shoes": "#050608" }
+    }
+  },
+  "archangel": {
+    "skin": "#f5d0b5",
+    "scale": 1.46,
+    "hair": { "style": "angelFlow", "color": "#f4cad3" },
+    "outfit": {
+      "torso": { "kind": "angelRobe", "color": "#faf8f2", "trim": "#ebb630", "accent": "#fff09c" },
+      "sleeves": { "color": "#faf8f2", "cuff": "#ebb630" },
+      "legs": { "color": "#f2efe6", "shoes": "#d49b24" }
+    }
+  },
+  "angelA": {
+    "skin": "#f2cbb0",
+    "hair": { "style": "angelFlow", "color": "#ebae3d" },
+    "outfit": {
+      "torso": { "kind": "angelRobe", "color": "#f7f5f0", "trim": "#e6b234", "accent": "#ffe88c" },
+      "sleeves": { "color": "#f7f5f0", "cuff": "#e6b234" },
+      "legs": { "color": "#eae6dc", "shoes": "#c99626" }
+    }
+  },
+  "angelB": {
+    "skin": "#e8baa0",
+    "hair": { "style": "bob", "color": "#1d2028" },
+    "outfit": {
+      "torso": { "kind": "angelRobe", "color": "#f7f5f0", "trim": "#e6b234", "accent": "#ffe88c" },
+      "sleeves": { "color": "#f7f5f0", "cuff": "#e6b234" },
+      "legs": { "color": "#eae6dc", "shoes": "#c99626" }
+    }
+  },
+  "mom": {
+    "skin": "#f0c8a8",
+    "hair": { "style": "long", "color": "#5c3522" },
+    "outfit": {
+      "torso": { "kind": "coat", "color": "#f2ede4", "trim": "#b89c78" },
+      "sleeves": { "color": "#f2ede4" },
+      "legs": { "color": "#242f44", "shoes": "#1b2230" }
+    }
+  },
+  "momGown": {
+    "skin": "#f0c8a8",
+    "hair": { "style": "long", "color": "#5c3522" },
+    "outfit": {
+      "torso": { "kind": "plain", "color": "#cde6f5" },
+      "sleeves": { "color": "#cde6f5", "length": 0.55 },
+      "legs": { "color": "#9ab7cc", "shoes": "#7b93a6" }
+    }
+  },
+  "studentA": {
+    "skin": "#f0c6aa",
+    "hair": { "style": "ponytail", "color": "#c42320" },
+    "outfit": {
+      "torso": { "kind": "stripes", "color": "#d694cc", "color2": "#f7eff6", "bands": 5 },
+      "sleeves": { "color": "#d694cc", "cuff": "#f7eff6" },
+      "legs": { "color": "#252b38", "shoes": "#eceff4" }
+    }
+  },
+  "studentB": {
+    "skin": "#d6a47e",
+    "hair": { "style": "curly", "color": "#452919" },
+    "outfit": {
+      "torso": { "kind": "plain", "color": "#2a5c34" },
+      "sleeves": { "color": "#2a5c34" },
+      "legs": { "color": "#242934", "shoes": "#e6e8ed" }
+    }
+  }
+}

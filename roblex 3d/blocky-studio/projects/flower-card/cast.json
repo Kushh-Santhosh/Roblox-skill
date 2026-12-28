@@ -1,0 +1,39 @@
+{
+  "narrator": {
+    "skin": "#f6c724",
+    "faceStyle": "lego",
+    "hair": { "style": "handsomeFlow", "color": "#1c1e26" },
+    "outfit": {
+      "torso": { "kind": "coat", "color": "#26344a", "trim": "#ebe5d6" },
+      "sleeves": { "color": "#26344a", "cuff": "#182233" },
+      "legs": { "color": "#1c222b", "shoes": "#f2efe8" }
+    }
+  },
+  "emma": {
+    "skin": "#f1c4a0",
+    "hair": { "style": "ponytail", "color": "#5c2e1c" },
+    "outfit": {
+      "torso": { "kind": "varsity", "color": "#b54f74", "strip": "#faf3eb", "trim": "#faf3eb" },
+      "sleeves": { "color": "#b54f74", "cuff": "#8c3857" },
+      "legs": { "color": "#263a5c", "shoes": "#f2efe8" }
+    }
+  },
+  "florist": {
+    "skin": "#e3b58e",
+    "hair": { "style": "bun", "color": "#33241c" },
+    "outfit": {
+      "torso": { "kind": "varsity", "color": "#5c8c6d", "strip": "#f4efe4", "trim": "#f4efe4" },
+      "sleeves": { "color": "#f4efe4", "cuff": "#5c8c6d" },
+      "legs": { "color": "#8f7a62", "shoes": "#3a322c" }
+    }
+  },
+  "courier": {
+    "skin": "#d6a37a",
+    "hair": { "style": "beanie", "color": "#284c7e" },
+    "outfit": {
+      "torso": { "kind": "plain", "color": "#355d94" },
+      "sleeves": { "color": "#355d94", "cuff": "#24436e" },
+      "legs": { "color": "#232933", "shoes": "#17191e" }
+    }
+  }
+}
