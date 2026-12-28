@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Kushh-Santhosh/Roblox-skill/schemas/edit_decision.schema.json",
+  "title": "EditDecision",
+  "description": "Schema describing a transition, audio cue, subtitle cue, or color/VFX editorial decision.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "at", "duration", "rationale"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "type": {
+      "type": "string",
+      "enum": [
+        "transition",
+        "subtitle",
+        "sfx",
+        "music_cue",
+        "silence_prep",
+        "color_shift",
+        "vfx_cue",
+        "graphic_overlay"
+      ]
+    },
+    "at": { "type": "number", "minimum": 0 },
+    "duration": { "type": "number", "minimum": 0 },
+    "leadSeconds": { "type": "number", "minimum": 0 },
+    "subtype": { "type": "string" },
+    "gainDb": { "type": "number", "minimum": -60, "maximum": 6 },
+    "text": { "type": "string" },
+    "highlightColorHex": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+    "positionYPercent": { "type": "number", "minimum": 0, "maximum": 100 },
+    "layer": { "type": "string" },
+    "rationale": { "type": "string", "minLength": 3 },
+    "evidence": { "type": "string", "enum": ["MEASURED", "ESTIMATED"] }
+  }
+}
