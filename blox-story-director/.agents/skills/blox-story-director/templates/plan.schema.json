@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Kushh-Santhosh/blox-story-director/templates/plan.schema.json",
+  "title": "BloxStoryEpisodePlan",
+  "description": "Complete episode production plan covering cast, world bible, visual quality ladders, optional long-mode chapters, audio policy (default sfx_only), and schema-valid timeline.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "episodeId",
+    "title",
+    "aspectRatio",
+    "styleProfile",
+    "engine",
+    "voice",
+    "audioPolicy",
+    "approvalMode",
+    "durationSeconds",
+    "cast",
+    "places",
+    "timeline"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "1.0.0" },
+    "episodeId": { "type": "string", "minLength": 1 },
+    "title": { "type": "string", "minLength": 1 },
+    "logline": { "type": "string" },
+    "aspectRatio": { "type": "string", "enum": ["9:16", "16:9", "1:1"] },
+    "styleProfile": { "type": "string", "enum": ["PROFILE_A_FAST_CUT", "PROFILE_B_CINEMATIC", "PROFILE_C_KINETIC_HYBRID"] },
+    "profilePreset": { "type": "string", "enum": ["default", "prestige-drama"] },
+    "actOutlineColorHex": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+    "engine": { "type": "string", "enum": ["code", "studio", "blender"] },
+    "voice": { "type": "string", "enum": ["kokoro", "mirli", "elevenlabs", "recording"] },
+    "audioPolicy": { "type": "string", "enum": ["sfx_only", "music_and_sfx", "vo_only", "untouched_reference"] },
+    "musicApprovedAtGate1": { "type": "boolean" },
+    "approvalMode": { "type": "string", "enum": ["ask", "auto"] },
+    "durationSeconds": { "type": "number", "exclusiveMinimum": 0, "maximum": 180 },
+    "heroReadableBySeconds": { "type": "number", "minimum": 0, "maximum": 1.5 },
+    "cast": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "role", "signatureLook"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "role": { "type": "string", "enum": ["hero", "partner", "antagonist", "elder", "extra"] },
+          "gender": { "type": "string", "enum": ["male", "female", "neutral"] },
+          "ageGroup": { "type": "string", "enum": ["child", "teen", "young_adult", "adult", "elder"] },
+          "voiceId": { "type": "string", "minLength": 1 },
+          "voiceConsentNote": { "type": "string" },
+          "signatureLook": { "type": "string", "minLength": 1 },
+          "glbAsset": { "type": "string" },
+          "defaultExpression": { "type": "string" },
+          "signatureGesture": { "type": "string" }
+        }
+      }
+    },
+    "places": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "moodLight", "colorWorld"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "hdrPreset": { "type": "string" },
+          "moodLight": { "type": "string" },
+          "colorWorld": { "type": "string" },
+          "techniqueLadder": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        }
+      }
+    },
+    "chapters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["chapterNumber", "title", "start", "end", "miniHook"],
+        "properties": {
+          "chapterNumber": { "type": "integer", "minimum": 1 },
+          "title": { "type": "string" },
+          "start": { "type": "number", "minimum": 0 },
+          "end": { "type": "number", "exclusiveMinimum": 0 },
+          "miniHook": { "type": "string" },
+          "musicActMood": { "type": "string" }
+        }
+      }
+    },
+    "timeline": { "$ref": "../schemas/timeline.schema.json" }
+  }
+}

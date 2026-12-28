@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0.0",
+  "episodeId": "test1-promise-bricks",
+  "places": [
+    {
+      "id": "town_square",
+      "name": "Town Square Street",
+      "hdrPreset": "hdr/day_quarry.hdr",
+      "moodLight": "Crisp daylight sun key + warm window practicals + cool sky fill + hero rim",
+      "colorWorld": "Clear sky blues, warm brick houses, glossy red curse bricks popping against street",
+      "techniqueLadder": [
+        "L0: Flat layout, characters, red brick & tower, camera motion working",
+        "L1: HDRI sky dome (day_quarry) + key/fill/rim lighting",
+        "L2: 2K PBR road/pavement + town houses + streetlamps + benches",
+        "L3: Hero rim light + vibrant warm character harmony",
+        "L4: Soft atmospheric depth haze + horizon clouds",
+        "L5: Moving player camera + spring bob/sway on floating bricks + word-synced captions"
+      ]
+    },
+    {
+      "id": "park_bench",
+      "name": "Park Bench Corner",
+      "hdrPreset": "hdr/day_quarry.hdr",
+      "moodLight": "Bright afternoon side-key with soft shadows",
+      "colorWorld": "Green tufts, warm wood bench, blue bike prop"
+    },
+    {
+      "id": "grandma_porch",
+      "name": "Grandma Rose Porch",
+      "hdrPreset": "hdr/sunset_fire.hdr",
+      "moodLight": "Golden hour warmth transitioning into red twist reveal",
+      "colorWorld": "Amber wood, soft porch lantern glow, dramatic dusk sky"
+    }
+  ]
+}

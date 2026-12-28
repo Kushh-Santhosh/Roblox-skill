@@ -1,0 +1,59 @@
+{
+  "STUDIO_ROOT": "./studio",
+  "ASSETS_ROOT": "./studio/public/v2",
+  "SFX_CREDITS_PATH": "./studio/sfx_credits.json",
+  "EPISODES_ROOT": "./episodes",
+  "DEFAULT_ENGINE": "code",
+  "DEFAULT_VOICE": "kokoro",
+  "DEFAULT_ASPECT": "9:16",
+  "DEFAULT_PROFILE": "auto",
+  "DEFAULT_AUDIO_POLICY": "sfx_only",
+  "DEFAULT_APPROVAL_MODE": "ask",
+  "ELEVENLABS_ENABLED": false,
+  "NVIDIA_NIM_ENABLED": false,
+  "PRESTIGE_PATHTRACE_ENABLED": false,
+  "PATHTRACE_FRAME_BUDGET_MS": 8000,
+  "BLENDER_FINAL_PASS_ENABLED": false,
+  "CHROME_PATH": "",
+  "voices": {
+    "engine": "kokoro",
+    "RANT_SPEED": 1.28,
+    "RANT_SPEED_RANGE": [1.15, 1.35],
+    "main_character": {
+      "id": "rant",
+      "blend": { "am_puck": 0.6, "am_michael": 0.4 },
+      "base_speed": 1.0,
+      "speed_up_no_pitch_correction": true,
+      "sample_rate_hz": 24000
+    },
+    "female_default": {
+      "id": "soft",
+      "blend": { "af_heart": 0.7, "af_nicole": 0.3 },
+      "base_speed": 0.95,
+      "speed_up_no_pitch_correction": false,
+      "sample_rate_hz": 24000
+    },
+    "pool_male": ["am_michael", "am_fenrir", "bm_george"],
+    "pool_female": ["af_bella", "bf_emma", "af_heart"],
+    "reference_clone": {
+      "enabled": false,
+      "engine": "chatterbox",
+      "requires_consent_note": true,
+      "note": "Only for your own voice or someone who agreed in writing (consent note required in cast.json). Never clone creators, actors, or online voices."
+    },
+    "elevenlabs_options": {
+      "enabled": false,
+      "note": "paid plan needed for monetised use",
+      "adam": {
+        "voice_id": "pNInz6obpgDQGcFmaJgB",
+        "enabled": false,
+        "note": "paid plan needed for monetised use"
+      },
+      "sarah": {
+        "voice_id": "EXAVITQu4vr4xnSDxMaL",
+        "enabled": false,
+        "note": "paid plan needed for monetised use"
+      }
+    }
+  }
+}

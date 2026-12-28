@@ -1,0 +1,932 @@
+{
+  "schemaVersion": "1.0.0",
+  "episodeId": "11-11-unsent-message",
+  "title": "11:11 \u2014 The Unsent Message",
+  "logline": "At 11:11, you hear the last message someone almost sent you \u2014 and Noah realizes Mia's plea was from a year ago.",
+  "aspectRatio": "1:1",
+  "styleProfile": "PROFILE_B_CINEMATIC",
+  "profilePreset": "prestige-drama",
+  "actOutlineColorHex": "#D62828",
+  "engine": "code",
+  "voice": "kokoro",
+  "audioPolicy": "sfx_only",
+  "musicApprovedAtGate1": false,
+  "approvalMode": "auto",
+  "durationSeconds": 75.295,
+  "heroReadableBySeconds": 1.2,
+  "cast": [
+    {
+      "id": "noah",
+      "name": "Noah",
+      "role": "hero",
+      "gender": "male",
+      "ageGroup": "teen",
+      "voiceId": "rant",
+      "glbAsset": "chars/noah_v3_blender.glb",
+      "signatureLook": "17yo hero, messy dark bouncing hair, grey hoodie with drawstrings, white sneakers, brown anime eyes",
+      "defaultExpression": "determined",
+      "signatureGesture": "hands_in_hoodie_pocket"
+    },
+    {
+      "id": "mia",
+      "name": "Mia",
+      "role": "partner",
+      "gender": "female",
+      "ageGroup": "teen",
+      "voiceId": "soft",
+      "glbAsset": "chars/town_f_blender.glb",
+      "signatureLook": "17yo, long brown hair, cream cardigan, small silver hair clip, warm anime eyes",
+      "defaultExpression": "smile",
+      "signatureGesture": "hand_to_chest"
+    },
+    {
+      "id": "jake",
+      "name": "Jake",
+      "role": "partner",
+      "gender": "male",
+      "ageGroup": "teen",
+      "voiceId": "am_fenrir",
+      "glbAsset": "chars/ben_v3_blender.glb",
+      "signatureLook": "17yo friend, orange cap, green jacket, deadpan half-closed eyes",
+      "defaultExpression": "huh",
+      "signatureGesture": "shrug"
+    },
+    {
+      "id": "mia_dad",
+      "name": "Mia's Dad",
+      "role": "elder",
+      "gender": "male",
+      "ageGroup": "adult",
+      "voiceId": "bm_george",
+      "glbAsset": "chars/grandpa_blender.glb",
+      "signatureLook": "Grey beard, blue flannel shirt, warm laughing expression",
+      "defaultExpression": "laugh",
+      "signatureGesture": "lean_laugh"
+    },
+    {
+      "id": "friend_1",
+      "name": "Mia's Friend 1",
+      "role": "extra",
+      "gender": "female",
+      "ageGroup": "teen",
+      "voiceId": "af_bella",
+      "glbAsset": "chars/friend2_blender.glb",
+      "signatureLook": "Warm sweater, casual hair, laughing on sofa",
+      "defaultExpression": "happy"
+    },
+    {
+      "id": "friend_2",
+      "name": "Mia's Friend 2",
+      "role": "extra",
+      "gender": "female",
+      "ageGroup": "teen",
+      "voiceId": "bf_emma",
+      "glbAsset": "chars/friend3_blender.glb",
+      "signatureLook": "Soft denim jacket, warm smile on sofa",
+      "defaultExpression": "smile"
+    }
+  ],
+  "places": [
+    {
+      "id": "city_night",
+      "name": "City at 11:11",
+      "hdrPreset": "v2/hdr/night_stars.hdr",
+      "moodLight": "Deep midnight blue ambient + lit tower windows + blinking red/white plane lights + warm streetlights + light fog",
+      "colorWorld": "Deep cobalt night, amber window accents"
+    },
+    {
+      "id": "noah_bedroom",
+      "name": "Noah's Bedroom",
+      "hdrPreset": "v2/hdr/night.hdr",
+      "moodLight": "Cool blue room fill + warm amber desk lamp + phone glow on pillow",
+      "colorWorld": "Deep blue bedroom with warm lamp & cyan phone screen"
+    },
+    {
+      "id": "jakes_room",
+      "name": "Jake's Room",
+      "hdrPreset": "v2/hdr/day.hdr",
+      "moodLight": "Bright messy gamer room key + RGB monitor accent",
+      "colorWorld": "Bright warm-neutral room, orange cap & green jacket pop"
+    },
+    {
+      "id": "hospital_corridor",
+      "name": "Hospital Corridor (Memory)",
+      "hdrPreset": "v2/hdr/rain.hdr",
+      "moodLight": "Cold grey-green fluorescent + flickering ceiling light",
+      "colorWorld": "Desaturated cold grey-green clinical memory"
+    },
+    {
+      "id": "rain_street",
+      "name": "Street to Mia's House",
+      "hdrPreset": "v2/hdr/rain_castel.hdr",
+      "moodLight": "Cold blue rain + wet asphalt reflections + orange streetlights",
+      "colorWorld": "Slate blue rain contrasted with sodium-orange streetlamps"
+    },
+    {
+      "id": "mia_house",
+      "name": "Mia's House",
+      "hdrPreset": "v2/hdr/sunset_fire.hdr",
+      "moodLight": "Warm gold living room + fairy lights vs cold blue rain outside window",
+      "colorWorld": "Split warm gold interior and cold blue exterior"
+    },
+    {
+      "id": "mia_bedroom",
+      "name": "Mia's Bedroom at Night",
+      "hdrPreset": "v2/hdr/night_stars.hdr",
+      "moodLight": "Soft lavender night glow + gentle phone illumination",
+      "colorWorld": "Soft lavender & muted plum night"
+    }
+  ],
+  "timeline": {
+    "schemaVersion": "1.0.0",
+    "projectId": "11-11-unsent-message",
+    "title": "11:11 \u2014 The Unsent Message",
+    "styleProfile": "PROFILE_B_CINEMATIC",
+    "aspectRatio": "1:1",
+    "resolution": {
+      "width": 1080,
+      "height": 1080
+    },
+    "fps": 24,
+    "durationSeconds": 75.295,
+    "audioPolicy": "sfx_only",
+    "masterLoudnessLufs": -15.0,
+    "subtitlePreset": "prestige-rounded",
+    "shots": [
+      {
+        "id": "s01",
+        "start": 0.0,
+        "duration": 2.75,
+        "shotType": "wide",
+        "cameraAngle": "high_angle",
+        "cameraMove": "crane_down",
+        "easing": "cinematicEase",
+        "location": "city_night",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "City",
+          "Plane"
+        ],
+        "action": "slow crane down past blinking plane to Noah's window with 11:11 glow",
+        "lightingMood": "midnight_cool_blue"
+      },
+      {
+        "id": "s02",
+        "start": 2.75,
+        "duration": 2.13,
+        "shotType": "medium",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_push_in",
+        "easing": "cinematicEase",
+        "location": "city_night",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Windows",
+          "Residents"
+        ],
+        "action": "many windows lean toward glowing phones at 11:11",
+        "lightingMood": "midnight_cool_blue"
+      },
+      {
+        "id": "s03",
+        "start": 4.88,
+        "duration": 4.24,
+        "shotType": "medium_close_up",
+        "cameraAngle": "eye_level",
+        "cameraMove": "whip_pan",
+        "easing": "easeOut",
+        "location": "jakes_room",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Jake"
+        ],
+        "action": "quick push in on Jake deadpan half-closed eyes one brow up",
+        "lightingMood": "daylight"
+      },
+      {
+        "id": "s04",
+        "start": 9.12,
+        "duration": 2.03,
+        "shotType": "insert",
+        "cameraAngle": "high_angle",
+        "cameraMove": "static",
+        "easing": "smoothstep",
+        "location": "noah_bedroom",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah",
+          "Phone"
+        ],
+        "action": "cold flashback insert of Noah tapping Mute, hurt eyes down",
+        "lightingMood": "overcast_rain"
+      },
+      {
+        "id": "s05",
+        "start": 11.15,
+        "duration": 2.1,
+        "shotType": "wide",
+        "cameraAngle": "eye_level",
+        "cameraMove": "static",
+        "easing": "smoothstep",
+        "location": "noah_bedroom",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Calendar",
+          "Window"
+        ],
+        "action": "calendar pages flip over empty room while snow/sun/rain seasons pass",
+        "lightingMood": "daylight"
+      },
+      {
+        "id": "s06",
+        "start": 13.25,
+        "duration": 1.1,
+        "shotType": "medium",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_push_in",
+        "easing": "slowSettle",
+        "location": "noah_bedroom",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah",
+          "Phone"
+        ],
+        "action": "present Noah on bed thumb over Unmute, hold, nervous lip bite",
+        "lightingMood": "midnight_cool_blue"
+      },
+      {
+        "id": "s07",
+        "start": 14.35,
+        "duration": 0.6,
+        "shotType": "insert",
+        "cameraAngle": "high_angle",
+        "cameraMove": "static",
+        "easing": "smoothstep",
+        "location": "noah_bedroom",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah",
+          "Phone"
+        ],
+        "action": "thumb taps Unmute",
+        "lightingMood": "midnight_cool_blue"
+      },
+      {
+        "id": "s08",
+        "start": 14.95,
+        "duration": 0.93,
+        "shotType": "extreme_close_up",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_push_in",
+        "easing": "slowSettle",
+        "location": "noah_bedroom",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Clock"
+        ],
+        "action": "digital clock flips 11:10 to 11:11, whispered 11:11",
+        "lightingMood": "midnight_cool_blue"
+      },
+      {
+        "id": "s09",
+        "start": 15.88,
+        "duration": 2.87,
+        "shotType": "close_up",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_push_in",
+        "easing": "cinematicEase",
+        "location": "noah_bedroom",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah"
+        ],
+        "action": "phone glow on Noah face, hair moving slightly, eyes widen as Mia speaks",
+        "lightingMood": "midnight_cool_blue"
+      },
+      {
+        "id": "s10",
+        "start": 18.75,
+        "duration": 1.7,
+        "shotType": "extreme_close_up",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_push_in",
+        "easing": "easeOut",
+        "location": "noah_bedroom",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah"
+        ],
+        "action": "ECU eyes light up with sparkle, small smile, blush",
+        "lightingMood": "midnight_cool_blue"
+      },
+      {
+        "id": "s11",
+        "start": 20.45,
+        "duration": 1.07,
+        "shotType": "medium",
+        "cameraAngle": "eye_level",
+        "cameraMove": "whip_pan",
+        "easing": "easeOut",
+        "location": "noah_bedroom",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah"
+        ],
+        "action": "match-on-action grabs sneakers, hoodie strings swing, whip pan to door",
+        "lightingMood": "midnight_cool_blue"
+      },
+      {
+        "id": "s12",
+        "start": 21.52,
+        "duration": 1.5,
+        "shotType": "medium",
+        "cameraAngle": "eye_level",
+        "cameraMove": "static",
+        "easing": "slowSettle",
+        "location": "noah_bedroom",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah"
+        ],
+        "action": "doorway Noah freezes mid-step, smile drops, eyes widen",
+        "lightingMood": "midnight_cool_blue"
+      },
+      {
+        "id": "s13",
+        "start": 23.02,
+        "duration": 2.0,
+        "shotType": "wide",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_push_in",
+        "easing": "cinematicEase",
+        "location": "hospital_corridor",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Mia"
+        ],
+        "action": "hospital corridor memory wide, Mia alone on bench, flickering light",
+        "lightingMood": "overcast_rain"
+      },
+      {
+        "id": "s14",
+        "start": 25.02,
+        "duration": 3.8,
+        "shotType": "close_up",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_push_in",
+        "easing": "slowSettle",
+        "location": "hospital_corridor",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Mia"
+        ],
+        "action": "Mia close-up crying tears overlay, shaking shoulders, darting eyes",
+        "lightingMood": "overcast_rain"
+      },
+      {
+        "id": "s15",
+        "start": 28.82,
+        "duration": 1.3,
+        "shotType": "close_up",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_push_in",
+        "easing": "slowSettle",
+        "location": "noah_bedroom",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah"
+        ],
+        "action": "Noah close-up shocked, small pupils, colour drains slightly",
+        "lightingMood": "overcast_rain"
+      },
+      {
+        "id": "s16",
+        "start": 30.12,
+        "duration": 1.6,
+        "shotType": "insert",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_push_in",
+        "easing": "smoothstep",
+        "location": "mia_house",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "MiaDad"
+        ],
+        "action": "faded memory insert of Mia's dad laughing warmly at dinner table",
+        "lightingMood": "memory_gold"
+      },
+      {
+        "id": "s17",
+        "start": 31.72,
+        "duration": 2.65,
+        "shotType": "insert",
+        "cameraAngle": "high_angle",
+        "cameraMove": "static",
+        "easing": "smoothstep",
+        "location": "noah_bedroom",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Phone"
+        ],
+        "action": "phone timestamp 1 year ago shallow focus, brows rise then pull together",
+        "lightingMood": "overcast_rain"
+      },
+      {
+        "id": "s18",
+        "start": 34.37,
+        "duration": 3.05,
+        "shotType": "medium_close_up",
+        "cameraAngle": "high_angle",
+        "cameraMove": "slow_push_in",
+        "easing": "slowSettle",
+        "location": "noah_bedroom",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah",
+          "Phone"
+        ],
+        "action": "flashback Noah asleep a year ago, phone buzzing face-down ignored",
+        "lightingMood": "midnight_cool_blue"
+      },
+      {
+        "id": "s19",
+        "start": 37.42,
+        "duration": 3.6,
+        "shotType": "wide",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_pull_out",
+        "easing": "slowSettle",
+        "location": "noah_bedroom",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah"
+        ],
+        "action": "present wide Noah sits back on bed small in empty room, hold 3s, wet eyes",
+        "lightingMood": "midnight_cool_blue"
+      },
+      {
+        "id": "s20",
+        "start": 41.02,
+        "duration": 2.2,
+        "shotType": "wide",
+        "cameraAngle": "eye_level",
+        "cameraMove": "tracking_side",
+        "easing": "cinematicEase",
+        "location": "rain_street",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah"
+        ],
+        "action": "street in rain wide tracking under orange lights, hood up, puddles",
+        "lightingMood": "overcast_rain"
+      },
+      {
+        "id": "s21",
+        "start": 43.22,
+        "duration": 1.2,
+        "shotType": "ots_left",
+        "cameraAngle": "eye_level",
+        "cameraMove": "static",
+        "easing": "smoothstep",
+        "location": "mia_house",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah",
+          "Mia",
+          "Friend1",
+          "Friend2"
+        ],
+        "action": "OTS outside window: warm gold room, Mia laughing with two friends, rain on glass",
+        "lightingMood": "warm_interior"
+      },
+      {
+        "id": "s22",
+        "start": 44.42,
+        "duration": 1.3,
+        "shotType": "close_up",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_push_in",
+        "easing": "cinematicEase",
+        "location": "mia_house",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Mia"
+        ],
+        "action": "Mia close-up through the glass genuinely happy",
+        "lightingMood": "warm_interior"
+      },
+      {
+        "id": "s23",
+        "start": 45.72,
+        "duration": 1.3,
+        "shotType": "close_up",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_push_in",
+        "easing": "slowSettle",
+        "location": "mia_house",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah"
+        ],
+        "action": "Noah close-up half gold from window half cold blue, bittersweet smile, wet eyes",
+        "lightingMood": "midnight_cool_blue"
+      },
+      {
+        "id": "s24",
+        "start": 47.02,
+        "duration": 1.4,
+        "shotType": "insert",
+        "cameraAngle": "high_angle",
+        "cameraMove": "static",
+        "easing": "smoothstep",
+        "location": "mia_house",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Phone"
+        ],
+        "action": "insert Noah types I'm sorry. I should've been awake.",
+        "lightingMood": "midnight_cool_blue"
+      },
+      {
+        "id": "s25",
+        "start": 48.42,
+        "duration": 2.0,
+        "shotType": "insert",
+        "cameraAngle": "high_angle",
+        "cameraMove": "static",
+        "easing": "slowSettle",
+        "location": "mia_house",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah",
+          "Phone"
+        ],
+        "action": "thumb hovers over Send then pulls away, screen dims, tear rolls",
+        "lightingMood": "midnight_cool_blue"
+      },
+      {
+        "id": "s26",
+        "start": 50.42,
+        "duration": 2.3,
+        "shotType": "wide",
+        "cameraAngle": "eye_level",
+        "cameraMove": "tracking_behind",
+        "easing": "slowSettle",
+        "location": "rain_street",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah"
+        ],
+        "action": "Noah walks away from behind in rain, window light fading, at peace",
+        "lightingMood": "overcast_rain"
+      },
+      {
+        "id": "s27",
+        "start": 52.72,
+        "duration": 2.4,
+        "shotType": "wide",
+        "cameraAngle": "high_angle",
+        "cameraMove": "crane_down",
+        "easing": "cinematicEase",
+        "location": "city_night",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "City",
+          "Plane"
+        ],
+        "action": "next night city same crane as shot 1, plane flying other way, 11:11",
+        "lightingMood": "midnight_cool_blue"
+      },
+      {
+        "id": "s28",
+        "start": 55.12,
+        "duration": 2.7,
+        "shotType": "medium",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_push_in",
+        "easing": "cinematicEase",
+        "location": "mia_bedroom",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Mia",
+          "Phone"
+        ],
+        "action": "Mia bedroom medium: phone lights up, she hears Noah's muffled unsent message",
+        "lightingMood": "midnight_cool_blue"
+      },
+      {
+        "id": "s29",
+        "start": 57.82,
+        "duration": 1.3,
+        "shotType": "close_up",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_push_in",
+        "easing": "slowSettle",
+        "location": "mia_bedroom",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Mia"
+        ],
+        "action": "Mia close-up soft smile wet eyes, types reply",
+        "lightingMood": "midnight_cool_blue"
+      },
+      {
+        "id": "s30",
+        "start": 59.12,
+        "duration": 1.65,
+        "shotType": "insert",
+        "cameraAngle": "high_angle",
+        "cameraMove": "static",
+        "easing": "smoothstep",
+        "location": "noah_bedroom",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Clock",
+          "Phone"
+        ],
+        "action": "Noah room insert clock 11:12, phone buzzes on pillow",
+        "lightingMood": "midnight_cool_blue"
+      },
+      {
+        "id": "s31",
+        "start": 60.77,
+        "duration": 2.6,
+        "shotType": "close_up",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_push_in",
+        "easing": "slowSettle",
+        "location": "noah_bedroom",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah"
+        ],
+        "action": "Noah close-up reading, warm light growing on face, relieved smile",
+        "lightingMood": "golden_hour"
+      },
+      {
+        "id": "s32",
+        "start": 63.37,
+        "duration": 2.62,
+        "shotType": "wide",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_push_in",
+        "easing": "cinematicEase",
+        "location": "noah_bedroom",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah",
+          "Clock"
+        ],
+        "action": "night after wide: clock 11:11, Noah holds phone to ear, calm hopeful",
+        "lightingMood": "midnight_cool_blue"
+      },
+      {
+        "id": "s33",
+        "start": 65.99,
+        "duration": 2.0,
+        "shotType": "close_up",
+        "cameraAngle": "eye_level",
+        "cameraMove": "static",
+        "easing": "slowSettle",
+        "location": "noah_bedroom",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah"
+        ],
+        "action": "Noah close-up 2s intentional silence, quiet acceptance",
+        "lightingMood": "midnight_cool_blue"
+      },
+      {
+        "id": "s34",
+        "start": 67.99,
+        "duration": 1.87,
+        "shotType": "insert",
+        "cameraAngle": "high_angle",
+        "cameraMove": "static",
+        "easing": "smoothstep",
+        "location": "noah_bedroom",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Phone"
+        ],
+        "action": "phone insert No new messages shallow focus, Nothing whispered after 1s",
+        "lightingMood": "midnight_cool_blue"
+      },
+      {
+        "id": "s35",
+        "start": 69.86,
+        "duration": 3.1,
+        "shotType": "wide",
+        "cameraAngle": "high_angle",
+        "cameraMove": "slow_pull_out",
+        "easing": "cinematicEase",
+        "location": "city_night",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah",
+          "City",
+          "Plane"
+        ],
+        "action": "top-down wide Noah lies back, pull out through ceiling to city sky fading",
+        "lightingMood": "midnight_cool_blue"
+      },
+      {
+        "id": "s36",
+        "start": 72.96,
+        "duration": 2.335,
+        "shotType": "wide",
+        "cameraAngle": "eye_level",
+        "cameraMove": "static",
+        "easing": "slowSettle",
+        "location": "city_night",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "TitleCard"
+        ],
+        "action": "black card PART 2? in rounded caption font",
+        "lightingMood": "midnight_cool_blue"
+      }
+    ],
+    "animations": [
+      {
+        "id": "a01",
+        "target": "noah_hair_strings",
+        "category": "hair_secondary",
+        "action": "spring_hair_hood_strings",
+        "start": 0.0,
+        "duration": 75.0,
+        "easing": "smoothstep"
+      }
+    ],
+    "decisions": [
+      {
+        "id": "d01",
+        "type": "sfx",
+        "at": 0.0,
+        "duration": 0.4,
+        "subtype": "rain_light",
+        "rationale": "City night wind hum (shot 1)"
+      },
+      {
+        "id": "d02",
+        "type": "sfx",
+        "at": 3.85,
+        "duration": 0.4,
+        "subtype": "ting",
+        "rationale": "11:11 soft chime (shot 2)"
+      },
+      {
+        "id": "d03",
+        "type": "sfx",
+        "at": 7.95,
+        "duration": 0.4,
+        "subtype": "pop_b",
+        "rationale": "Comic bonk on five dollars (shot 3)"
+      },
+      {
+        "id": "d04",
+        "type": "sfx",
+        "at": 10.2,
+        "duration": 0.4,
+        "subtype": "click",
+        "rationale": "Tap Mute (shot 4)"
+      },
+      {
+        "id": "d05",
+        "type": "sfx",
+        "at": 11.55,
+        "duration": 0.4,
+        "subtype": "book_page_turn",
+        "rationale": "Calendar page flips (shot 5)"
+      },
+      {
+        "id": "d06",
+        "type": "sfx",
+        "at": 15.2,
+        "duration": 0.4,
+        "subtype": "extra_click",
+        "rationale": "Tap Unmute (shot 7)"
+      },
+      {
+        "id": "d07",
+        "type": "sfx",
+        "at": 15.72,
+        "duration": 0.4,
+        "subtype": "clock_tick",
+        "rationale": "Heavy 11:11 tick (shot 8)"
+      },
+      {
+        "id": "d08",
+        "type": "sfx",
+        "at": 19.05,
+        "duration": 0.4,
+        "subtype": "pop_soft_in",
+        "rationale": "Heartbeat pulse (shot 10)"
+      },
+      {
+        "id": "d09",
+        "type": "sfx",
+        "at": 20.7,
+        "duration": 0.4,
+        "subtype": "whoosh_quick",
+        "rationale": "Whip pan grab shoes (shot 11)"
+      },
+      {
+        "id": "d10",
+        "type": "sfx",
+        "at": 23.35,
+        "duration": 0.4,
+        "subtype": "loading_soft",
+        "rationale": "Hospital flicker buzz & monitor beep (shot 13)"
+      },
+      {
+        "id": "d11",
+        "type": "sfx",
+        "at": 29.1,
+        "duration": 0.4,
+        "subtype": "whoosh_air",
+        "rationale": "Shocked breath-in before I froze (shot 15)"
+      },
+      {
+        "id": "d12",
+        "type": "sfx",
+        "at": 32.05,
+        "duration": 0.4,
+        "subtype": "hiss",
+        "rationale": "Soft glitch on 1 year ago (shot 17)"
+      },
+      {
+        "id": "d13",
+        "type": "sfx",
+        "at": 35.15,
+        "duration": 0.4,
+        "subtype": "loading_anim",
+        "rationale": "Muffled phone buzz face-down (shot 18)"
+      },
+      {
+        "id": "d14",
+        "type": "sfx",
+        "at": 41.25,
+        "duration": 0.4,
+        "subtype": "rain_light",
+        "rationale": "Rain on street walk (shot 20-26)"
+      },
+      {
+        "id": "d15",
+        "type": "sfx",
+        "at": 47.4,
+        "duration": 0.4,
+        "subtype": "click",
+        "rationale": "Typing unsent message (shot 24)"
+      },
+      {
+        "id": "d16",
+        "type": "sfx",
+        "at": 54.6,
+        "duration": 0.4,
+        "subtype": "ting",
+        "rationale": "Next night 11:11 chime (shot 27-28)"
+      },
+      {
+        "id": "d17",
+        "type": "sfx",
+        "at": 55.95,
+        "duration": 0.4,
+        "subtype": "noah_unsent_muffled",
+        "rationale": "Mia hears Noah muffled unsent message (shot 28)"
+      },
+      {
+        "id": "d18",
+        "type": "sfx",
+        "at": 58.3,
+        "duration": 0.4,
+        "subtype": "extra_click",
+        "rationale": "Mia typing reply (shot 29)"
+      },
+      {
+        "id": "d19",
+        "type": "sfx",
+        "at": 59.65,
+        "duration": 0.4,
+        "subtype": "loading_soft",
+        "rationale": "11:12 phone buzz on pillow (shot 30)"
+      },
+      {
+        "id": "d20",
+        "type": "sfx",
+        "at": 63.65,
+        "duration": 0.4,
+        "subtype": "clock_tick",
+        "rationale": "Night after 11:11 tick (shot 32)"
+      },
+      {
+        "id": "d21",
+        "type": "sfx",
+        "at": 73.25,
+        "duration": 0.4,
+        "subtype": "clock_tick",
+        "rationale": "Final soft tick on PART 2? card (shot 36)"
+      }
+    ]
+  }
+}

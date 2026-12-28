@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0.0",
+  "episodeId": "example-episode",
+  "places": [
+    {
+      "id": "town_square",
+      "name": "Town Square Street",
+      "hdrPreset": "hdr/day_quarry.hdr",
+      "moodLight": "Crisp afternoon sun key with warm window practicals and cool sky fill",
+      "colorWorld": "Clear cerulean sky, warm sandstone brick, saturated accent props (target brightness 0.42, saturation 0.56)",
+      "setAssets": ["town/house_lemans.glb", "town/shop_dyas.glb", "props/prop_bench.glb", "props/prop_streetlamp.glb"],
+      "extras": ["town_resident_m_blender.glb", "town_f_blender.glb"],
+      "techniqueLadder": [
+        "L0: Flat layout, characters, camera motion, basic rule prop",
+        "L1: HDRI sky dome + horizon clouds + key/fill/rim lighting",
+        "L2: 2K PBR Roblox SmoothPlastic/matte finishes + town props",
+        "L3: Hero rim light + character harmony against background",
+        "L4: Soft depth haze + selective bloom (threshold 1.42)",
+        "L5: Moving player camera + spring physics on story props"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "schemaVersion": "1.0.0",
+  "episodeId": "test1-promise-bricks",
+  "title": "In This Town, Every Lie Spawns a Brick",
+  "logline": "A boy discovers why his best friend has zero bricks floating over his head.",
+  "aspectRatio": "9:16",
+  "styleProfile": "PROFILE_A_FAST_CUT",
+  "engine": "code",
+  "voice": "kokoro",
+  "audioPolicy": "sfx_only",
+  "musicApprovedAtGate1": false,
+  "approvalMode": "auto",
+  "durationSeconds": 28.0,
+  "heroReadableBySeconds": 0.5,
+  "cast": [
+    {
+      "id": "noah",
+      "name": "Noah",
+      "role": "hero",
+      "gender": "male",
+      "ageGroup": "teen",
+      "voiceId": "rant",
+      "signatureLook": "Blue hoodie, dark layered hair",
+      "glbAsset": "chars/noah_v3_blender.glb"
+    },
+    {
+      "id": "ben",
+      "name": "Ben",
+      "role": "partner",
+      "gender": "male",
+      "ageGroup": "teen",
+      "voiceId": "am_fenrir",
+      "signatureLook": "Warm rust jacket, calm grin",
+      "glbAsset": "chars/ben_v3_blender.glb"
+    },
+    {
+      "id": "grandma_rose",
+      "name": "Grandma Rose",
+      "role": "elder",
+      "gender": "female",
+      "ageGroup": "elder",
+      "voiceId": "soft",
+      "signatureLook": "Elder silhouette, warm shawl",
+      "glbAsset": "chars/grandma_rose_v3_blender.glb"
+    },
+    {
+      "id": "resident_m",
+      "name": "Resident",
+      "role": "extra",
+      "gender": "male",
+      "ageGroup": "adult",
+      "voiceId": "bm_george",
+      "signatureLook": "Town walker with swaying brick tower",
+      "glbAsset": "chars/town_resident_m_blender.glb"
+    }
+  ],
+  "places": [
+    {
+      "id": "town_square",
+      "name": "Town Square Street",
+      "hdrPreset": "hdr/day_quarry.hdr",
+      "moodLight": "Crisp daylight sun key + warm practical + rim",
+      "colorWorld": "Clear sky, warm houses, glossy red curse bricks"
+    },
+    {
+      "id": "park_bench",
+      "name": "Park Bench Corner",
+      "hdrPreset": "hdr/day_quarry.hdr",
+      "moodLight": "Bright afternoon side key",
+      "colorWorld": "Green tufts, wood bench, blue bike"
+    },
+    {
+      "id": "grandma_porch",
+      "name": "Grandma Rose Porch",
+      "hdrPreset": "hdr/sunset_fire.hdr",
+      "moodLight": "Amber sunset transitioning red",
+      "colorWorld": "Warm wood, dusk sky"
+    }
+  ],
+  "timeline": {
+    "schemaVersion": "1.0.0",
+    "projectId": "test1-promise-bricks",
+    "title": "In This Town, Every Lie Spawns a Brick",
+    "styleProfile": "PROFILE_A_FAST_CUT",
+    "aspectRatio": "9:16",
+    "resolution": {
+      "width": 720,
+      "height": 1280
+    },
+    "fps": 30,
+    "durationSeconds": 28.0,
+    "audioPolicy": "sfx_only",
+    "masterLoudnessLufs": -15.0,
+    "subtitlePreset": "studio_bold_center",
+    "shots": [
+      {
+        "id": "s01",
+        "start": 0.0,
+        "duration": 2.94,
+        "shotType": "medium",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_push_in",
+        "easing": "smoothstep",
+        "location": "town_square",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah",
+          "Resident"
+        ],
+        "action": "flinches as red brick pops above head",
+        "lightingMood": "daylight"
+      },
+      {
+        "id": "s02",
+        "start": 2.94,
+        "duration": 2.4,
+        "shotType": "medium_close_up",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_push_in",
+        "easing": "smoothstep",
+        "location": "town_square",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah"
+        ],
+        "action": "glances up at hovering red brick",
+        "lightingMood": "daylight"
+      },
+      {
+        "id": "s03",
+        "start": 5.34,
+        "duration": 1.45,
+        "shotType": "close_up",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_push_in",
+        "easing": "smoothstep",
+        "location": "town_square",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah"
+        ],
+        "action": "reacts to giant lie warning",
+        "lightingMood": "daylight"
+      },
+      {
+        "id": "s04",
+        "start": 6.79,
+        "duration": 2.9,
+        "shotType": "wide",
+        "cameraAngle": "low_angle",
+        "cameraMove": "crane_up",
+        "easing": "smootherstep",
+        "location": "town_square",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Resident",
+          "BrickTower"
+        ],
+        "action": "sways beneath towering stack of red bricks",
+        "lightingMood": "daylight"
+      },
+      {
+        "id": "s05",
+        "start": 9.69,
+        "duration": 2.43,
+        "shotType": "medium",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_push_in",
+        "easing": "smoothstep",
+        "location": "town_square",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah"
+        ],
+        "action": "smirks with zero bricks overhead",
+        "lightingMood": "daylight"
+      },
+      {
+        "id": "s06",
+        "start": 12.12,
+        "duration": 2.6,
+        "shotType": "two_shot",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_push_in",
+        "easing": "smoothstep",
+        "location": "park_bench",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah",
+          "Ben"
+        ],
+        "action": "swears beside bike with empty sky",
+        "lightingMood": "daylight"
+      },
+      {
+        "id": "s07",
+        "start": 14.72,
+        "duration": 2.3,
+        "shotType": "insert",
+        "cameraAngle": "high_angle",
+        "cameraMove": "slow_push_in",
+        "easing": "smoothstep",
+        "location": "park_bench",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Wrench"
+        ],
+        "action": "shows missing wrench clue",
+        "lightingMood": "daylight"
+      },
+      {
+        "id": "s08",
+        "start": 17.02,
+        "duration": 2.2,
+        "shotType": "ots_left",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_push_in",
+        "easing": "smoothstep",
+        "location": "park_bench",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah",
+          "Ben"
+        ],
+        "action": "questions Ben about scraped paint",
+        "lightingMood": "golden_hour"
+      },
+      {
+        "id": "s09",
+        "start": 19.22,
+        "duration": 2.5,
+        "shotType": "medium",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_push_in",
+        "easing": "smoothstep",
+        "location": "grandma_porch",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Grandma Rose",
+          "Noah"
+        ],
+        "action": "whispers true curse rule",
+        "lightingMood": "golden_hour"
+      },
+      {
+        "id": "s10",
+        "start": 21.72,
+        "duration": 2.3,
+        "shotType": "close_up",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_push_in",
+        "easing": "smoothstep",
+        "location": "town_square",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah"
+        ],
+        "action": "freezes in sudden realization",
+        "lightingMood": "danger_red"
+      },
+      {
+        "id": "s11",
+        "start": 24.02,
+        "duration": 2.1,
+        "shotType": "wide",
+        "cameraAngle": "low_angle",
+        "cameraMove": "crane_up",
+        "easing": "cinematicEase",
+        "location": "town_square",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah",
+          "RedSky"
+        ],
+        "action": "looks up as sky turns crimson with bricks",
+        "lightingMood": "danger_red"
+      },
+      {
+        "id": "s12",
+        "start": 26.12,
+        "duration": 1.88,
+        "shotType": "medium",
+        "cameraAngle": "eye_level",
+        "cameraMove": "slow_push_in",
+        "easing": "slowSettle",
+        "location": "town_square",
+        "lineOfActionSide": "A",
+        "subjects": [
+          "Noah"
+        ],
+        "action": "holds gaze asking final question",
+        "lightingMood": "danger_red"
+      }
+    ],
+    "animations": [
+      {
+        "id": "a01",
+        "target": "single_brick",
+        "category": "physics_trajectory",
+        "action": "spring_pop_hover",
+        "start": 1.32,
+        "duration": 0.75,
+        "easing": "spring_damped"
+      }
+    ],
+    "decisions": [
+      {
+        "id": "d01",
+        "type": "sfx",
+        "at": 1.92,
+        "duration": 0.25,
+        "subtype": "pop_soft_in",
+        "rationale": "Single brick pop"
+      },
+      {
+        "id": "d02",
+        "type": "sfx",
+        "at": 5.68,
+        "duration": 0.25,
+        "subtype": "pop_b",
+        "rationale": "Second distinct pop"
+      },
+      {
+        "id": "d03",
+        "type": "sfx",
+        "at": 8.20,
+        "duration": 0.3,
+        "subtype": "whoosh_quick",
+        "rationale": "Cut lead into tower"
+      },
+      {
+        "id": "d04",
+        "type": "sfx",
+        "at": 11.48,
+        "duration": 0.25,
+        "subtype": "pop_c",
+        "rationale": "Third distinct pop on smirk"
+      }
+    ]
+  }
+}

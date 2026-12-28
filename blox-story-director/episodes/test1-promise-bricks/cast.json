@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.0.0",
+  "episodeId": "test1-promise-bricks",
+  "cast": [
+    {
+      "id": "noah",
+      "name": "Noah",
+      "role": "hero",
+      "gender": "male",
+      "ageGroup": "teen",
+      "voiceId": "rant",
+      "glbAsset": "chars/noah_v3_blender.glb",
+      "signatureLook": "Blue jacket/hoodie, dark layered hair, warm skin, curious brow",
+      "defaultExpression": "smile",
+      "signatureGesture": "look_up"
+    },
+    {
+      "id": "ben",
+      "name": "Ben",
+      "role": "partner",
+      "gender": "male",
+      "ageGroup": "teen",
+      "voiceId": "am_fenrir",
+      "glbAsset": "chars/ben_v3_blender.glb",
+      "signatureLook": "Warm rust jacket, calm grin, distinct contrast from Noah",
+      "defaultExpression": "friendly",
+      "signatureGesture": "shrug"
+    },
+    {
+      "id": "grandma_rose",
+      "name": "Grandma Rose",
+      "role": "elder",
+      "gender": "female",
+      "ageGroup": "elder",
+      "voiceId": "soft",
+      "glbAsset": "chars/grandma_rose_v3_blender.glb",
+      "signatureLook": "Elder silhouette, warm shawl, gentle expression",
+      "defaultExpression": "smile",
+      "signatureGesture": "lean_whisper"
+    },
+    {
+      "id": "resident_m",
+      "name": "Town Resident",
+      "role": "extra",
+      "gender": "male",
+      "ageGroup": "adult",
+      "voiceId": "bm_george",
+      "glbAsset": "chars/town_resident_m_blender.glb",
+      "signatureLook": "Everyday town walker with floating brick tower on Scene 1",
+      "defaultExpression": "nervous"
+    }
+  ]
+}

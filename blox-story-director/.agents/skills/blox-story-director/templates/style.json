@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceLabel": "reference-style-template",
+  "tag": "[ESTIMATED]",
+  "aspectRatio": "9:16",
+  "fps": 30,
+  "pacing": {
+    "cutsPerMinute": 32.0,
+    "medianShotSeconds": 1.85,
+    "maxStaticSeconds": 2.4,
+    "placeRevisitRatio": 0.65
+  },
+  "voice": {
+    "wordsPerSecond": 4.0,
+    "maxPauseSeconds": 0.55,
+    "targetLufs": -15.0,
+    "truePeakDb": -1.0
+  },
+  "audio": {
+    "defaultPolicy": "sfx_only",
+    "musicUnderVoiceDb": 10.0
+  },
+  "captions": {
+    "maxWordsPerChunk": 3,
+    "centerYRatio": 0.52,
+    "nudgeYRatio": 0.715,
+    "highlightHex": "#FFD84A",
+    "safeMargins": {
+      "top": 0.08,
+      "bottom": 0.25,
+      "right": 0.16,
+      "left": 0.08
+    }
+  },
+  "color": {
+    "meanBrightness": 0.41,
+    "meanSaturation": 0.58,
+    "bloomThreshold": 1.42
+  }
+}
