@@ -1,0 +1,11 @@
+---
+description: Storoblox Three.js + Remotion + Rapier Roblox 3D storytelling video engine and production rules
+globs:
+alwaysApply: true
+---
+
+Before editing files, creating story scenes/worlds, or rendering videos in this repository:
+1. Read `AGENTS.md` and `ENGINE_GUIDE.md` at the repo root (`three_studio/`).
+2. Strictly follow the 7-stage Script + VO -> Cast/Props -> World Build & Preview -> Phases 1-5F Physics/Animation/Directing/Composition/Continuity -> Remotion `--gl=angle` Render -> Multi-frame Visual QA workflow.
+3. Preserve `Video001`-`Video005`, `src/video005Director.ts`, `src/realismEngine.ts`, GLB assets, and existing Phase demos untouched.
+4. Keep every evaluation deterministic (`<= 1e-6`), never put `plaza`/`floor`/`ground`/`wall`/`sofa`/`stair` in container `THREE.Group` names, enforce the 12-point Realism Checklist (`realismEngine.ts`), center word-by-word captions at `top: 52%` with `#FFD84A` highlights, and inspect rendered frames before delivering.

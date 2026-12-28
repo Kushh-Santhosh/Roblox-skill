@@ -1,0 +1,11 @@
+{
+  "name": "roblox-three-studio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "0.12.0"
+  }
+}

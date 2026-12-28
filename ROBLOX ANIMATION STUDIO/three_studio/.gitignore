@@ -1,0 +1,22 @@
+# Dependencies
+node_modules
+node_modules/
+
+# Render outputs & temporary caches
+out/
+*.mp4
+*.mov
+*.webm
+*.tmp
+*.log
+*.bak
+
+# Python & Blender build caches
+__pycache__/
+*.pyc
+scripts/_cinema_uv_cache/
+
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/

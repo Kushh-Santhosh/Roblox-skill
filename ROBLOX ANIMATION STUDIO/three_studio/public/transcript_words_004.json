@@ -1,0 +1,1392 @@
+{
+  "duration": 80.921,
+  "partOffsets": [
+    [
+      1,
+      0.15,
+      17.64,
+      17.49
+    ],
+    [
+      2,
+      17.86,
+      37.813,
+      19.952
+    ],
+    [
+      3,
+      38.093,
+      56.022,
+      17.929
+    ],
+    [
+      4,
+      56.262,
+      74.496,
+      18.234
+    ],
+    [
+      5,
+      74.876,
+      79.721,
+      4.845
+    ]
+  ],
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.3,
+      "word": "In"
+    },
+    {
+      "start": 0.3,
+      "end": 0.46,
+      "word": "this"
+    },
+    {
+      "start": 0.46,
+      "end": 0.74,
+      "word": "world,"
+    },
+    {
+      "start": 1.06,
+      "end": 1.58,
+      "word": "everyone's"
+    },
+    {
+      "start": 1.58,
+      "end": 1.76,
+      "word": "shadow"
+    },
+    {
+      "start": 1.76,
+      "end": 2.0,
+      "word": "has"
+    },
+    {
+      "start": 2.0,
+      "end": 2.14,
+      "word": "a"
+    },
+    {
+      "start": 2.14,
+      "end": 2.36,
+      "word": "different"
+    },
+    {
+      "start": 2.36,
+      "end": 2.8,
+      "word": "superpower."
+    },
+    {
+      "start": 3.46,
+      "end": 3.58,
+      "word": "You"
+    },
+    {
+      "start": 3.58,
+      "end": 3.74,
+      "word": "see,"
+    },
+    {
+      "start": 4.08,
+      "end": 4.26,
+      "word": "shadows"
+    },
+    {
+      "start": 4.26,
+      "end": 4.52,
+      "word": "can"
+    },
+    {
+      "start": 4.52,
+      "end": 4.72,
+      "word": "move"
+    },
+    {
+      "start": 4.72,
+      "end": 4.86,
+      "word": "on"
+    },
+    {
+      "start": 4.86,
+      "end": 4.98,
+      "word": "their"
+    },
+    {
+      "start": 4.98,
+      "end": 5.24,
+      "word": "own"
+    },
+    {
+      "start": 5.24,
+      "end": 5.4,
+      "word": "and"
+    },
+    {
+      "start": 5.4,
+      "end": 5.66,
+      "word": "protect"
+    },
+    {
+      "start": 5.66,
+      "end": 5.84,
+      "word": "their"
+    },
+    {
+      "start": 5.84,
+      "end": 6.12,
+      "word": "owners."
+    },
+    {
+      "start": 6.64,
+      "end": 6.82,
+      "word": "Some"
+    },
+    {
+      "start": 6.82,
+      "end": 7.06,
+      "word": "shadows"
+    },
+    {
+      "start": 7.06,
+      "end": 7.28,
+      "word": "can"
+    },
+    {
+      "start": 7.28,
+      "end": 7.54,
+      "word": "fight,"
+    },
+    {
+      "start": 7.88,
+      "end": 8.0,
+      "word": "some"
+    },
+    {
+      "start": 8.0,
+      "end": 8.16,
+      "word": "can"
+    },
+    {
+      "start": 8.16,
+      "end": 8.46,
+      "word": "fly,"
+    },
+    {
+      "start": 8.8,
+      "end": 8.86,
+      "word": "and"
+    },
+    {
+      "start": 8.86,
+      "end": 9.1,
+      "word": "others"
+    },
+    {
+      "start": 9.1,
+      "end": 9.32,
+      "word": "can"
+    },
+    {
+      "start": 9.32,
+      "end": 9.58,
+      "word": "create"
+    },
+    {
+      "start": 9.58,
+      "end": 10.0,
+      "word": "shields."
+    },
+    {
+      "start": 10.5,
+      "end": 10.68,
+      "word": "But"
+    },
+    {
+      "start": 10.68,
+      "end": 10.9,
+      "word": "my"
+    },
+    {
+      "start": 10.9,
+      "end": 11.2,
+      "word": "shadow"
+    },
+    {
+      "start": 11.2,
+      "end": 11.48,
+      "word": "was"
+    },
+    {
+      "start": 11.48,
+      "end": 11.86,
+      "word": "different."
+    },
+    {
+      "start": 12.62,
+      "end": 12.74,
+      "word": "It"
+    },
+    {
+      "start": 12.74,
+      "end": 12.94,
+      "word": "kept"
+    },
+    {
+      "start": 12.94,
+      "end": 13.26,
+      "word": "trying"
+    },
+    {
+      "start": 13.26,
+      "end": 13.42,
+      "word": "to"
+    },
+    {
+      "start": 13.42,
+      "end": 13.7,
+      "word": "kill"
+    },
+    {
+      "start": 13.7,
+      "end": 13.88,
+      "word": "me."
+    },
+    {
+      "start": 14.34,
+      "end": 14.48,
+      "word": "My"
+    },
+    {
+      "start": 14.48,
+      "end": 14.62,
+      "word": "name"
+    },
+    {
+      "start": 14.62,
+      "end": 14.7,
+      "word": "is"
+    },
+    {
+      "start": 14.7,
+      "end": 14.92,
+      "word": "Max,"
+    },
+    {
+      "start": 15.18,
+      "end": 15.3,
+      "word": "and"
+    },
+    {
+      "start": 15.3,
+      "end": 15.52,
+      "word": "every"
+    },
+    {
+      "start": 15.52,
+      "end": 15.78,
+      "word": "night,"
+    },
+    {
+      "start": 16.02,
+      "end": 16.12,
+      "word": "my"
+    },
+    {
+      "start": 16.12,
+      "end": 16.42,
+      "word": "shadow"
+    },
+    {
+      "start": 16.42,
+      "end": 16.64,
+      "word": "tried"
+    },
+    {
+      "start": 16.64,
+      "end": 16.78,
+      "word": "to"
+    },
+    {
+      "start": 16.78,
+      "end": 16.92,
+      "word": "pull"
+    },
+    {
+      "start": 16.92,
+      "end": 17.08,
+      "word": "me"
+    },
+    {
+      "start": 17.08,
+      "end": 17.18,
+      "word": "out"
+    },
+    {
+      "start": 17.18,
+      "end": 17.26,
+      "word": "of"
+    },
+    {
+      "start": 17.26,
+      "end": 17.48,
+      "word": "bed."
+    },
+    {
+      "start": 17.88,
+      "end": 18.02,
+      "word": "At"
+    },
+    {
+      "start": 18.02,
+      "end": 18.26,
+      "word": "school,"
+    },
+    {
+      "start": 18.54,
+      "end": 18.7,
+      "word": "it"
+    },
+    {
+      "start": 18.7,
+      "end": 18.9,
+      "word": "pushed"
+    },
+    {
+      "start": 18.9,
+      "end": 19.04,
+      "word": "me"
+    },
+    {
+      "start": 19.04,
+      "end": 19.2,
+      "word": "down"
+    },
+    {
+      "start": 19.2,
+      "end": 19.34,
+      "word": "the"
+    },
+    {
+      "start": 19.34,
+      "end": 19.58,
+      "word": "stairs,"
+    },
+    {
+      "start": 19.86,
+      "end": 20.04,
+      "word": "and"
+    },
+    {
+      "start": 20.04,
+      "end": 20.24,
+      "word": "once,"
+    },
+    {
+      "start": 20.48,
+      "end": 20.56,
+      "word": "it"
+    },
+    {
+      "start": 20.56,
+      "end": 20.72,
+      "word": "even"
+    },
+    {
+      "start": 20.72,
+      "end": 20.88,
+      "word": "tried"
+    },
+    {
+      "start": 20.88,
+      "end": 21.02,
+      "word": "to"
+    },
+    {
+      "start": 21.02,
+      "end": 21.22,
+      "word": "choke"
+    },
+    {
+      "start": 21.22,
+      "end": 21.4,
+      "word": "me"
+    },
+    {
+      "start": 21.4,
+      "end": 21.54,
+      "word": "while"
+    },
+    {
+      "start": 21.54,
+      "end": 21.64,
+      "word": "I"
+    },
+    {
+      "start": 21.64,
+      "end": 21.74,
+      "word": "was"
+    },
+    {
+      "start": 21.74,
+      "end": 22.02,
+      "word": "sleeping."
+    },
+    {
+      "start": 22.58,
+      "end": 22.84,
+      "word": "Everyone"
+    },
+    {
+      "start": 22.84,
+      "end": 23.08,
+      "word": "told"
+    },
+    {
+      "start": 23.08,
+      "end": 23.22,
+      "word": "me"
+    },
+    {
+      "start": 23.22,
+      "end": 23.36,
+      "word": "my"
+    },
+    {
+      "start": 23.36,
+      "end": 23.62,
+      "word": "shadow"
+    },
+    {
+      "start": 23.62,
+      "end": 23.8,
+      "word": "was"
+    },
+    {
+      "start": 23.8,
+      "end": 24.1,
+      "word": "evil,"
+    },
+    {
+      "start": 24.28,
+      "end": 24.44,
+      "word": "so"
+    },
+    {
+      "start": 24.44,
+      "end": 24.56,
+      "word": "I"
+    },
+    {
+      "start": 24.56,
+      "end": 24.78,
+      "word": "started"
+    },
+    {
+      "start": 24.78,
+      "end": 25.04,
+      "word": "avoiding"
+    },
+    {
+      "start": 25.04,
+      "end": 25.3,
+      "word": "it."
+    },
+    {
+      "start": 25.3,
+      "end": 25.88,
+      "word": "But"
+    },
+    {
+      "start": 25.88,
+      "end": 26.1,
+      "word": "one"
+    },
+    {
+      "start": 26.1,
+      "end": 26.32,
+      "word": "night,"
+    },
+    {
+      "start": 26.62,
+      "end": 26.66,
+      "word": "I"
+    },
+    {
+      "start": 26.66,
+      "end": 26.84,
+      "word": "woke"
+    },
+    {
+      "start": 26.84,
+      "end": 27.02,
+      "word": "up"
+    },
+    {
+      "start": 27.02,
+      "end": 27.16,
+      "word": "and"
+    },
+    {
+      "start": 27.16,
+      "end": 27.34,
+      "word": "saw"
+    },
+    {
+      "start": 27.34,
+      "end": 27.42,
+      "word": "it"
+    },
+    {
+      "start": 27.42,
+      "end": 27.74,
+      "word": "standing"
+    },
+    {
+      "start": 27.74,
+      "end": 27.98,
+      "word": "beside"
+    },
+    {
+      "start": 27.98,
+      "end": 28.26,
+      "word": "my"
+    },
+    {
+      "start": 28.26,
+      "end": 28.54,
+      "word": "bed,"
+    },
+    {
+      "start": 28.8,
+      "end": 29.04,
+      "word": "pointing"
+    },
+    {
+      "start": 29.04,
+      "end": 29.22,
+      "word": "at"
+    },
+    {
+      "start": 29.22,
+      "end": 29.32,
+      "word": "my"
+    },
+    {
+      "start": 29.32,
+      "end": 29.64,
+      "word": "bedroom"
+    },
+    {
+      "start": 29.64,
+      "end": 29.94,
+      "word": "window."
+    },
+    {
+      "start": 30.62,
+      "end": 30.9,
+      "word": "I"
+    },
+    {
+      "start": 30.9,
+      "end": 31.04,
+      "word": "looked"
+    },
+    {
+      "start": 31.04,
+      "end": 31.48,
+      "word": "outside,"
+    },
+    {
+      "start": 31.74,
+      "end": 31.88,
+      "word": "but"
+    },
+    {
+      "start": 31.88,
+      "end": 32.0,
+      "word": "there"
+    },
+    {
+      "start": 32.0,
+      "end": 32.12,
+      "word": "was"
+    },
+    {
+      "start": 32.12,
+      "end": 32.36,
+      "word": "nothing"
+    },
+    {
+      "start": 32.36,
+      "end": 32.7,
+      "word": "there."
+    },
+    {
+      "start": 33.1,
+      "end": 33.5,
+      "word": "Suddenly,"
+    },
+    {
+      "start": 33.82,
+      "end": 33.96,
+      "word": "my"
+    },
+    {
+      "start": 33.96,
+      "end": 34.2,
+      "word": "shadow"
+    },
+    {
+      "start": 34.2,
+      "end": 34.62,
+      "word": "grabbed"
+    },
+    {
+      "start": 34.62,
+      "end": 34.86,
+      "word": "me"
+    },
+    {
+      "start": 34.86,
+      "end": 35.16,
+      "word": "and"
+    },
+    {
+      "start": 35.16,
+      "end": 35.4,
+      "word": "threw"
+    },
+    {
+      "start": 35.4,
+      "end": 35.58,
+      "word": "me"
+    },
+    {
+      "start": 35.58,
+      "end": 35.78,
+      "word": "across"
+    },
+    {
+      "start": 35.78,
+      "end": 36.02,
+      "word": "the"
+    },
+    {
+      "start": 36.02,
+      "end": 36.28,
+      "word": "room."
+    },
+    {
+      "start": 36.64,
+      "end": 36.84,
+      "word": "I"
+    },
+    {
+      "start": 36.84,
+      "end": 37.0,
+      "word": "was"
+    },
+    {
+      "start": 37.0,
+      "end": 37.44,
+      "word": "furious."
+    },
+    {
+      "start": 38.06,
+      "end": 38.22,
+      "word": "But"
+    },
+    {
+      "start": 38.22,
+      "end": 38.38,
+      "word": "then"
+    },
+    {
+      "start": 38.38,
+      "end": 38.64,
+      "word": "something"
+    },
+    {
+      "start": 38.64,
+      "end": 39.02,
+      "word": "crashed"
+    },
+    {
+      "start": 39.02,
+      "end": 39.22,
+      "word": "through"
+    },
+    {
+      "start": 39.22,
+      "end": 39.34,
+      "word": "my"
+    },
+    {
+      "start": 39.34,
+      "end": 39.64,
+      "word": "window."
+    },
+    {
+      "start": 40.04,
+      "end": 40.16,
+      "word": "It"
+    },
+    {
+      "start": 40.16,
+      "end": 40.24,
+      "word": "was"
+    },
+    {
+      "start": 40.24,
+      "end": 40.38,
+      "word": "a"
+    },
+    {
+      "start": 40.38,
+      "end": 40.72,
+      "word": "giant"
+    },
+    {
+      "start": 40.72,
+      "end": 41.14,
+      "word": "creature"
+    },
+    {
+      "start": 41.14,
+      "end": 41.32,
+      "word": "made"
+    },
+    {
+      "start": 41.32,
+      "end": 41.82,
+      "word": "entirely"
+    },
+    {
+      "start": 41.82,
+      "end": 42.0,
+      "word": "of"
+    },
+    {
+      "start": 42.0,
+      "end": 42.38,
+      "word": "darkness."
+    },
+    {
+      "start": 42.82,
+      "end": 43.14,
+      "word": "I"
+    },
+    {
+      "start": 43.14,
+      "end": 43.32,
+      "word": "tried"
+    },
+    {
+      "start": 43.32,
+      "end": 43.58,
+      "word": "running,"
+    },
+    {
+      "start": 43.66,
+      "end": 43.74,
+      "word": "but"
+    },
+    {
+      "start": 43.74,
+      "end": 43.82,
+      "word": "it"
+    },
+    {
+      "start": 43.82,
+      "end": 44.06,
+      "word": "followed"
+    },
+    {
+      "start": 44.06,
+      "end": 44.28,
+      "word": "me"
+    },
+    {
+      "start": 44.28,
+      "end": 44.62,
+      "word": "everywhere."
+    },
+    {
+      "start": 45.0,
+      "end": 45.12,
+      "word": "My"
+    },
+    {
+      "start": 45.12,
+      "end": 45.4,
+      "word": "shadow"
+    },
+    {
+      "start": 45.4,
+      "end": 45.6,
+      "word": "kept"
+    },
+    {
+      "start": 45.6,
+      "end": 45.96,
+      "word": "attacking"
+    },
+    {
+      "start": 45.96,
+      "end": 46.2,
+      "word": "me,"
+    },
+    {
+      "start": 46.44,
+      "end": 46.64,
+      "word": "dragging"
+    },
+    {
+      "start": 46.64,
+      "end": 46.86,
+      "word": "me"
+    },
+    {
+      "start": 46.86,
+      "end": 47.1,
+      "word": "away"
+    },
+    {
+      "start": 47.1,
+      "end": 47.26,
+      "word": "and"
+    },
+    {
+      "start": 47.26,
+      "end": 47.52,
+      "word": "throwing"
+    },
+    {
+      "start": 47.52,
+      "end": 47.7,
+      "word": "me"
+    },
+    {
+      "start": 47.7,
+      "end": 47.88,
+      "word": "behind"
+    },
+    {
+      "start": 47.88,
+      "end": 48.3,
+      "word": "walls."
+    },
+    {
+      "start": 48.66,
+      "end": 48.84,
+      "word": "I"
+    },
+    {
+      "start": 48.84,
+      "end": 48.96,
+      "word": "thought"
+    },
+    {
+      "start": 48.96,
+      "end": 49.04,
+      "word": "it"
+    },
+    {
+      "start": 49.04,
+      "end": 49.14,
+      "word": "was"
+    },
+    {
+      "start": 49.14,
+      "end": 49.3,
+      "word": "trying"
+    },
+    {
+      "start": 49.3,
+      "end": 49.42,
+      "word": "to"
+    },
+    {
+      "start": 49.42,
+      "end": 49.64,
+      "word": "kill"
+    },
+    {
+      "start": 49.64,
+      "end": 49.8,
+      "word": "me"
+    },
+    {
+      "start": 49.8,
+      "end": 50.04,
+      "word": "again."
+    },
+    {
+      "start": 50.42,
+      "end": 50.7,
+      "word": "But"
+    },
+    {
+      "start": 50.7,
+      "end": 50.8,
+      "word": "then"
+    },
+    {
+      "start": 50.8,
+      "end": 50.9,
+      "word": "I"
+    },
+    {
+      "start": 50.9,
+      "end": 51.1,
+      "word": "noticed"
+    },
+    {
+      "start": 51.1,
+      "end": 51.36,
+      "word": "something"
+    },
+    {
+      "start": 51.36,
+      "end": 51.74,
+      "word": "strange."
+    },
+    {
+      "start": 52.26,
+      "end": 52.36,
+      "word": "The"
+    },
+    {
+      "start": 52.36,
+      "end": 52.64,
+      "word": "creature"
+    },
+    {
+      "start": 52.64,
+      "end": 53.02,
+      "word": "never"
+    },
+    {
+      "start": 53.02,
+      "end": 53.44,
+      "word": "attacked"
+    },
+    {
+      "start": 53.44,
+      "end": 53.64,
+      "word": "my"
+    },
+    {
+      "start": 53.64,
+      "end": 53.98,
+      "word": "shadow."
+    },
+    {
+      "start": 53.98,
+      "end": 54.46,
+      "word": "It"
+    },
+    {
+      "start": 54.46,
+      "end": 54.88,
+      "word": "only"
+    },
+    {
+      "start": 54.88,
+      "end": 55.56,
+      "word": "attacked"
+    },
+    {
+      "start": 55.56,
+      "end": 55.92,
+      "word": "me."
+    },
+    {
+      "start": 56.16,
+      "end": 56.52,
+      "word": "That's"
+    },
+    {
+      "start": 56.52,
+      "end": 56.6,
+      "word": "when"
+    },
+    {
+      "start": 56.6,
+      "end": 56.72,
+      "word": "I"
+    },
+    {
+      "start": 56.72,
+      "end": 57.04,
+      "word": "realized"
+    },
+    {
+      "start": 57.04,
+      "end": 57.46,
+      "word": "my"
+    },
+    {
+      "start": 57.46,
+      "end": 57.78,
+      "word": "shadow"
+    },
+    {
+      "start": 57.78,
+      "end": 58.1,
+      "word": "wasn't"
+    },
+    {
+      "start": 58.1,
+      "end": 58.34,
+      "word": "fighting"
+    },
+    {
+      "start": 58.34,
+      "end": 58.58,
+      "word": "me."
+    },
+    {
+      "start": 58.82,
+      "end": 58.96,
+      "word": "It"
+    },
+    {
+      "start": 58.96,
+      "end": 59.08,
+      "word": "was"
+    },
+    {
+      "start": 59.08,
+      "end": 59.34,
+      "word": "fighting"
+    },
+    {
+      "start": 59.34,
+      "end": 59.64,
+      "word": "something"
+    },
+    {
+      "start": 59.64,
+      "end": 59.88,
+      "word": "I"
+    },
+    {
+      "start": 59.88,
+      "end": 60.18,
+      "word": "couldn't"
+    },
+    {
+      "start": 60.18,
+      "end": 60.4,
+      "word": "see."
+    },
+    {
+      "start": 60.8,
+      "end": 60.92,
+      "word": "The"
+    },
+    {
+      "start": 60.92,
+      "end": 61.12,
+      "word": "creature"
+    },
+    {
+      "start": 61.12,
+      "end": 61.46,
+      "word": "reached"
+    },
+    {
+      "start": 61.46,
+      "end": 61.62,
+      "word": "for"
+    },
+    {
+      "start": 61.62,
+      "end": 61.8,
+      "word": "me,"
+    },
+    {
+      "start": 61.92,
+      "end": 62.06,
+      "word": "but"
+    },
+    {
+      "start": 62.06,
+      "end": 62.24,
+      "word": "my"
+    },
+    {
+      "start": 62.24,
+      "end": 62.48,
+      "word": "shadow"
+    },
+    {
+      "start": 62.48,
+      "end": 62.8,
+      "word": "stretched"
+    },
+    {
+      "start": 62.8,
+      "end": 63.04,
+      "word": "across"
+    },
+    {
+      "start": 63.04,
+      "end": 63.28,
+      "word": "the"
+    },
+    {
+      "start": 63.28,
+      "end": 63.6,
+      "word": "entire"
+    },
+    {
+      "start": 63.6,
+      "end": 63.96,
+      "word": "room"
+    },
+    {
+      "start": 63.96,
+      "end": 64.26,
+      "word": "and"
+    },
+    {
+      "start": 64.26,
+      "end": 64.54,
+      "word": "trapped"
+    },
+    {
+      "start": 64.54,
+      "end": 64.68,
+      "word": "it"
+    },
+    {
+      "start": 64.68,
+      "end": 64.9,
+      "word": "inside"
+    },
+    {
+      "start": 64.9,
+      "end": 65.06,
+      "word": "a"
+    },
+    {
+      "start": 65.06,
+      "end": 65.4,
+      "word": "giant"
+    },
+    {
+      "start": 65.4,
+      "end": 65.68,
+      "word": "black"
+    },
+    {
+      "start": 65.68,
+      "end": 66.1,
+      "word": "shield."
+    },
+    {
+      "start": 66.68,
+      "end": 67.0,
+      "word": "Then,"
+    },
+    {
+      "start": 67.16,
+      "end": 67.36,
+      "word": "I"
+    },
+    {
+      "start": 67.36,
+      "end": 67.74,
+      "word": "finally"
+    },
+    {
+      "start": 67.74,
+      "end": 68.22,
+      "word": "understood."
+    },
+    {
+      "start": 68.86,
+      "end": 69.04,
+      "word": "My"
+    },
+    {
+      "start": 69.04,
+      "end": 69.34,
+      "word": "shadow"
+    },
+    {
+      "start": 69.34,
+      "end": 69.5,
+      "word": "had"
+    },
+    {
+      "start": 69.5,
+      "end": 69.62,
+      "word": "been"
+    },
+    {
+      "start": 69.62,
+      "end": 69.82,
+      "word": "trying"
+    },
+    {
+      "start": 69.82,
+      "end": 69.98,
+      "word": "to"
+    },
+    {
+      "start": 69.98,
+      "end": 70.12,
+      "word": "keep"
+    },
+    {
+      "start": 70.12,
+      "end": 70.26,
+      "word": "me"
+    },
+    {
+      "start": 70.26,
+      "end": 70.42,
+      "word": "away"
+    },
+    {
+      "start": 70.42,
+      "end": 70.6,
+      "word": "from"
+    },
+    {
+      "start": 70.6,
+      "end": 70.92,
+      "word": "danger"
+    },
+    {
+      "start": 70.92,
+      "end": 71.2,
+      "word": "all"
+    },
+    {
+      "start": 71.2,
+      "end": 71.58,
+      "word": "along,"
+    },
+    {
+      "start": 71.82,
+      "end": 72.04,
+      "word": "and"
+    },
+    {
+      "start": 72.04,
+      "end": 72.14,
+      "word": "the"
+    },
+    {
+      "start": 72.14,
+      "end": 72.3,
+      "word": "next"
+    },
+    {
+      "start": 72.3,
+      "end": 72.64,
+      "word": "morning,"
+    },
+    {
+      "start": 72.82,
+      "end": 72.98,
+      "word": "I"
+    },
+    {
+      "start": 72.98,
+      "end": 73.24,
+      "word": "noticed"
+    },
+    {
+      "start": 73.24,
+      "end": 73.64,
+      "word": "something"
+    },
+    {
+      "start": 73.64,
+      "end": 74.06,
+      "word": "terrifying."
+    },
+    {
+      "start": 74.86,
+      "end": 75.14,
+      "word": "Everyone"
+    },
+    {
+      "start": 75.14,
+      "end": 75.42,
+      "word": "else's"
+    },
+    {
+      "start": 75.42,
+      "end": 75.7,
+      "word": "shadows"
+    },
+    {
+      "start": 75.7,
+      "end": 75.88,
+      "word": "were"
+    },
+    {
+      "start": 75.88,
+      "end": 76.1,
+      "word": "pointing"
+    },
+    {
+      "start": 76.1,
+      "end": 76.36,
+      "word": "toward"
+    },
+    {
+      "start": 76.36,
+      "end": 76.58,
+      "word": "the"
+    },
+    {
+      "start": 76.58,
+      "end": 76.76,
+      "word": "sky,"
+    },
+    {
+      "start": 77.14,
+      "end": 77.28,
+      "word": "but"
+    },
+    {
+      "start": 77.28,
+      "end": 77.48,
+      "word": "mine"
+    },
+    {
+      "start": 77.48,
+      "end": 77.68,
+      "word": "was"
+    },
+    {
+      "start": 77.68,
+      "end": 78.02,
+      "word": "pointing"
+    },
+    {
+      "start": 78.02,
+      "end": 78.64,
+      "word": "directly"
+    },
+    {
+      "start": 78.64,
+      "end": 79.28,
+      "word": "behind"
+    },
+    {
+      "start": 79.28,
+      "end": 79.6,
+      "word": "me."
+    }
+  ]
+}

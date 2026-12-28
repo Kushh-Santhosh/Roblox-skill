@@ -1,0 +1,972 @@
+{
+  "duration": 119.721,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "text": "In this town, when your soulmate looks at your face, the whole world stops."
+    },
+    {
+      "start": 4.54,
+      "end": 5.7,
+      "text": "Only you two can move."
+    },
+    {
+      "start": 6.6,
+      "end": 9.12,
+      "text": "Mine looks at me every day. I've never seen her."
+    },
+    {
+      "start": 11.18,
+      "end": 13.06,
+      "text": "Then and aim found each other in maths."
+    },
+    {
+      "start": 14.38,
+      "end": 18.38,
+      "text": "My grandparents have been married 50 years. They mostly use it to steal chips."
+    },
+    {
+      "start": 22.1,
+      "end": 23.98,
+      "text": "Last winter, grandma died."
+    },
+    {
+      "start": 28.42,
+      "end": 31.06,
+      "text": "The world never stopped for him again."
+    },
+    {
+      "start": 31.54,
+      "end": 33.42,
+      "text": "Come on then, you will."
+    },
+    {
+      "start": 35.04,
+      "end": 38.2,
+      "text": "But mine still stops. Every single day."
+    },
+    {
+      "start": 38.86,
+      "end": 42.06,
+      "text": "Hello, I'm Milo. I like soup. Do you like soup?"
+    },
+    {
+      "start": 42.72,
+      "end": 45.56,
+      "text": "I checked every shop, every bus, every face."
+    },
+    {
+      "start": 46.36,
+      "end": 48.82,
+      "text": "I didn't know it yet, but her name was Lucy."
+    },
+    {
+      "start": 49.36,
+      "end": 50.78,
+      "text": "She was too sick to come downstairs."
+    },
+    {
+      "start": 60.96,
+      "end": 65.36,
+      "text": "Oh, you've him alone, Lucy. You'll only break his heart."
+    },
+    {
+      "start": 72.88,
+      "end": 73.9,
+      "text": "What's wrong with me?"
+    },
+    {
+      "start": 75.3,
+      "end": 77.96,
+      "text": "If you don't want me, then stop looking at me."
+    },
+    {
+      "start": 80.12,
+      "end": 80.54,
+      "text": "Okay."
+    },
+    {
+      "start": 82.7,
+      "end": 84.92,
+      "text": "The world never stopped again."
+    },
+    {
+      "start": 86.6,
+      "end": 89.26,
+      "text": "I told her to stop looking at me."
+    },
+    {
+      "start": 90.28,
+      "end": 90.74,
+      "text": "Milo?"
+    },
+    {
+      "start": 93.56,
+      "end": 95.54,
+      "text": "I'd give anything for one more look."
+    },
+    {
+      "start": 99.1,
+      "end": 102.36,
+      "text": "I'm sorry. I didn't mean it. Please, look at me."
+    },
+    {
+      "start": 116.44,
+      "end": 119.0,
+      "text": "I looked everywhere, except up."
+    }
+  ],
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.3,
+      "word": "In"
+    },
+    {
+      "start": 0.3,
+      "end": 0.46,
+      "word": "this"
+    },
+    {
+      "start": 0.46,
+      "end": 0.72,
+      "word": "town,"
+    },
+    {
+      "start": 0.98,
+      "end": 1.08,
+      "word": "when"
+    },
+    {
+      "start": 1.08,
+      "end": 1.22,
+      "word": "your"
+    },
+    {
+      "start": 1.22,
+      "end": 1.6,
+      "word": "soulmate"
+    },
+    {
+      "start": 1.6,
+      "end": 1.78,
+      "word": "looks"
+    },
+    {
+      "start": 1.78,
+      "end": 1.92,
+      "word": "at"
+    },
+    {
+      "start": 1.92,
+      "end": 2.04,
+      "word": "your"
+    },
+    {
+      "start": 2.04,
+      "end": 2.26,
+      "word": "face,"
+    },
+    {
+      "start": 2.68,
+      "end": 2.74,
+      "word": "the"
+    },
+    {
+      "start": 2.74,
+      "end": 2.9,
+      "word": "whole"
+    },
+    {
+      "start": 2.9,
+      "end": 3.16,
+      "word": "world"
+    },
+    {
+      "start": 3.16,
+      "end": 3.6,
+      "word": "stops."
+    },
+    {
+      "start": 4.54,
+      "end": 4.92,
+      "word": "Only"
+    },
+    {
+      "start": 4.92,
+      "end": 5.16,
+      "word": "you"
+    },
+    {
+      "start": 5.16,
+      "end": 5.36,
+      "word": "two"
+    },
+    {
+      "start": 5.36,
+      "end": 5.5,
+      "word": "can"
+    },
+    {
+      "start": 5.5,
+      "end": 5.7,
+      "word": "move."
+    },
+    {
+      "start": 6.6,
+      "end": 6.88,
+      "word": "Mine"
+    },
+    {
+      "start": 6.88,
+      "end": 7.08,
+      "word": "looks"
+    },
+    {
+      "start": 7.08,
+      "end": 7.22,
+      "word": "at"
+    },
+    {
+      "start": 7.22,
+      "end": 7.34,
+      "word": "me"
+    },
+    {
+      "start": 7.34,
+      "end": 7.66,
+      "word": "every"
+    },
+    {
+      "start": 7.66,
+      "end": 7.96,
+      "word": "day."
+    },
+    {
+      "start": 8.44,
+      "end": 8.54,
+      "word": "I've"
+    },
+    {
+      "start": 8.54,
+      "end": 8.7,
+      "word": "never"
+    },
+    {
+      "start": 8.7,
+      "end": 8.94,
+      "word": "seen"
+    },
+    {
+      "start": 8.94,
+      "end": 9.12,
+      "word": "her."
+    },
+    {
+      "start": 11.18,
+      "end": 11.46,
+      "word": "Then"
+    },
+    {
+      "start": 11.46,
+      "end": 11.74,
+      "word": "and"
+    },
+    {
+      "start": 11.74,
+      "end": 11.98,
+      "word": "aim"
+    },
+    {
+      "start": 11.98,
+      "end": 12.28,
+      "word": "found"
+    },
+    {
+      "start": 12.28,
+      "end": 12.56,
+      "word": "each"
+    },
+    {
+      "start": 12.56,
+      "end": 12.72,
+      "word": "other"
+    },
+    {
+      "start": 12.72,
+      "end": 12.84,
+      "word": "in"
+    },
+    {
+      "start": 12.84,
+      "end": 13.06,
+      "word": "maths."
+    },
+    {
+      "start": 14.38,
+      "end": 14.9,
+      "word": "My"
+    },
+    {
+      "start": 14.9,
+      "end": 15.34,
+      "word": "grandparents"
+    },
+    {
+      "start": 15.34,
+      "end": 15.62,
+      "word": "have"
+    },
+    {
+      "start": 15.62,
+      "end": 15.76,
+      "word": "been"
+    },
+    {
+      "start": 15.76,
+      "end": 15.96,
+      "word": "married"
+    },
+    {
+      "start": 15.96,
+      "end": 16.34,
+      "word": "50"
+    },
+    {
+      "start": 16.34,
+      "end": 16.66,
+      "word": "years."
+    },
+    {
+      "start": 17.0,
+      "end": 17.08,
+      "word": "They"
+    },
+    {
+      "start": 17.08,
+      "end": 17.42,
+      "word": "mostly"
+    },
+    {
+      "start": 17.42,
+      "end": 17.64,
+      "word": "use"
+    },
+    {
+      "start": 17.64,
+      "end": 17.74,
+      "word": "it"
+    },
+    {
+      "start": 17.74,
+      "end": 17.84,
+      "word": "to"
+    },
+    {
+      "start": 17.84,
+      "end": 18.02,
+      "word": "steal"
+    },
+    {
+      "start": 18.02,
+      "end": 18.38,
+      "word": "chips."
+    },
+    {
+      "start": 22.1,
+      "end": 22.62,
+      "word": "Last"
+    },
+    {
+      "start": 22.62,
+      "end": 23.14,
+      "word": "winter,"
+    },
+    {
+      "start": 23.46,
+      "end": 23.66,
+      "word": "grandma"
+    },
+    {
+      "start": 23.66,
+      "end": 23.98,
+      "word": "died."
+    },
+    {
+      "start": 28.42,
+      "end": 28.94,
+      "word": "The"
+    },
+    {
+      "start": 28.94,
+      "end": 29.46,
+      "word": "world"
+    },
+    {
+      "start": 29.46,
+      "end": 29.8,
+      "word": "never"
+    },
+    {
+      "start": 29.8,
+      "end": 30.14,
+      "word": "stopped"
+    },
+    {
+      "start": 30.14,
+      "end": 30.44,
+      "word": "for"
+    },
+    {
+      "start": 30.44,
+      "end": 30.58,
+      "word": "him"
+    },
+    {
+      "start": 30.58,
+      "end": 31.06,
+      "word": "again."
+    },
+    {
+      "start": 31.54,
+      "end": 32.02,
+      "word": "Come"
+    },
+    {
+      "start": 32.02,
+      "end": 32.26,
+      "word": "on"
+    },
+    {
+      "start": 32.26,
+      "end": 32.42,
+      "word": "then,"
+    },
+    {
+      "start": 33.12,
+      "end": 33.28,
+      "word": "you"
+    },
+    {
+      "start": 33.28,
+      "end": 33.42,
+      "word": "will."
+    },
+    {
+      "start": 35.04,
+      "end": 35.56,
+      "word": "But"
+    },
+    {
+      "start": 35.56,
+      "end": 35.8,
+      "word": "mine"
+    },
+    {
+      "start": 35.8,
+      "end": 36.28,
+      "word": "still"
+    },
+    {
+      "start": 36.28,
+      "end": 36.7,
+      "word": "stops."
+    },
+    {
+      "start": 37.16,
+      "end": 37.44,
+      "word": "Every"
+    },
+    {
+      "start": 37.44,
+      "end": 37.94,
+      "word": "single"
+    },
+    {
+      "start": 37.94,
+      "end": 38.2,
+      "word": "day."
+    },
+    {
+      "start": 38.86,
+      "end": 39.2,
+      "word": "Hello,"
+    },
+    {
+      "start": 39.62,
+      "end": 39.86,
+      "word": "I'm"
+    },
+    {
+      "start": 39.86,
+      "end": 40.18,
+      "word": "Milo."
+    },
+    {
+      "start": 40.54,
+      "end": 40.6,
+      "word": "I"
+    },
+    {
+      "start": 40.6,
+      "end": 40.72,
+      "word": "like"
+    },
+    {
+      "start": 40.72,
+      "end": 41.0,
+      "word": "soup."
+    },
+    {
+      "start": 41.46,
+      "end": 41.54,
+      "word": "Do"
+    },
+    {
+      "start": 41.54,
+      "end": 41.64,
+      "word": "you"
+    },
+    {
+      "start": 41.64,
+      "end": 41.78,
+      "word": "like"
+    },
+    {
+      "start": 41.78,
+      "end": 42.06,
+      "word": "soup?"
+    },
+    {
+      "start": 42.72,
+      "end": 42.96,
+      "word": "I"
+    },
+    {
+      "start": 42.96,
+      "end": 43.22,
+      "word": "checked"
+    },
+    {
+      "start": 43.22,
+      "end": 43.46,
+      "word": "every"
+    },
+    {
+      "start": 43.46,
+      "end": 43.7,
+      "word": "shop,"
+    },
+    {
+      "start": 44.16,
+      "end": 44.36,
+      "word": "every"
+    },
+    {
+      "start": 44.36,
+      "end": 44.54,
+      "word": "bus,"
+    },
+    {
+      "start": 44.98,
+      "end": 45.32,
+      "word": "every"
+    },
+    {
+      "start": 45.32,
+      "end": 45.56,
+      "word": "face."
+    },
+    {
+      "start": 46.36,
+      "end": 46.88,
+      "word": "I"
+    },
+    {
+      "start": 46.88,
+      "end": 47.1,
+      "word": "didn't"
+    },
+    {
+      "start": 47.1,
+      "end": 47.26,
+      "word": "know"
+    },
+    {
+      "start": 47.26,
+      "end": 47.38,
+      "word": "it"
+    },
+    {
+      "start": 47.38,
+      "end": 47.58,
+      "word": "yet,"
+    },
+    {
+      "start": 47.86,
+      "end": 48.06,
+      "word": "but"
+    },
+    {
+      "start": 48.06,
+      "end": 48.2,
+      "word": "her"
+    },
+    {
+      "start": 48.2,
+      "end": 48.34,
+      "word": "name"
+    },
+    {
+      "start": 48.34,
+      "end": 48.56,
+      "word": "was"
+    },
+    {
+      "start": 48.56,
+      "end": 48.82,
+      "word": "Lucy."
+    },
+    {
+      "start": 49.36,
+      "end": 49.54,
+      "word": "She"
+    },
+    {
+      "start": 49.54,
+      "end": 49.66,
+      "word": "was"
+    },
+    {
+      "start": 49.66,
+      "end": 49.84,
+      "word": "too"
+    },
+    {
+      "start": 49.84,
+      "end": 50.04,
+      "word": "sick"
+    },
+    {
+      "start": 50.04,
+      "end": 50.24,
+      "word": "to"
+    },
+    {
+      "start": 50.24,
+      "end": 50.38,
+      "word": "come"
+    },
+    {
+      "start": 50.38,
+      "end": 50.78,
+      "word": "downstairs."
+    },
+    {
+      "start": 60.96,
+      "end": 61.48,
+      "word": "Oh,"
+    },
+    {
+      "start": 61.54,
+      "end": 61.8,
+      "word": "you've"
+    },
+    {
+      "start": 61.8,
+      "end": 61.96,
+      "word": "him"
+    },
+    {
+      "start": 61.96,
+      "end": 62.44,
+      "word": "alone,"
+    },
+    {
+      "start": 62.88,
+      "end": 62.96,
+      "word": "Lucy."
+    },
+    {
+      "start": 63.74,
+      "end": 64.26,
+      "word": "You'll"
+    },
+    {
+      "start": 64.26,
+      "end": 64.4,
+      "word": "only"
+    },
+    {
+      "start": 64.4,
+      "end": 64.8,
+      "word": "break"
+    },
+    {
+      "start": 64.8,
+      "end": 65.0,
+      "word": "his"
+    },
+    {
+      "start": 65.0,
+      "end": 65.36,
+      "word": "heart."
+    },
+    {
+      "start": 72.88,
+      "end": 73.4,
+      "word": "What's"
+    },
+    {
+      "start": 73.4,
+      "end": 73.52,
+      "word": "wrong"
+    },
+    {
+      "start": 73.52,
+      "end": 73.74,
+      "word": "with"
+    },
+    {
+      "start": 73.74,
+      "end": 73.9,
+      "word": "me?"
+    },
+    {
+      "start": 75.3,
+      "end": 75.82,
+      "word": "If"
+    },
+    {
+      "start": 75.82,
+      "end": 75.96,
+      "word": "you"
+    },
+    {
+      "start": 75.96,
+      "end": 76.12,
+      "word": "don't"
+    },
+    {
+      "start": 76.12,
+      "end": 76.32,
+      "word": "want"
+    },
+    {
+      "start": 76.32,
+      "end": 76.52,
+      "word": "me,"
+    },
+    {
+      "start": 76.84,
+      "end": 76.94,
+      "word": "then"
+    },
+    {
+      "start": 76.94,
+      "end": 77.18,
+      "word": "stop"
+    },
+    {
+      "start": 77.18,
+      "end": 77.68,
+      "word": "looking"
+    },
+    {
+      "start": 77.68,
+      "end": 77.82,
+      "word": "at"
+    },
+    {
+      "start": 77.82,
+      "end": 77.96,
+      "word": "me."
+    },
+    {
+      "start": 80.12,
+      "end": 80.54,
+      "word": "Okay."
+    },
+    {
+      "start": 82.7,
+      "end": 83.26,
+      "word": "The"
+    },
+    {
+      "start": 83.26,
+      "end": 83.54,
+      "word": "world"
+    },
+    {
+      "start": 83.54,
+      "end": 84.2,
+      "word": "never"
+    },
+    {
+      "start": 84.2,
+      "end": 84.52,
+      "word": "stopped"
+    },
+    {
+      "start": 84.52,
+      "end": 84.92,
+      "word": "again."
+    },
+    {
+      "start": 86.6,
+      "end": 87.16,
+      "word": "I"
+    },
+    {
+      "start": 87.16,
+      "end": 87.34,
+      "word": "told"
+    },
+    {
+      "start": 87.34,
+      "end": 87.56,
+      "word": "her"
+    },
+    {
+      "start": 87.56,
+      "end": 88.32,
+      "word": "to"
+    },
+    {
+      "start": 88.32,
+      "end": 88.56,
+      "word": "stop"
+    },
+    {
+      "start": 88.56,
+      "end": 88.88,
+      "word": "looking"
+    },
+    {
+      "start": 88.88,
+      "end": 89.06,
+      "word": "at"
+    },
+    {
+      "start": 89.06,
+      "end": 89.26,
+      "word": "me."
+    },
+    {
+      "start": 90.28,
+      "end": 90.74,
+      "word": "Milo?"
+    },
+    {
+      "start": 93.56,
+      "end": 94.12,
+      "word": "I'd"
+    },
+    {
+      "start": 94.12,
+      "end": 94.2,
+      "word": "give"
+    },
+    {
+      "start": 94.2,
+      "end": 94.64,
+      "word": "anything"
+    },
+    {
+      "start": 94.64,
+      "end": 94.88,
+      "word": "for"
+    },
+    {
+      "start": 94.88,
+      "end": 95.1,
+      "word": "one"
+    },
+    {
+      "start": 95.1,
+      "end": 95.28,
+      "word": "more"
+    },
+    {
+      "start": 95.28,
+      "end": 95.54,
+      "word": "look."
+    },
+    {
+      "start": 99.1,
+      "end": 99.66,
+      "word": "I'm"
+    },
+    {
+      "start": 99.66,
+      "end": 99.82,
+      "word": "sorry."
+    },
+    {
+      "start": 100.26,
+      "end": 100.36,
+      "word": "I"
+    },
+    {
+      "start": 100.36,
+      "end": 100.54,
+      "word": "didn't"
+    },
+    {
+      "start": 100.54,
+      "end": 100.68,
+      "word": "mean"
+    },
+    {
+      "start": 100.68,
+      "end": 100.84,
+      "word": "it."
+    },
+    {
+      "start": 101.24,
+      "end": 101.44,
+      "word": "Please,"
+    },
+    {
+      "start": 101.88,
+      "end": 102.1,
+      "word": "look"
+    },
+    {
+      "start": 102.1,
+      "end": 102.22,
+      "word": "at"
+    },
+    {
+      "start": 102.22,
+      "end": 102.36,
+      "word": "me."
+    },
+    {
+      "start": 116.44,
+      "end": 117.28,
+      "word": "I"
+    },
+    {
+      "start": 117.28,
+      "end": 117.4,
+      "word": "looked"
+    },
+    {
+      "start": 117.4,
+      "end": 117.94,
+      "word": "everywhere,"
+    },
+    {
+      "start": 118.36,
+      "end": 118.66,
+      "word": "except"
+    },
+    {
+      "start": 118.66,
+      "end": 119.0,
+      "word": "up."
+    }
+  ]
+}

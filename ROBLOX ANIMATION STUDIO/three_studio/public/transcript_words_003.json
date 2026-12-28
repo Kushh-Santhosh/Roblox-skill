@@ -1,0 +1,1773 @@
+{
+  "duration": 97.072,
+  "partOffsets": [
+    [
+      1,
+      0.15,
+      17.518,
+      17.368
+    ],
+    [
+      2,
+      17.738,
+      35.196,
+      17.458
+    ],
+    [
+      3,
+      35.446,
+      55.842,
+      20.395
+    ],
+    [
+      4,
+      56.092,
+      74.249,
+      18.158
+    ],
+    [
+      5,
+      74.529,
+      89.807,
+      15.278
+    ],
+    [
+      6,
+      90.157,
+      95.472,
+      5.316
+    ]
+  ],
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.3,
+      "word": "In"
+    },
+    {
+      "start": 0.3,
+      "end": 0.44,
+      "word": "this"
+    },
+    {
+      "start": 0.44,
+      "end": 0.72,
+      "word": "world,"
+    },
+    {
+      "start": 0.96,
+      "end": 1.08,
+      "word": "your"
+    },
+    {
+      "start": 1.08,
+      "end": 1.3,
+      "word": "heart"
+    },
+    {
+      "start": 1.3,
+      "end": 1.48,
+      "word": "gives"
+    },
+    {
+      "start": 1.48,
+      "end": 1.6,
+      "word": "you"
+    },
+    {
+      "start": 1.6,
+      "end": 1.7,
+      "word": "a"
+    },
+    {
+      "start": 1.7,
+      "end": 2.02,
+      "word": "superpower"
+    },
+    {
+      "start": 2.02,
+      "end": 2.52,
+      "word": "based"
+    },
+    {
+      "start": 2.52,
+      "end": 2.72,
+      "word": "on"
+    },
+    {
+      "start": 2.72,
+      "end": 2.8,
+      "word": "the"
+    },
+    {
+      "start": 2.8,
+      "end": 3.22,
+      "word": "strongest"
+    },
+    {
+      "start": 3.22,
+      "end": 3.6,
+      "word": "emotion"
+    },
+    {
+      "start": 3.6,
+      "end": 4.44,
+      "word": "you've"
+    },
+    {
+      "start": 4.44,
+      "end": 4.66,
+      "word": "ever"
+    },
+    {
+      "start": 4.66,
+      "end": 4.96,
+      "word": "felt."
+    },
+    {
+      "start": 5.22,
+      "end": 5.32,
+      "word": "You"
+    },
+    {
+      "start": 5.32,
+      "end": 5.44,
+      "word": "see,"
+    },
+    {
+      "start": 5.62,
+      "end": 5.74,
+      "word": "when"
+    },
+    {
+      "start": 5.74,
+      "end": 5.96,
+      "word": "kids"
+    },
+    {
+      "start": 5.96,
+      "end": 6.16,
+      "word": "turn"
+    },
+    {
+      "start": 6.16,
+      "end": 6.54,
+      "word": "13,"
+    },
+    {
+      "start": 6.86,
+      "end": 6.96,
+      "word": "their"
+    },
+    {
+      "start": 6.96,
+      "end": 7.2,
+      "word": "hearts"
+    },
+    {
+      "start": 7.2,
+      "end": 7.52,
+      "word": "glow"
+    },
+    {
+      "start": 7.52,
+      "end": 7.8,
+      "word": "and"
+    },
+    {
+      "start": 7.8,
+      "end": 8.06,
+      "word": "reveal"
+    },
+    {
+      "start": 8.06,
+      "end": 8.22,
+      "word": "their"
+    },
+    {
+      "start": 8.22,
+      "end": 8.56,
+      "word": "powers."
+    },
+    {
+      "start": 8.98,
+      "end": 9.3,
+      "word": "Anger"
+    },
+    {
+      "start": 9.3,
+      "end": 9.48,
+      "word": "gives"
+    },
+    {
+      "start": 9.48,
+      "end": 9.62,
+      "word": "you"
+    },
+    {
+      "start": 9.62,
+      "end": 9.9,
+      "word": "super"
+    },
+    {
+      "start": 9.9,
+      "end": 10.24,
+      "word": "strength,"
+    },
+    {
+      "start": 10.54,
+      "end": 10.72,
+      "word": "fear"
+    },
+    {
+      "start": 10.72,
+      "end": 10.96,
+      "word": "makes"
+    },
+    {
+      "start": 10.96,
+      "end": 11.08,
+      "word": "you"
+    },
+    {
+      "start": 11.08,
+      "end": 11.4,
+      "word": "invisible,"
+    },
+    {
+      "start": 11.8,
+      "end": 11.88,
+      "word": "and"
+    },
+    {
+      "start": 11.88,
+      "end": 12.1,
+      "word": "love"
+    },
+    {
+      "start": 12.1,
+      "end": 12.36,
+      "word": "gives"
+    },
+    {
+      "start": 12.36,
+      "end": 12.5,
+      "word": "you"
+    },
+    {
+      "start": 12.5,
+      "end": 12.58,
+      "word": "the"
+    },
+    {
+      "start": 12.58,
+      "end": 12.84,
+      "word": "power"
+    },
+    {
+      "start": 12.84,
+      "end": 12.98,
+      "word": "to"
+    },
+    {
+      "start": 12.98,
+      "end": 13.26,
+      "word": "heal"
+    },
+    {
+      "start": 13.26,
+      "end": 13.72,
+      "word": "anyone."
+    },
+    {
+      "start": 14.12,
+      "end": 14.32,
+      "word": "My"
+    },
+    {
+      "start": 14.32,
+      "end": 14.48,
+      "word": "name"
+    },
+    {
+      "start": 14.48,
+      "end": 14.58,
+      "word": "is"
+    },
+    {
+      "start": 14.58,
+      "end": 14.8,
+      "word": "Leo,"
+    },
+    {
+      "start": 15.04,
+      "end": 15.16,
+      "word": "and"
+    },
+    {
+      "start": 15.16,
+      "end": 15.28,
+      "word": "I"
+    },
+    {
+      "start": 15.28,
+      "end": 15.38,
+      "word": "was"
+    },
+    {
+      "start": 15.38,
+      "end": 15.48,
+      "word": "the"
+    },
+    {
+      "start": 15.48,
+      "end": 15.78,
+      "word": "only"
+    },
+    {
+      "start": 15.78,
+      "end": 16.08,
+      "word": "kid"
+    },
+    {
+      "start": 16.08,
+      "end": 16.26,
+      "word": "whose"
+    },
+    {
+      "start": 16.26,
+      "end": 16.52,
+      "word": "heart"
+    },
+    {
+      "start": 16.52,
+      "end": 16.68,
+      "word": "had"
+    },
+    {
+      "start": 16.68,
+      "end": 16.98,
+      "word": "never"
+    },
+    {
+      "start": 16.98,
+      "end": 17.48,
+      "word": "glowed."
+    },
+    {
+      "start": 17.74,
+      "end": 17.9,
+      "word": "I"
+    },
+    {
+      "start": 17.9,
+      "end": 18.04,
+      "word": "grew"
+    },
+    {
+      "start": 18.04,
+      "end": 18.2,
+      "word": "up"
+    },
+    {
+      "start": 18.2,
+      "end": 18.28,
+      "word": "in"
+    },
+    {
+      "start": 18.28,
+      "end": 18.38,
+      "word": "an"
+    },
+    {
+      "start": 18.38,
+      "end": 18.84,
+      "word": "orphanage,"
+    },
+    {
+      "start": 19.02,
+      "end": 19.12,
+      "word": "so"
+    },
+    {
+      "start": 19.12,
+      "end": 19.38,
+      "word": "everyone"
+    },
+    {
+      "start": 19.38,
+      "end": 19.62,
+      "word": "thought"
+    },
+    {
+      "start": 19.62,
+      "end": 19.78,
+      "word": "I"
+    },
+    {
+      "start": 19.78,
+      "end": 19.9,
+      "word": "had"
+    },
+    {
+      "start": 19.9,
+      "end": 20.16,
+      "word": "never"
+    },
+    {
+      "start": 20.16,
+      "end": 20.66,
+      "word": "experienced"
+    },
+    {
+      "start": 20.66,
+      "end": 21.04,
+      "word": "love."
+    },
+    {
+      "start": 21.42,
+      "end": 21.56,
+      "word": "The"
+    },
+    {
+      "start": 21.56,
+      "end": 21.72,
+      "word": "other"
+    },
+    {
+      "start": 21.72,
+      "end": 21.96,
+      "word": "kids"
+    },
+    {
+      "start": 21.96,
+      "end": 22.16,
+      "word": "called"
+    },
+    {
+      "start": 22.16,
+      "end": 22.34,
+      "word": "me"
+    },
+    {
+      "start": 22.34,
+      "end": 22.78,
+      "word": "powerless."
+    },
+    {
+      "start": 23.48,
+      "end": 23.64,
+      "word": "And"
+    },
+    {
+      "start": 23.64,
+      "end": 23.82,
+      "word": "even"
+    },
+    {
+      "start": 23.82,
+      "end": 23.96,
+      "word": "the"
+    },
+    {
+      "start": 23.96,
+      "end": 24.2,
+      "word": "teachers"
+    },
+    {
+      "start": 24.2,
+      "end": 24.5,
+      "word": "stopped"
+    },
+    {
+      "start": 24.5,
+      "end": 24.84,
+      "word": "testing"
+    },
+    {
+      "start": 24.84,
+      "end": 25.04,
+      "word": "me."
+    },
+    {
+      "start": 25.64,
+      "end": 25.88,
+      "word": "But"
+    },
+    {
+      "start": 25.88,
+      "end": 26.06,
+      "word": "one"
+    },
+    {
+      "start": 26.06,
+      "end": 26.28,
+      "word": "day,"
+    },
+    {
+      "start": 26.5,
+      "end": 26.58,
+      "word": "a"
+    },
+    {
+      "start": 26.58,
+      "end": 26.9,
+      "word": "huge"
+    },
+    {
+      "start": 26.9,
+      "end": 27.32,
+      "word": "monster"
+    },
+    {
+      "start": 27.32,
+      "end": 27.6,
+      "word": "attacked"
+    },
+    {
+      "start": 27.6,
+      "end": 27.88,
+      "word": "our"
+    },
+    {
+      "start": 27.88,
+      "end": 28.1,
+      "word": "city."
+    },
+    {
+      "start": 28.1,
+      "end": 28.54,
+      "word": "The"
+    },
+    {
+      "start": 28.54,
+      "end": 28.8,
+      "word": "strongest"
+    },
+    {
+      "start": 28.8,
+      "end": 29.18,
+      "word": "heroes"
+    },
+    {
+      "start": 29.18,
+      "end": 29.44,
+      "word": "tried"
+    },
+    {
+      "start": 29.44,
+      "end": 29.6,
+      "word": "to"
+    },
+    {
+      "start": 29.6,
+      "end": 29.8,
+      "word": "stop"
+    },
+    {
+      "start": 29.8,
+      "end": 29.94,
+      "word": "it,"
+    },
+    {
+      "start": 30.06,
+      "end": 30.24,
+      "word": "but"
+    },
+    {
+      "start": 30.24,
+      "end": 30.34,
+      "word": "the"
+    },
+    {
+      "start": 30.34,
+      "end": 30.64,
+      "word": "monster"
+    },
+    {
+      "start": 30.64,
+      "end": 30.84,
+      "word": "was"
+    },
+    {
+      "start": 30.84,
+      "end": 31.1,
+      "word": "too"
+    },
+    {
+      "start": 31.1,
+      "end": 31.52,
+      "word": "powerful."
+    },
+    {
+      "start": 32.04,
+      "end": 32.34,
+      "word": "Soon,"
+    },
+    {
+      "start": 32.6,
+      "end": 32.66,
+      "word": "it"
+    },
+    {
+      "start": 32.66,
+      "end": 32.9,
+      "word": "reached"
+    },
+    {
+      "start": 32.9,
+      "end": 33.08,
+      "word": "our"
+    },
+    {
+      "start": 33.08,
+      "end": 33.54,
+      "word": "orphanage,"
+    },
+    {
+      "start": 33.72,
+      "end": 33.8,
+      "word": "and"
+    },
+    {
+      "start": 33.8,
+      "end": 33.92,
+      "word": "the"
+    },
+    {
+      "start": 33.92,
+      "end": 34.14,
+      "word": "building"
+    },
+    {
+      "start": 34.14,
+      "end": 34.46,
+      "word": "began"
+    },
+    {
+      "start": 34.46,
+      "end": 34.6,
+      "word": "to"
+    },
+    {
+      "start": 34.6,
+      "end": 34.96,
+      "word": "collapse."
+    },
+    {
+      "start": 35.48,
+      "end": 35.72,
+      "word": "Everyone"
+    },
+    {
+      "start": 35.72,
+      "end": 36.08,
+      "word": "ran,"
+    },
+    {
+      "start": 36.42,
+      "end": 36.56,
+      "word": "but"
+    },
+    {
+      "start": 36.56,
+      "end": 36.66,
+      "word": "I"
+    },
+    {
+      "start": 36.66,
+      "end": 36.84,
+      "word": "noticed"
+    },
+    {
+      "start": 36.84,
+      "end": 37.02,
+      "word": "a"
+    },
+    {
+      "start": 37.02,
+      "end": 37.12,
+      "word": "little"
+    },
+    {
+      "start": 37.12,
+      "end": 37.36,
+      "word": "girl"
+    },
+    {
+      "start": 37.36,
+      "end": 37.6,
+      "word": "trapped"
+    },
+    {
+      "start": 37.6,
+      "end": 37.8,
+      "word": "under"
+    },
+    {
+      "start": 37.8,
+      "end": 37.9,
+      "word": "the"
+    },
+    {
+      "start": 37.9,
+      "end": 38.16,
+      "word": "rubble."
+    },
+    {
+      "start": 38.46,
+      "end": 38.58,
+      "word": "I"
+    },
+    {
+      "start": 38.58,
+      "end": 38.82,
+      "word": "rushed"
+    },
+    {
+      "start": 38.82,
+      "end": 39.04,
+      "word": "toward"
+    },
+    {
+      "start": 39.04,
+      "end": 39.24,
+      "word": "her,"
+    },
+    {
+      "start": 39.38,
+      "end": 39.56,
+      "word": "even"
+    },
+    {
+      "start": 39.56,
+      "end": 39.68,
+      "word": "though"
+    },
+    {
+      "start": 39.68,
+      "end": 39.78,
+      "word": "I"
+    },
+    {
+      "start": 39.78,
+      "end": 39.9,
+      "word": "was"
+    },
+    {
+      "start": 39.9,
+      "end": 40.24,
+      "word": "terrified."
+    },
+    {
+      "start": 40.9,
+      "end": 41.06,
+      "word": "I"
+    },
+    {
+      "start": 41.06,
+      "end": 41.24,
+      "word": "tried"
+    },
+    {
+      "start": 41.24,
+      "end": 41.44,
+      "word": "lifting"
+    },
+    {
+      "start": 41.44,
+      "end": 41.62,
+      "word": "the"
+    },
+    {
+      "start": 41.62,
+      "end": 41.88,
+      "word": "rocks,"
+    },
+    {
+      "start": 41.96,
+      "end": 42.04,
+      "word": "but"
+    },
+    {
+      "start": 42.04,
+      "end": 42.14,
+      "word": "they"
+    },
+    {
+      "start": 42.14,
+      "end": 42.22,
+      "word": "were"
+    },
+    {
+      "start": 42.22,
+      "end": 42.4,
+      "word": "too"
+    },
+    {
+      "start": 42.4,
+      "end": 42.6,
+      "word": "heavy."
+    },
+    {
+      "start": 42.98,
+      "end": 43.14,
+      "word": "Then"
+    },
+    {
+      "start": 43.14,
+      "end": 43.24,
+      "word": "I"
+    },
+    {
+      "start": 43.24,
+      "end": 43.36,
+      "word": "heard"
+    },
+    {
+      "start": 43.36,
+      "end": 43.46,
+      "word": "her"
+    },
+    {
+      "start": 43.46,
+      "end": 43.78,
+      "word": "crying"
+    },
+    {
+      "start": 43.78,
+      "end": 43.96,
+      "word": "and"
+    },
+    {
+      "start": 43.96,
+      "end": 44.1,
+      "word": "held"
+    },
+    {
+      "start": 44.1,
+      "end": 44.24,
+      "word": "her"
+    },
+    {
+      "start": 44.24,
+      "end": 44.52,
+      "word": "hand."
+    },
+    {
+      "start": 45.16,
+      "end": 45.6,
+      "word": "Suddenly,"
+    },
+    {
+      "start": 45.94,
+      "end": 46.06,
+      "word": "my"
+    },
+    {
+      "start": 46.06,
+      "end": 46.26,
+      "word": "heart"
+    },
+    {
+      "start": 46.26,
+      "end": 46.54,
+      "word": "started"
+    },
+    {
+      "start": 46.54,
+      "end": 46.8,
+      "word": "glowing"
+    },
+    {
+      "start": 46.8,
+      "end": 47.2,
+      "word": "brighter"
+    },
+    {
+      "start": 47.2,
+      "end": 47.38,
+      "word": "than"
+    },
+    {
+      "start": 47.38,
+      "end": 47.72,
+      "word": "anyone"
+    },
+    {
+      "start": 47.72,
+      "end": 47.88,
+      "word": "had"
+    },
+    {
+      "start": 47.88,
+      "end": 48.12,
+      "word": "ever"
+    },
+    {
+      "start": 48.12,
+      "end": 48.44,
+      "word": "seen."
+    },
+    {
+      "start": 48.72,
+      "end": 48.9,
+      "word": "But"
+    },
+    {
+      "start": 48.9,
+      "end": 48.98,
+      "word": "it"
+    },
+    {
+      "start": 48.98,
+      "end": 49.22,
+      "word": "wasn't"
+    },
+    {
+      "start": 49.22,
+      "end": 49.48,
+      "word": "red,"
+    },
+    {
+      "start": 49.74,
+      "end": 50.0,
+      "word": "blue,"
+    },
+    {
+      "start": 50.12,
+      "end": 50.24,
+      "word": "or"
+    },
+    {
+      "start": 50.24,
+      "end": 50.5,
+      "word": "green."
+    },
+    {
+      "start": 50.88,
+      "end": 51.0,
+      "word": "It"
+    },
+    {
+      "start": 51.0,
+      "end": 51.16,
+      "word": "was"
+    },
+    {
+      "start": 51.16,
+      "end": 51.5,
+      "word": "pure"
+    },
+    {
+      "start": 51.5,
+      "end": 51.92,
+      "word": "white."
+    },
+    {
+      "start": 52.48,
+      "end": 52.62,
+      "word": "The"
+    },
+    {
+      "start": 52.62,
+      "end": 52.9,
+      "word": "ground"
+    },
+    {
+      "start": 52.9,
+      "end": 53.2,
+      "word": "shook,"
+    },
+    {
+      "start": 53.54,
+      "end": 53.64,
+      "word": "and"
+    },
+    {
+      "start": 53.64,
+      "end": 53.94,
+      "word": "every"
+    },
+    {
+      "start": 53.94,
+      "end": 54.24,
+      "word": "person"
+    },
+    {
+      "start": 54.24,
+      "end": 54.46,
+      "word": "around"
+    },
+    {
+      "start": 54.46,
+      "end": 54.66,
+      "word": "me"
+    },
+    {
+      "start": 54.66,
+      "end": 54.98,
+      "word": "suddenly"
+    },
+    {
+      "start": 54.98,
+      "end": 55.24,
+      "word": "felt"
+    },
+    {
+      "start": 55.24,
+      "end": 55.6,
+      "word": "safe."
+    },
+    {
+      "start": 55.6,
+      "end": 56.22,
+      "word": "I"
+    },
+    {
+      "start": 56.22,
+      "end": 56.44,
+      "word": "discovered"
+    },
+    {
+      "start": 56.44,
+      "end": 56.68,
+      "word": "my"
+    },
+    {
+      "start": 56.68,
+      "end": 56.96,
+      "word": "power"
+    },
+    {
+      "start": 56.96,
+      "end": 57.14,
+      "word": "was"
+    },
+    {
+      "start": 57.14,
+      "end": 57.38,
+      "word": "something"
+    },
+    {
+      "start": 57.38,
+      "end": 57.76,
+      "word": "nobody"
+    },
+    {
+      "start": 57.76,
+      "end": 57.96,
+      "word": "had"
+    },
+    {
+      "start": 57.96,
+      "end": 58.2,
+      "word": "ever"
+    },
+    {
+      "start": 58.2,
+      "end": 58.44,
+      "word": "seen"
+    },
+    {
+      "start": 58.44,
+      "end": 58.7,
+      "word": "before."
+    },
+    {
+      "start": 59.04,
+      "end": 59.26,
+      "word": "I"
+    },
+    {
+      "start": 59.26,
+      "end": 59.38,
+      "word": "could"
+    },
+    {
+      "start": 59.38,
+      "end": 59.58,
+      "word": "turn"
+    },
+    {
+      "start": 59.58,
+      "end": 59.78,
+      "word": "other"
+    },
+    {
+      "start": 59.78,
+      "end": 60.16,
+      "word": "people's"
+    },
+    {
+      "start": 60.16,
+      "end": 60.5,
+      "word": "strongest"
+    },
+    {
+      "start": 60.5,
+      "end": 60.96,
+      "word": "emotions"
+    },
+    {
+      "start": 60.96,
+      "end": 61.28,
+      "word": "into"
+    },
+    {
+      "start": 61.28,
+      "end": 61.66,
+      "word": "strength."
+    },
+    {
+      "start": 62.06,
+      "end": 62.22,
+      "word": "The"
+    },
+    {
+      "start": 62.22,
+      "end": 62.36,
+      "word": "more"
+    },
+    {
+      "start": 62.36,
+      "end": 62.56,
+      "word": "people"
+    },
+    {
+      "start": 62.56,
+      "end": 62.82,
+      "word": "cared"
+    },
+    {
+      "start": 62.82,
+      "end": 63.0,
+      "word": "about"
+    },
+    {
+      "start": 63.0,
+      "end": 63.18,
+      "word": "each"
+    },
+    {
+      "start": 63.18,
+      "end": 63.36,
+      "word": "other,"
+    },
+    {
+      "start": 63.52,
+      "end": 63.62,
+      "word": "the"
+    },
+    {
+      "start": 63.62,
+      "end": 64.0,
+      "word": "stronger"
+    },
+    {
+      "start": 64.0,
+      "end": 64.26,
+      "word": "I"
+    },
+    {
+      "start": 64.26,
+      "end": 64.56,
+      "word": "became."
+    },
+    {
+      "start": 65.14,
+      "end": 65.32,
+      "word": "I"
+    },
+    {
+      "start": 65.32,
+      "end": 65.54,
+      "word": "lifted"
+    },
+    {
+      "start": 65.54,
+      "end": 65.68,
+      "word": "the"
+    },
+    {
+      "start": 65.68,
+      "end": 65.94,
+      "word": "rubble,"
+    },
+    {
+      "start": 66.1,
+      "end": 66.38,
+      "word": "rescued"
+    },
+    {
+      "start": 66.38,
+      "end": 66.58,
+      "word": "the"
+    },
+    {
+      "start": 66.58,
+      "end": 66.76,
+      "word": "girl,"
+    },
+    {
+      "start": 67.08,
+      "end": 67.12,
+      "word": "and"
+    },
+    {
+      "start": 67.12,
+      "end": 67.34,
+      "word": "stood"
+    },
+    {
+      "start": 67.34,
+      "end": 67.58,
+      "word": "between"
+    },
+    {
+      "start": 67.58,
+      "end": 67.76,
+      "word": "the"
+    },
+    {
+      "start": 67.76,
+      "end": 68.02,
+      "word": "monster"
+    },
+    {
+      "start": 68.02,
+      "end": 68.24,
+      "word": "and"
+    },
+    {
+      "start": 68.24,
+      "end": 68.34,
+      "word": "the"
+    },
+    {
+      "start": 68.34,
+      "end": 68.76,
+      "word": "orphanage."
+    },
+    {
+      "start": 69.04,
+      "end": 69.22,
+      "word": "But"
+    },
+    {
+      "start": 69.22,
+      "end": 69.32,
+      "word": "I"
+    },
+    {
+      "start": 69.32,
+      "end": 69.58,
+      "word": "couldn't"
+    },
+    {
+      "start": 69.58,
+      "end": 69.82,
+      "word": "defeat"
+    },
+    {
+      "start": 69.82,
+      "end": 69.94,
+      "word": "it"
+    },
+    {
+      "start": 69.94,
+      "end": 70.2,
+      "word": "alone,"
+    },
+    {
+      "start": 70.56,
+      "end": 70.7,
+      "word": "so"
+    },
+    {
+      "start": 70.7,
+      "end": 70.82,
+      "word": "I"
+    },
+    {
+      "start": 70.82,
+      "end": 71.04,
+      "word": "asked"
+    },
+    {
+      "start": 71.04,
+      "end": 71.4,
+      "word": "everyone"
+    },
+    {
+      "start": 71.4,
+      "end": 71.58,
+      "word": "to"
+    },
+    {
+      "start": 71.58,
+      "end": 71.88,
+      "word": "stand"
+    },
+    {
+      "start": 71.88,
+      "end": 72.36,
+      "word": "together"
+    },
+    {
+      "start": 72.36,
+      "end": 72.78,
+      "word": "and"
+    },
+    {
+      "start": 72.78,
+      "end": 73.0,
+      "word": "think"
+    },
+    {
+      "start": 73.0,
+      "end": 73.18,
+      "word": "about"
+    },
+    {
+      "start": 73.18,
+      "end": 73.34,
+      "word": "the"
+    },
+    {
+      "start": 73.34,
+      "end": 73.56,
+      "word": "people"
+    },
+    {
+      "start": 73.56,
+      "end": 73.74,
+      "word": "they"
+    },
+    {
+      "start": 73.74,
+      "end": 74.08,
+      "word": "loved."
+    },
+    {
+      "start": 74.52,
+      "end": 74.68,
+      "word": "Their"
+    },
+    {
+      "start": 74.68,
+      "end": 74.9,
+      "word": "hearts"
+    },
+    {
+      "start": 74.9,
+      "end": 75.16,
+      "word": "began"
+    },
+    {
+      "start": 75.16,
+      "end": 75.5,
+      "word": "glowing,"
+    },
+    {
+      "start": 75.78,
+      "end": 75.88,
+      "word": "and"
+    },
+    {
+      "start": 75.88,
+      "end": 75.98,
+      "word": "their"
+    },
+    {
+      "start": 75.98,
+      "end": 76.32,
+      "word": "emotions"
+    },
+    {
+      "start": 76.32,
+      "end": 76.74,
+      "word": "flowed"
+    },
+    {
+      "start": 76.74,
+      "end": 76.88,
+      "word": "into"
+    },
+    {
+      "start": 76.88,
+      "end": 77.04,
+      "word": "me."
+    },
+    {
+      "start": 77.3,
+      "end": 77.44,
+      "word": "I"
+    },
+    {
+      "start": 77.44,
+      "end": 77.62,
+      "word": "became"
+    },
+    {
+      "start": 77.62,
+      "end": 77.96,
+      "word": "powerful"
+    },
+    {
+      "start": 77.96,
+      "end": 78.26,
+      "word": "enough"
+    },
+    {
+      "start": 78.26,
+      "end": 78.4,
+      "word": "to"
+    },
+    {
+      "start": 78.4,
+      "end": 78.56,
+      "word": "push"
+    },
+    {
+      "start": 78.56,
+      "end": 78.68,
+      "word": "the"
+    },
+    {
+      "start": 78.68,
+      "end": 78.96,
+      "word": "monster"
+    },
+    {
+      "start": 78.96,
+      "end": 79.16,
+      "word": "out"
+    },
+    {
+      "start": 79.16,
+      "end": 79.24,
+      "word": "of"
+    },
+    {
+      "start": 79.24,
+      "end": 79.32,
+      "word": "the"
+    },
+    {
+      "start": 79.32,
+      "end": 79.52,
+      "word": "city."
+    },
+    {
+      "start": 79.86,
+      "end": 80.16,
+      "word": "Everyone"
+    },
+    {
+      "start": 80.16,
+      "end": 80.6,
+      "word": "cheered,"
+    },
+    {
+      "start": 80.82,
+      "end": 80.96,
+      "word": "but"
+    },
+    {
+      "start": 80.96,
+      "end": 81.04,
+      "word": "I"
+    },
+    {
+      "start": 81.04,
+      "end": 81.12,
+      "word": "was"
+    },
+    {
+      "start": 81.12,
+      "end": 81.32,
+      "word": "still"
+    },
+    {
+      "start": 81.32,
+      "end": 81.7,
+      "word": "confused."
+    },
+    {
+      "start": 82.12,
+      "end": 82.48,
+      "word": "If"
+    },
+    {
+      "start": 82.48,
+      "end": 82.62,
+      "word": "my"
+    },
+    {
+      "start": 82.62,
+      "end": 82.88,
+      "word": "power"
+    },
+    {
+      "start": 82.88,
+      "end": 83.1,
+      "word": "came"
+    },
+    {
+      "start": 83.1,
+      "end": 83.26,
+      "word": "from"
+    },
+    {
+      "start": 83.26,
+      "end": 83.52,
+      "word": "love,"
+    },
+    {
+      "start": 83.78,
+      "end": 83.92,
+      "word": "how"
+    },
+    {
+      "start": 83.92,
+      "end": 84.04,
+      "word": "could"
+    },
+    {
+      "start": 84.04,
+      "end": 84.14,
+      "word": "I"
+    },
+    {
+      "start": 84.14,
+      "end": 84.32,
+      "word": "have"
+    },
+    {
+      "start": 84.32,
+      "end": 84.42,
+      "word": "it"
+    },
+    {
+      "start": 84.42,
+      "end": 84.52,
+      "word": "when"
+    },
+    {
+      "start": 84.52,
+      "end": 84.62,
+      "word": "I"
+    },
+    {
+      "start": 84.62,
+      "end": 84.7,
+      "word": "had"
+    },
+    {
+      "start": 84.7,
+      "end": 84.9,
+      "word": "never"
+    },
+    {
+      "start": 84.9,
+      "end": 85.06,
+      "word": "been"
+    },
+    {
+      "start": 85.06,
+      "end": 85.36,
+      "word": "loved?"
+    },
+    {
+      "start": 85.88,
+      "end": 86.08,
+      "word": "Then"
+    },
+    {
+      "start": 86.08,
+      "end": 86.2,
+      "word": "the"
+    },
+    {
+      "start": 86.2,
+      "end": 86.32,
+      "word": "little"
+    },
+    {
+      "start": 86.32,
+      "end": 86.5,
+      "word": "girl"
+    },
+    {
+      "start": 86.5,
+      "end": 86.82,
+      "word": "hugged"
+    },
+    {
+      "start": 86.82,
+      "end": 86.92,
+      "word": "me"
+    },
+    {
+      "start": 86.92,
+      "end": 86.98,
+      "word": "and"
+    },
+    {
+      "start": 86.98,
+      "end": 87.42,
+      "word": "whispered,"
+    },
+    {
+      "start": 87.64,
+      "end": 87.82,
+      "word": "You"
+    },
+    {
+      "start": 87.82,
+      "end": 88.18,
+      "word": "saved"
+    },
+    {
+      "start": 88.18,
+      "end": 88.46,
+      "word": "me"
+    },
+    {
+      "start": 88.46,
+      "end": 88.76,
+      "word": "because"
+    },
+    {
+      "start": 88.76,
+      "end": 89.0,
+      "word": "you"
+    },
+    {
+      "start": 89.0,
+      "end": 89.28,
+      "word": "love"
+    },
+    {
+      "start": 89.28,
+      "end": 89.6,
+      "word": "us."
+    },
+    {
+      "start": 89.96,
+      "end": 90.32,
+      "word": "And"
+    },
+    {
+      "start": 90.32,
+      "end": 90.4,
+      "word": "I"
+    },
+    {
+      "start": 90.4,
+      "end": 90.7,
+      "word": "finally"
+    },
+    {
+      "start": 90.7,
+      "end": 91.14,
+      "word": "understood."
+    },
+    {
+      "start": 91.84,
+      "end": 92.02,
+      "word": "I"
+    },
+    {
+      "start": 92.02,
+      "end": 92.12,
+      "word": "had"
+    },
+    {
+      "start": 92.12,
+      "end": 92.22,
+      "word": "been"
+    },
+    {
+      "start": 92.22,
+      "end": 92.46,
+      "word": "searching"
+    },
+    {
+      "start": 92.46,
+      "end": 92.64,
+      "word": "for"
+    },
+    {
+      "start": 92.64,
+      "end": 92.86,
+      "word": "someone"
+    },
+    {
+      "start": 92.86,
+      "end": 92.98,
+      "word": "to"
+    },
+    {
+      "start": 92.98,
+      "end": 93.16,
+      "word": "love"
+    },
+    {
+      "start": 93.16,
+      "end": 93.34,
+      "word": "me,"
+    },
+    {
+      "start": 93.56,
+      "end": 93.7,
+      "word": "but"
+    },
+    {
+      "start": 93.7,
+      "end": 93.78,
+      "word": "I"
+    },
+    {
+      "start": 93.78,
+      "end": 93.86,
+      "word": "had"
+    },
+    {
+      "start": 93.86,
+      "end": 94.18,
+      "word": "forgotten"
+    },
+    {
+      "start": 94.18,
+      "end": 94.34,
+      "word": "that"
+    },
+    {
+      "start": 94.34,
+      "end": 94.44,
+      "word": "I"
+    },
+    {
+      "start": 94.44,
+      "end": 94.54,
+      "word": "could"
+    },
+    {
+      "start": 94.54,
+      "end": 94.72,
+      "word": "love"
+    },
+    {
+      "start": 94.72,
+      "end": 94.98,
+      "word": "others"
+    },
+    {
+      "start": 94.98,
+      "end": 95.24,
+      "word": "first."
+    }
+  ]
+}
