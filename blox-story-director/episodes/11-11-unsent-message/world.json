@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "1.0.0",
+  "episodeId": "11-11-unsent-message",
+  "places": [
+    {
+      "id": "city_night",
+      "name": "City at 11:11",
+      "hdrPreset": "v2/hdr/night_stars.hdr",
+      "moodLight": "Deep midnight blue ambient + lit tower windows + blinking red/white plane lights + warm streetlights + light fog",
+      "colorWorld": "Deep cobalt night, amber window accents"
+    },
+    {
+      "id": "noah_bedroom",
+      "name": "Noah's Bedroom",
+      "hdrPreset": "v2/hdr/night.hdr",
+      "moodLight": "Cool blue room fill + warm amber desk lamp + phone glow on pillow",
+      "colorWorld": "Deep blue bedroom with warm lamp & cyan phone screen"
+    },
+    {
+      "id": "jakes_room",
+      "name": "Jake's Room",
+      "hdrPreset": "v2/hdr/day.hdr",
+      "moodLight": "Bright messy gamer room key + RGB monitor accent",
+      "colorWorld": "Bright warm-neutral room, orange cap & green jacket pop"
+    },
+    {
+      "id": "hospital_corridor",
+      "name": "Hospital Corridor (Memory)",
+      "hdrPreset": "v2/hdr/rain.hdr",
+      "moodLight": "Cold grey-green fluorescent + flickering ceiling light",
+      "colorWorld": "Desaturated cold grey-green clinical memory"
+    },
+    {
+      "id": "rain_street",
+      "name": "Street to Mia's House",
+      "hdrPreset": "v2/hdr/rain_castel.hdr",
+      "moodLight": "Cold blue rain + wet asphalt reflections + orange streetlights",
+      "colorWorld": "Slate blue rain contrasted with sodium-orange streetlamps"
+    },
+    {
+      "id": "mia_house",
+      "name": "Mia's House",
+      "hdrPreset": "v2/hdr/sunset_fire.hdr",
+      "moodLight": "Warm gold living room + fairy lights vs cold blue rain outside window",
+      "colorWorld": "Split warm gold interior and cold blue exterior"
+    },
+    {
+      "id": "mia_bedroom",
+      "name": "Mia's Bedroom at Night",
+      "hdrPreset": "v2/hdr/night_stars.hdr",
+      "moodLight": "Soft lavender night glow + gentle phone illumination",
+      "colorWorld": "Soft lavender & muted plum night"
+    }
+  ]
+}

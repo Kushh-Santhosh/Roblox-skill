@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Kushh-Santhosh/Roblox-skill/schemas/shot.schema.json",
+  "title": "ShotSpec",
+  "description": "Schema describing an individual directed shot in a Roblox or hybrid editorial timeline.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "start",
+    "duration",
+    "shotType",
+    "cameraAngle",
+    "cameraMove",
+    "easing",
+    "location",
+    "subjects",
+    "action",
+    "lightingMood"
+  ],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "start": { "type": "number", "minimum": 0 },
+    "duration": { "type": "number", "exclusiveMinimum": 0 },
+    "shotType": {
+      "type": "string",
+      "enum": [
+        "extreme_wide",
+        "wide",
+        "full",
+        "medium_full",
+        "medium",
+        "medium_close_up",
+        "close_up",
+        "static_emotional_cu",
+        "extreme_close_up",
+        "ots_left",
+        "ots_right",
+        "two_shot",
+        "pov",
+        "insert",
+        "split_screen",
+        "graphic_plate"
+      ]
+    },
+    "cameraAngle": {
+      "type": "string",
+      "enum": ["eye_level", "low_angle", "high_angle", "top_down", "dutch_angle", "ground_level"]
+    },
+    "cameraMove": {
+      "type": "string",
+      "enum": [
+        "static",
+        "slow_push_in",
+        "slow_pull_out",
+        "controlled_push_in",
+        "gentle_lateral",
+        "tracking_front",
+        "tracking_side",
+        "tracking_behind",
+        "crane_up",
+        "crane_down",
+        "partial_orbit",
+        "whip_pan",
+        "impact_shake",
+        "handheld_subtle"
+      ]
+    },
+    "easing": {
+      "type": "string",
+      "enum": [
+        "cut",
+        "linear",
+        "smoothstep",
+        "smootherstep",
+        "cinematicEase",
+        "slowSettle",
+        "gentleDrift",
+        "easeIn",
+        "easeOut",
+        "easeInOut"
+      ]
+    },
+    "fovDeg": { "type": "number", "minimum": 18, "maximum": 90 },
+    "distanceM": { "type": "number", "minimum": 0.3, "maximum": 80 },
+    "dofEnabled": { "type": "boolean" },
+    "dofMaxBlur": { "type": "number", "minimum": 0, "maximum": 0.02 },
+    "motionBlur": { "type": "string", "enum": ["off", "subtle", "on"] },
+    "location": { "type": "string", "minLength": 1 },
+    "lineOfActionSide": { "type": "string", "enum": ["A", "B", "neutral", "intentional_cross"] },
+    "subjects": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "action": { "type": "string", "minLength": 3 },
+    "expressions": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "lightingMood": {
+      "type": "string",
+      "enum": [
+        "daylight",
+        "golden_hour",
+        "overcast_rain",
+        "snow_winter",
+        "midnight_cool_blue",
+        "warm_interior",
+        "danger_red",
+        "memory_gold",
+        "memory_monochrome",
+        "graphic_neutral"
+      ]
+    },
+    "evidence": { "type": "string", "enum": ["MEASURED", "ESTIMATED"] },
+    "notes": { "type": "string" }
+  }
+}

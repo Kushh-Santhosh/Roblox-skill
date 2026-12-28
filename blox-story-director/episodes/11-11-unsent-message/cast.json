@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0.0",
+  "episodeId": "11-11-unsent-message",
+  "cast": [
+    {
+      "id": "noah",
+      "name": "Noah",
+      "role": "hero",
+      "gender": "male",
+      "ageGroup": "teen",
+      "voiceId": "rant",
+      "glbAsset": "chars/noah_v3_blender.glb",
+      "signatureLook": "17yo hero, messy dark bouncing hair, grey hoodie with drawstrings, white sneakers, brown anime eyes",
+      "defaultExpression": "determined",
+      "signatureGesture": "hands_in_hoodie_pocket"
+    },
+    {
+      "id": "mia",
+      "name": "Mia",
+      "role": "partner",
+      "gender": "female",
+      "ageGroup": "teen",
+      "voiceId": "soft",
+      "glbAsset": "chars/town_f_blender.glb",
+      "signatureLook": "17yo, long brown hair, cream cardigan, small silver hair clip, warm anime eyes",
+      "defaultExpression": "smile",
+      "signatureGesture": "hand_to_chest"
+    },
+    {
+      "id": "jake",
+      "name": "Jake",
+      "role": "partner",
+      "gender": "male",
+      "ageGroup": "teen",
+      "voiceId": "am_fenrir",
+      "glbAsset": "chars/ben_v3_blender.glb",
+      "signatureLook": "17yo friend, orange cap, green jacket, deadpan half-closed eyes",
+      "defaultExpression": "huh",
+      "signatureGesture": "shrug"
+    },
+    {
+      "id": "mia_dad",
+      "name": "Mia's Dad",
+      "role": "elder",
+      "gender": "male",
+      "ageGroup": "adult",
+      "voiceId": "bm_george",
+      "glbAsset": "chars/grandpa_blender.glb",
+      "signatureLook": "Grey beard, blue flannel shirt, warm laughing expression",
+      "defaultExpression": "laugh",
+      "signatureGesture": "lean_laugh"
+    },
+    {
+      "id": "friend_1",
+      "name": "Mia's Friend 1",
+      "role": "extra",
+      "gender": "female",
+      "ageGroup": "teen",
+      "voiceId": "af_bella",
+      "glbAsset": "chars/friend2_blender.glb",
+      "signatureLook": "Warm sweater, casual hair, laughing on sofa",
+      "defaultExpression": "happy"
+    },
+    {
+      "id": "friend_2",
+      "name": "Mia's Friend 2",
+      "role": "extra",
+      "gender": "female",
+      "ageGroup": "teen",
+      "voiceId": "bf_emma",
+      "glbAsset": "chars/friend3_blender.glb",
+      "signatureLook": "Soft denim jacket, warm smile on sofa",
+      "defaultExpression": "smile"
+    }
+  ]
+}

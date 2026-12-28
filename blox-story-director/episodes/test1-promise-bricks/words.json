@@ -1,0 +1,1003 @@
+{
+  "schemaVersion": "1.0.0",
+  "engine": "kokoro-onnx",
+  "voiceId": "rant",
+  "mainCharacterId": "noah",
+  "blend": {
+    "am_puck": 0.6,
+    "am_michael": 0.4
+  },
+  "baseSpeed": 1.0,
+  "rantSpeed": 1.28,
+  "ffmpegAsetrate": 30720,
+  "sampleRate": 24000,
+  "durationSeconds": 27.992,
+  "wordCount": 123,
+  "wps": 4.43,
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.06,
+      "word": "In",
+      "line": 1,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 0.06,
+      "end": 0.14,
+      "word": "this",
+      "line": 1,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 0.14,
+      "end": 0.36,
+      "word": "town,",
+      "line": 1,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 0.6,
+      "end": 0.78,
+      "word": "every",
+      "line": 1,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 0.78,
+      "end": 0.98,
+      "word": "lie",
+      "line": 1,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 0.98,
+      "end": 1.14,
+      "word": "you",
+      "line": 1,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 1.14,
+      "end": 1.26,
+      "word": "tell",
+      "line": 1,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 1.26,
+      "end": 1.46,
+      "word": "spawns",
+      "line": 1,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 1.46,
+      "end": 1.74,
+      "word": "a",
+      "line": 1,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 1.74,
+      "end": 1.92,
+      "word": "heavy",
+      "line": 1,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 1.92,
+      "end": 2.12,
+      "word": "brick",
+      "line": 1,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 2.12,
+      "end": 2.3,
+      "word": "above",
+      "line": 1,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 2.3,
+      "end": 2.48,
+      "word": "your",
+      "line": 1,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 2.48,
+      "end": 2.66,
+      "word": "head.",
+      "line": 1,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 2.9,
+      "end": 2.92,
+      "word": "Tell",
+      "line": 2,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 2.92,
+      "end": 3.04,
+      "word": "a",
+      "line": 2,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 3.04,
+      "end": 3.26,
+      "word": "tiny",
+      "line": 2,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 3.26,
+      "end": 3.54,
+      "word": "white",
+      "line": 2,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 3.54,
+      "end": 3.8,
+      "word": "lie,",
+      "line": 2,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 3.8,
+      "end": 4.08,
+      "word": "like",
+      "line": 2,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 4.08,
+      "end": 4.24,
+      "word": "I'm",
+      "line": 2,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 4.24,
+      "end": 4.5,
+      "word": "five",
+      "line": 2,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 4.5,
+      "end": 4.7,
+      "word": "minutes",
+      "line": 2,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 4.7,
+      "end": 4.96,
+      "word": "away,",
+      "line": 2,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 4.96,
+      "end": 5.26,
+      "word": "and",
+      "line": 2,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 5.26,
+      "end": 5.44,
+      "word": "one",
+      "line": 2,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 5.44,
+      "end": 5.68,
+      "word": "red",
+      "line": 2,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 5.68,
+      "end": 5.9,
+      "word": "brick",
+      "line": 2,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 5.9,
+      "end": 6.22,
+      "word": "hovers",
+      "line": 2,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 6.22,
+      "end": 6.36,
+      "word": "over",
+      "line": 2,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 6.36,
+      "end": 6.52,
+      "word": "your",
+      "line": 2,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 6.52,
+      "end": 6.68,
+      "word": "hair.",
+      "line": 2,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 6.9,
+      "end": 6.94,
+      "word": "Tell",
+      "line": 3,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 6.94,
+      "end": 7.04,
+      "word": "a",
+      "line": 3,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 7.04,
+      "end": 7.26,
+      "word": "giant",
+      "line": 3,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 7.26,
+      "end": 7.52,
+      "word": "lie,",
+      "line": 3,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 7.52,
+      "end": 7.88,
+      "word": "and",
+      "line": 3,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 7.88,
+      "end": 7.96,
+      "word": "a",
+      "line": 3,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 7.96,
+      "end": 8.12,
+      "word": "whole",
+      "line": 3,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 8.12,
+      "end": 8.32,
+      "word": "brick",
+      "line": 3,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 8.32,
+      "end": 8.6,
+      "word": "tower",
+      "line": 3,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 8.6,
+      "end": 8.92,
+      "word": "sways",
+      "line": 3,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 8.92,
+      "end": 9.18,
+      "word": "above",
+      "line": 3,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 9.18,
+      "end": 9.36,
+      "word": "you",
+      "line": 3,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 9.36,
+      "end": 9.52,
+      "word": "like",
+      "line": 3,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 9.52,
+      "end": 9.62,
+      "word": "a",
+      "line": 3,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 9.62,
+      "end": 10.14,
+      "word": "skyscraper.",
+      "line": 3,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 10.34,
+      "end": 10.5,
+      "word": "Everyone",
+      "line": 4,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 10.5,
+      "end": 10.8,
+      "word": "keeps",
+      "line": 4,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 10.8,
+      "end": 10.98,
+      "word": "their",
+      "line": 4,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 10.98,
+      "end": 11.14,
+      "word": "chin",
+      "line": 4,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 11.14,
+      "end": 11.32,
+      "word": "up,",
+      "line": 4,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 11.32,
+      "end": 11.48,
+      "word": "except",
+      "line": 4,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 11.48,
+      "end": 11.8,
+      "word": "me.",
+      "line": 4,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 12.02,
+      "end": 12.06,
+      "word": "My",
+      "line": 5,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 12.06,
+      "end": 12.22,
+      "word": "best",
+      "line": 5,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 12.22,
+      "end": 12.5,
+      "word": "friend",
+      "line": 5,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 12.5,
+      "end": 12.7,
+      "word": "Ben",
+      "line": 5,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 12.7,
+      "end": 13.1,
+      "word": "swore",
+      "line": 5,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 13.18,
+      "end": 13.24,
+      "word": "he",
+      "line": 5,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 13.24,
+      "end": 13.38,
+      "word": "never",
+      "line": 5,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 13.38,
+      "end": 13.6,
+      "word": "broke",
+      "line": 5,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 13.6,
+      "end": 13.8,
+      "word": "my",
+      "line": 5,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 13.8,
+      "end": 14.0,
+      "word": "bike,",
+      "line": 5,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 14.28,
+      "end": 14.3,
+      "word": "yet",
+      "line": 5,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 14.3,
+      "end": 14.56,
+      "word": "zero",
+      "line": 5,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 14.56,
+      "end": 14.86,
+      "word": "bricks",
+      "line": 5,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 14.86,
+      "end": 15.1,
+      "word": "floated",
+      "line": 5,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 15.1,
+      "end": 15.48,
+      "word": "over",
+      "line": 5,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 15.48,
+      "end": 15.62,
+      "word": "him.",
+      "line": 5,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 15.84,
+      "end": 15.85,
+      "word": "I",
+      "line": 6,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 15.84,
+      "end": 16.0,
+      "word": "tested",
+      "line": 6,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 16.0,
+      "end": 16.24,
+      "word": "him",
+      "line": 6,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 16.24,
+      "end": 16.5,
+      "word": "twice,",
+      "line": 6,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 16.5,
+      "end": 16.88,
+      "word": "asked",
+      "line": 6,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 16.88,
+      "end": 17.14,
+      "word": "about",
+      "line": 6,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 17.14,
+      "end": 17.26,
+      "word": "the",
+      "line": 6,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 17.26,
+      "end": 17.44,
+      "word": "missing",
+      "line": 6,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 17.44,
+      "end": 17.62,
+      "word": "wrench,",
+      "line": 6,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 17.86,
+      "end": 18.06,
+      "word": "asked",
+      "line": 6,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 18.06,
+      "end": 18.3,
+      "word": "about",
+      "line": 6,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 18.3,
+      "end": 18.44,
+      "word": "the",
+      "line": 6,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 18.44,
+      "end": 18.76,
+      "word": "scraped",
+      "line": 6,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 18.76,
+      "end": 18.86,
+      "word": "paint.",
+      "line": 6,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 19.16,
+      "end": 19.2,
+      "word": "Still",
+      "line": 7,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 19.2,
+      "end": 19.38,
+      "word": "nothing.",
+      "line": 7,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 20.16,
+      "end": 20.17,
+      "word": "Then",
+      "line": 8,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 20.16,
+      "end": 20.17,
+      "word": "Grandma",
+      "line": 8,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 20.16,
+      "end": 20.48,
+      "word": "Rose",
+      "line": 8,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 20.48,
+      "end": 20.76,
+      "word": "whispered",
+      "line": 8,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 20.76,
+      "end": 21.1,
+      "word": "the",
+      "line": 8,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 21.1,
+      "end": 21.26,
+      "word": "rule",
+      "line": 8,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 21.26,
+      "end": 21.54,
+      "word": "nobody",
+      "line": 8,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 21.54,
+      "end": 21.96,
+      "word": "reads:",
+      "line": 8,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 22.3,
+      "end": 22.34,
+      "word": "the",
+      "line": 8,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 22.34,
+      "end": 22.44,
+      "word": "bricks",
+      "line": 8,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 22.44,
+      "end": 22.8,
+      "word": "don't",
+      "line": 8,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 22.8,
+      "end": 22.94,
+      "word": "float",
+      "line": 8,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 22.94,
+      "end": 23.22,
+      "word": "over",
+      "line": 8,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 23.22,
+      "end": 23.3,
+      "word": "the",
+      "line": 8,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 23.3,
+      "end": 23.48,
+      "word": "liar.",
+      "line": 8,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 23.8,
+      "end": 23.82,
+      "word": "They",
+      "line": 9,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 23.82,
+      "end": 23.96,
+      "word": "float",
+      "line": 9,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 23.96,
+      "end": 24.24,
+      "word": "over",
+      "line": 9,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 24.24,
+      "end": 24.36,
+      "word": "whoever",
+      "line": 9,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 24.36,
+      "end": 24.76,
+      "word": "believes",
+      "line": 9,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 24.76,
+      "end": 25.0,
+      "word": "them.",
+      "line": 9,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 25.24,
+      "end": 25.25,
+      "word": "I",
+      "line": 10,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 25.24,
+      "end": 25.34,
+      "word": "looked",
+      "line": 10,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 25.34,
+      "end": 25.5,
+      "word": "up,",
+      "line": 10,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 25.5,
+      "end": 25.64,
+      "word": "and",
+      "line": 10,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 25.64,
+      "end": 25.74,
+      "word": "my",
+      "line": 10,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 25.74,
+      "end": 25.94,
+      "word": "sky",
+      "line": 10,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 25.94,
+      "end": 26.18,
+      "word": "turned",
+      "line": 10,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 26.18,
+      "end": 26.4,
+      "word": "red.",
+      "line": 10,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 26.6,
+      "end": 26.62,
+      "word": "Would",
+      "line": 11,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 26.62,
+      "end": 26.7,
+      "word": "you",
+      "line": 11,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 26.7,
+      "end": 26.88,
+      "word": "ever",
+      "line": 11,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 26.88,
+      "end": 27.04,
+      "word": "trust",
+      "line": 11,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 27.04,
+      "end": 27.28,
+      "word": "anyone",
+      "line": 11,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 27.28,
+      "end": 27.48,
+      "word": "in",
+      "line": 11,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 27.48,
+      "end": 27.56,
+      "word": "this",
+      "line": 11,
+      "speaker": "noah",
+      "voiceId": "rant"
+    },
+    {
+      "start": 27.56,
+      "end": 27.74,
+      "word": "town?",
+      "line": 11,
+      "speaker": "noah",
+      "voiceId": "rant"
+    }
+  ]
+}

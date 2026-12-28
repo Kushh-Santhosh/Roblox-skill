@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0.0",
+  "episodeId": "example-episode",
+  "cast": [
+    {
+      "id": "hero",
+      "name": "Noah",
+      "role": "hero",
+      "gender": "male",
+      "ageGroup": "teen",
+      "voiceId": "rant",
+      "glbAsset": "chars/noah_v3_blender.glb",
+      "signatureLook": "Warm skin tone, dark layered hair, cobalt hoodie with white sleeve cuffs, dark trousers",
+      "visualDNA": {
+        "rig": "R15",
+        "material": "SmoothPlastic",
+        "primaryColorHex": "#2563EB",
+        "accentColorHex": "#FFD84A",
+        "headToHeightRatio": 0.14
+      },
+      "performanceDNA": {
+        "defaultTemperament": "curious-observant",
+        "signatureGaze": "quick-upward-check-before-speaking",
+        "signatureGesture": "hands_on_hips",
+        "conflictReaction": "step-back-wide-eyes"
+      }
+    },
+    {
+      "id": "partner",
+      "name": "Ben",
+      "role": "partner",
+      "gender": "male",
+      "ageGroup": "teen",
+      "voiceId": "am_fenrir",
+      "glbAsset": "chars/ben_v3_blender.glb",
+      "signatureLook": "Rust-orange jacket, cream shirt, slate trousers, friendly brow",
+      "visualDNA": {
+        "rig": "R15",
+        "material": "SmoothPlastic",
+        "primaryColorHex": "#D97706",
+        "accentColorHex": "#F8FAFC"
+      },
+      "performanceDNA": {
+        "defaultTemperament": "calm-evasive",
+        "signatureGaze": "side-glance-during-questions",
+        "signatureGesture": "shrug",
+        "conflictReaction": "nervous-grin"
+      }
+    },
+    {
+      "id": "maya",
+      "name": "Maya",
+      "role": "partner",
+      "gender": "female",
+      "ageGroup": "teen",
+      "voiceId": "soft",
+      "glbAsset": "chars/maya_v3_blender.glb",
+      "signatureLook": "Teal cardigan over cream tee, dark bob hair, warm silver glasses",
+      "visualDNA": {
+        "rig": "R15",
+        "material": "SmoothPlastic",
+        "primaryColorHex": "#0F766E",
+        "accentColorHex": "#FDE68A"
+      },
+      "performanceDNA": {
+        "defaultTemperament": "gentle-perceptive",
+        "signatureGaze": "steady-eye-contact-on-reveals",
+        "signatureGesture": "open_palm_explain",
+        "conflictReaction": "soft-furrowed-brow"
+      }
+    }
+  ]
+}
